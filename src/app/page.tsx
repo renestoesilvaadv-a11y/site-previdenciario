@@ -1,10 +1,10 @@
+import { ContatoWhatsApp } from "@/components/contato-whatsapp";
 import Image from "next/image";
 import Link from "next/link";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { Container } from "@/components/layout/container";
 
-const whatsapp = "https://wa.me/5519982498548?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20quero%20ajuda%20com%20meu%20benef%C3%ADcio%20do%20INSS.";
 
 const services = [
   ["Aposentadorias", "Conferimos os períodos de trabalho e as contribuições registrados no CNIS para orientar o pedido de aposentadoria, inclusive de quem trabalhou no campo."],
@@ -33,10 +33,10 @@ export default function Home() {
                 Advocacia previdenciária em São João da Boa Vista
               </h1>
               <p className="mt-6 max-w-lg text-lg leading-relaxed text-stone-200">
-                Orientação sobre aposentadorias, benefícios por incapacidade e BPC/LOAS. Atendimento presencial e online em todo o Brasil.
+                Orientação sobre aposentadorias, benefícios por incapacidade e BPC/LOAS. Atendimento presencial em São João da Boa Vista e online em todo o Brasil.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
-                <a className="rounded-md bg-[#e5bd6b] px-5 py-3 font-semibold text-[#10283b] hover:bg-[#f1ce85]" href={whatsapp}>Falar com o escritório no WhatsApp</a>
+                <ContatoWhatsApp className="rounded-md bg-[#e5bd6b] px-5 py-3 font-semibold text-[#10283b] hover:bg-[#f1ce85]">Falar com o escritório no WhatsApp</ContatoWhatsApp>
                 <Link href="/calculadora" className="py-2 underline decoration-[#c89f58] underline-offset-4">Simular tempo de contribuição</Link>
               </div>
             </div>
@@ -51,6 +51,7 @@ export default function Home() {
                 <article key={title} className="border-t border-[#bc9e65] pt-5">
                   <h3 className="font-serif text-2xl">{title}</h3>
                   <p className="mt-3 leading-7 text-slate-700">{description}</p>
+                  {title === "Benefícios por incapacidade" && <Link className="mt-3 inline-block underline underline-offset-4" href="/auxilio-doenca-negado">Orientações para quem teve o pedido negado</Link>}
                 </article>
               ))}
             </div>
@@ -63,6 +64,25 @@ export default function Home() {
               <p>A Silva Firma de Advocacia atende em São João da Boa Vista, no interior de São Paulo. Na primeira conversa, você fala com um advogado sobre sua rotina de trabalho, suas contribuições ou a decisão que recebeu do INSS.</p>
               <p>A partir dessa conversa, indicamos quais documentos reunir e explicamos as alternativas para o seu caso.</p>
               <Link href="/contato" className="inline-block font-semibold underline underline-offset-4">Agendar atendimento</Link>
+            </div>
+          </Container>
+        </section>
+
+        <section id="equipe" aria-labelledby="titulo-equipe">
+          <Container className="py-14 lg:py-20">
+            <h2 id="titulo-equipe" className="font-serif text-4xl">Nossa equipe</h2>
+            <div className="mt-8 grid gap-7 md:grid-cols-3">
+              {[
+                ["Mateus Claudino", "Bacharel em Direito", "Pós-graduado em Direito Previdenciário."],
+                ["Lucas Colozzo", "Advogado · OAB/SP 544.757", "Especialista em Direito Previdenciário e Direito da Saúde."],
+                ["Lucas Gabriel", "Advogado · OAB/SP 520.465", "Especialista em Direito Previdenciário e Direito da Saúde."],
+              ].map(([nome, cargo, formacao]) => (
+                <article key={nome} className="border-t border-[#bc9e65] pt-5">
+                  <h3 className="font-serif text-2xl">{nome}</h3>
+                  <p className="mt-2 font-medium">{cargo}</p>
+                  <p className="mt-2 text-slate-700">{formacao}</p>
+                </article>
+              ))}
             </div>
           </Container>
         </section>

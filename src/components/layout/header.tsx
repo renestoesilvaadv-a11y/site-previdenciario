@@ -13,6 +13,7 @@ export function Header() {
         <nav aria-label="Menu principal" className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
           <Link href="/#areas">Áreas de atuação</Link>
           <Link href="/#sobre">O escritório</Link>
+          <Link href="/#equipe">Equipe</Link>
           <Link href="/calculadora">Calculadora</Link>
           <Link href="/contato">Contato</Link>
         </nav>

@@ -1,3 +1,4 @@
+import { ContatoWhatsApp } from "@/components/contato-whatsapp";
 import { Header } from '@/components/layout/header'
 import { Container } from '@/components/layout/container'
 
@@ -40,9 +41,9 @@ export default function ContatoPage() {
           </div>
 
           <div className="rounded-[2rem] border border-zinc-200 bg-white p-8 shadow-sm">
-            <a href="https://wa.me/5519982498548" className="inline-block rounded-full bg-zinc-900 px-6 py-3 font-semibold text-white">
+            <ContatoWhatsApp className="inline-block rounded-full bg-zinc-900 px-6 py-3 font-semibold text-white">
               Falar com o escritório no WhatsApp
-            </a>
+            </ContatoWhatsApp>
           </div>
         </Container>
       </main>

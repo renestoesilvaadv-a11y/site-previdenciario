@@ -1,3 +1,4 @@
+import { ContatoWhatsApp } from "@/components/contato-whatsapp";
 import "./globals.css";
 import type { Metadata } from "next";
 
@@ -16,8 +17,7 @@ export default function RootLayout({
       <body className="bg-white text-zinc-900 antialiased">
         {children}
 
-        <a
-          href="https://wa.me/5519982498548?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20meu%20caso%20previdenci%C3%A1rio."
+        <ContatoWhatsApp posicao="flutuante"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Falar com o escritório no WhatsApp"
@@ -33,7 +33,7 @@ export default function RootLayout({
               <path d="M16.03 3.2c-7.03 0-12.74 5.68-12.74 12.68 0 2.24.59 4.43 1.71 6.35L3.2 28.8l6.74-1.77a12.85 12.85 0 0 0 6.09 1.55h.01c7.03 0 12.76-5.69 12.76-12.69 0-3.39-1.33-6.58-3.72-8.98A12.66 12.66 0 0 0 16.03 3.2Zm0 23.24h-.01a10.7 10.7 0 0 1-5.45-1.49l-.39-.23-4 .98 1.07-3.9-.25-.4a10.48 10.48 0 0 1-1.63-5.57c0-5.83 4.79-10.57 10.68-10.57 2.85 0 5.52 1.1 7.53 3.11a10.47 10.47 0 0 1 3.13 7.46c0 5.83-4.79 10.61-10.68 10.61Z" />
             </svg>
 
-        </a>
+        </ContatoWhatsApp>
       </body>
     </html>
   );
