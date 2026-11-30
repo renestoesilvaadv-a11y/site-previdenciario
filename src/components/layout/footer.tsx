@@ -22,6 +22,7 @@ export function Footer() {
             <Link href="/escritorio">Escritório</Link>
             <Link href="/areas-de-atuacao">Áreas de atuação</Link>
             <Link href="/calculadora-previdenciaria">Calculadora</Link>
+          <Link href="/artigos">Artigos</Link>
             <Link href="/contato">Contato</Link>
           </div>
         </div>
