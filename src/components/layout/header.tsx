@@ -1,28 +1,21 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { Container } from './container'
 
 export function Header() {
   return (
-    <header className="border-b border-zinc-200 bg-stone-50">
-      <Container className="flex h-20 items-center justify-between">
-        <div className="text-lg font-semibold tracking-wide text-zinc-900">
-          Silva Firma de Advocacia
-        </div>
-
-        <nav className="hidden gap-8 text-sm text-zinc-700 md:flex">
-          <Link href="/">Início</Link>
-          <Link href="/escritorio">Escritório</Link>
-          <Link href="/areas-de-atuacao">Áreas</Link>
-          <Link href="/calculadora-previdenciaria">Calculadora</Link>
+    <header className="border-b border-stone-300 bg-[#faf8f3] text-[#10283b]">
+      <Container className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-4">
+        <Link href="/" className="flex items-center gap-3">
+          <Image src="/favicon.ico" unoptimized width={40} height={40} alt="" className="rounded-sm" />
+          <span className="font-serif text-xl">Silva Firma de Advocacia</span>
+        </Link>
+        <nav aria-label="Menu principal" className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <Link href="/#areas">Áreas de atuação</Link>
+          <Link href="/#sobre">O escritório</Link>
+          <Link href="/calculadora">Calculadora</Link>
           <Link href="/contato">Contato</Link>
         </nav>
-
-        <Link
-          href="/contato"
-          className="rounded-full bg-zinc-900 px-5 py-2.5 text-sm font-medium text-white"
-        >
-          Agendar atendimento
-        </Link>
       </Container>
     </header>
   )
