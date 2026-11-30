@@ -1,5 +1,7 @@
 "use client";
 
+import { registrarClique } from "@/lib/whatsapp";
+
 import { useMemo, useState } from "react";
 
 type Sexo = "M" | "F" | "";
@@ -382,7 +384,7 @@ export default function CalculadoraHome() {
     }
 
     const mensagem = `
-Olá, gostaria de uma análise previdenciária.
+Olá, fiz a simulação na calculadora do site e gostaria de uma análise previdenciária.
 
 Nome: ${nome}
 Telefone: ${telefone}
@@ -407,6 +409,7 @@ ${resultado.observacoes}
       mensagem
     )}`;
 
+    registrarClique("calculadora", "resultado");
     window.open(linkWhatsapp, "_blank");
     setEnviandoWhatsapp(false);
   }

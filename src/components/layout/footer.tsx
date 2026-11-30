@@ -1,3 +1,4 @@
+import { ContatoWhatsApp } from "@/components/contato-whatsapp";
 import Link from 'next/link'
 import { Container } from './container'
 
@@ -28,7 +29,7 @@ export function Footer() {
         <div>
           <h4 className="text-sm font-semibold text-zinc-900">Contato</h4>
           <div className="mt-3 flex flex-col gap-2 text-sm text-zinc-600">
-            <a href="https://wa.me/5519982498548">WhatsApp (19) 98249-8548</a>
+            <ContatoWhatsApp posicao="rodape">WhatsApp (19) 98249-8548</ContatoWhatsApp>
             <p>São João da Boa Vista – SP<br />Atendimento online em todo o Brasil</p>
           </div>
         </div>
