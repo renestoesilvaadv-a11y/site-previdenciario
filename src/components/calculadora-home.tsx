@@ -403,7 +403,7 @@ ${resultado.observacoes}
     `.trim();
 
     const numeroWhatsapp = "5519982498548";
-    const linkWhatsapp = `https://wa.me/${5519982498548}?text=${encodeURIComponent(
+    const linkWhatsapp = `https://wa.me/${numeroWhatsapp}?text=${encodeURIComponent(
       mensagem
     )}`;
 

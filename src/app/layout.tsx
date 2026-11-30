@@ -18,7 +18,7 @@ export default function RootLayout({
 
         {/* BOTÃO WHATSAPP AGRESSIVO */}
         <a
-          href="https://wa.me/5519982488549?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20meu%20caso%20previdenci%C3%A1rio."
+          href="https://wa.me/5519982498548?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20meu%20caso%20previdenci%C3%A1rio."
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Falar no WhatsApp"

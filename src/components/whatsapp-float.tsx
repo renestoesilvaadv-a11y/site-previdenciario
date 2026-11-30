@@ -1,7 +1,7 @@
 "use client";
 
 export default function WhatsappFloat() {
-  const numeroWhatsapp = "5511999999999";
+  const numeroWhatsapp = "5519982498548";
 
   const mensagem = encodeURIComponent(
     "Olá! Vim pelo site e gostaria de falar sobre meu caso previdenciário."

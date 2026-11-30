@@ -7,7 +7,7 @@ export function Footer() {
       <Container className="grid gap-8 py-12 md:grid-cols-3">
         <div>
           <h3 className="text-base font-semibold text-zinc-900">
-            Escritório Previdenciário
+            Silva Firma de Advocacia
           </h3>
           <p className="mt-3 text-sm leading-6 text-zinc-600">
             Advocacia previdenciária com atuação técnica e personalizada.
@@ -28,8 +28,7 @@ export function Footer() {
         <div>
           <h4 className="text-sm font-semibold text-zinc-900">Contato</h4>
           <div className="mt-3 flex flex-col gap-2 text-sm text-zinc-600">
-            <p>(00) 00000-0000</p>
-            <p>contato@seuescritorio.com.br</p>
+            <p>(19) 98249-8548</p>
             <p>Atendimento presencial e on-line</p>
           </div>
         </div>
