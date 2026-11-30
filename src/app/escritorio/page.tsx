@@ -19,9 +19,7 @@ export default function ContatoPage() {
             </h1>
 
             <p className="mt-6 text-lg leading-8 text-zinc-600">
-              Preencha o formulário ao lado e envie sua mensagem. Os dados informados
-              serão utilizados exclusivamente para retorno de contato e tratamento da
-              solicitação apresentada.
+              Fale com a equipe pelo WhatsApp para agendar seu atendimento.
             </p>
 
             <div className="mt-10 space-y-5 text-zinc-600">
@@ -29,15 +27,9 @@ export default function ContatoPage() {
                 <p className="text-sm font-semibold uppercase tracking-wide text-zinc-900">
                   Telefone
                 </p>
-                <p className="mt-1">(00) 00000-0000</p>
+                <p className="mt-1">(19) 98249-8548</p>
               </div>
 
-              <div>
-                <p className="text-sm font-semibold uppercase tracking-wide text-zinc-900">
-                  E-mail
-                </p>
-                <p className="mt-1">contato@seuescritorio.com.br</p>
-              </div>
 
               <div>
                 <p className="text-sm font-semibold uppercase tracking-wide text-zinc-900">
@@ -49,54 +41,9 @@ export default function ContatoPage() {
           </div>
 
           <div className="rounded-[2rem] border border-zinc-200 bg-white p-8 shadow-sm">
-            <form className="space-y-5">
-              <div>
-                <input
-                  type="text"
-                  placeholder="Nome completo"
-                  className="w-full rounded-2xl border border-zinc-300 px-4 py-3 outline-none"
-                />
-              </div>
-
-              <div>
-                <input
-                  type="email"
-                  placeholder="E-mail"
-                  className="w-full rounded-2xl border border-zinc-300 px-4 py-3 outline-none"
-                />
-              </div>
-
-              <div>
-                <input
-                  type="text"
-                  placeholder="Telefone"
-                  className="w-full rounded-2xl border border-zinc-300 px-4 py-3 outline-none"
-                />
-              </div>
-
-              <div>
-                <textarea
-                  placeholder="Descreva sua solicitação"
-                  rows={5}
-                  className="w-full rounded-2xl border border-zinc-300 px-4 py-3 outline-none"
-                />
-              </div>
-
-              <label className="flex items-start gap-3 text-sm text-zinc-600">
-                <input type="checkbox" className="mt-1" />
-                <span>
-                  Autorizo o uso dos dados informados para retorno de contato e
-                  tratamento da solicitação apresentada.
-                </span>
-              </label>
-
-              <button
-                type="submit"
-                className="rounded-full bg-zinc-900 px-6 py-3 text-sm font-medium text-white"
-              >
-                Enviar mensagem
-              </button>
-            </form>
+            <a href="https://wa.me/5519982498548" className="inline-block rounded-full bg-zinc-900 px-6 py-3 font-semibold text-white">
+              Falar com o escritório no WhatsApp
+            </a>
           </div>
         </Container>
       </main>

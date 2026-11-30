@@ -6,7 +6,7 @@ export function Header() {
     <header className="border-b border-zinc-200 bg-stone-50">
       <Container className="flex h-20 items-center justify-between">
         <div className="text-lg font-semibold tracking-wide text-zinc-900">
-          Escritório Previdenciário
+          Silva Firma de Advocacia
         </div>
 
         <nav className="hidden gap-8 text-sm text-zinc-700 md:flex">
