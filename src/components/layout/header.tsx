@@ -15,6 +15,7 @@ export function Header() {
           <Link href="/#sobre">O escritório</Link>
           <Link href="/#equipe">Equipe</Link>
           <Link href="/calculadora">Calculadora</Link>
+          <Link href="/artigos">Artigos</Link>
           <Link href="/contato">Contato</Link>
         </nav>
       </Container>
