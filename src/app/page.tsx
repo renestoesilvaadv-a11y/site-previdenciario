@@ -1,384 +1,84 @@
+import Image from "next/image";
+import Link from "next/link";
+import { Header } from "@/components/layout/header";
+import { Footer } from "@/components/layout/footer";
+import { Container } from "@/components/layout/container";
+
+const whatsapp = "https://wa.me/5519982498548?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20quero%20ajuda%20com%20meu%20benef%C3%ADcio%20do%20INSS.";
+
+const services = [
+  ["Aposentadorias", "Conferimos os períodos de trabalho e as contribuições registrados no CNIS para orientar o pedido de aposentadoria, inclusive de quem trabalhou no campo."],
+  ["Benefícios por incapacidade", "Orientamos sobre os documentos médicos e profissionais para pedidos de auxílio-doença e aposentadoria por incapacidade permanente."],
+  ["BPC/LOAS", "Analisamos a composição familiar, o Cadastro Único e a documentação da pessoa idosa ou com deficiência."],
+  ["Auxílio-acidente", "Avaliamos o histórico do acidente, as sequelas e as repercussões na atividade profissional."],
+  ["Pensão por morte", "Orientamos os dependentes sobre a documentação do vínculo familiar e o histórico previdenciário da pessoa falecida."],
+  ["Revisão e planejamento", "Conferimos a carta de concessão de quem já recebe benefício e estudamos cenários para quem está planejando a aposentadoria."],
+];
+
+const questions = [
+  ["Meu pedido foi negado. Por onde começo?", "Separe a decisão do INSS e os documentos usados no pedido. A equipe pode analisar o motivo apresentado e orientar os próximos passos."],
+  ["Preciso ir até o escritório?", "Você pode agendar atendimento presencial em São João da Boa Vista ou conversar com a equipe online de qualquer lugar do Brasil."],
+  ["O que levar à primeira conversa?", "Se já fez um pedido, tenha em mãos o protocolo e a resposta do INSS. Para dúvidas sobre aposentadoria, o extrato do CNIS é um bom ponto de partida."],
+];
+
 export default function Home() {
-  const areas = [
-    "Aposentadoria por idade",
-    "Aposentadoria por tempo de contribuição",
-    "Auxílio-doença",
-    "Aposentadoria por invalidez",
-    "BPC/LOAS",
-    "Revisão de benefício",
-  ];
-
-  const passos = [
-    {
-      numero: "01",
-      titulo: "Contato inicial",
-      descricao:
-        "Você fala direto com o escritório pelo WhatsApp e explica sua situação com rapidez e clareza.",
-    },
-    {
-      numero: "02",
-      titulo: "Análise do caso",
-      descricao:
-        "Avaliamos documentos, histórico contributivo e o melhor caminho para buscar seu direito.",
-    },
-    {
-      numero: "03",
-      titulo: "Estratégia jurídica",
-      descricao:
-        "Definimos a solução mais segura, seja administrativa ou judicial, de acordo com seu caso.",
-    },
-    {
-      numero: "04",
-      titulo: "Acompanhamento",
-      descricao:
-        "Você recebe orientação clara em cada etapa, com atendimento próximo e objetivo.",
-    },
-  ];
-
-  const diferenciais = [
-    "Atendimento direto com advogado",
-    "Atuação focada em Direito Previdenciário",
-    "Análise técnica e individual do caso",
-    "Clareza em cada etapa do processo",
-    "Atendimento online para todo o Brasil",
-    "Resposta rápida pelo WhatsApp",
-  ];
-
-  const depoimentos = [
-    {
-      nome: "Cliente atendida em revisão de benefício",
-      texto:
-        "Fui orientada com clareza desde o início. O atendimento foi rápido, objetivo e me senti segura durante todo o processo.",
-    },
-    {
-      nome: "Cliente atendido em benefício por incapacidade",
-      texto:
-        "Meu benefício havia sido negado e eu não sabia o que fazer. Recebi uma análise cuidadosa e consegui seguir o caminho certo.",
-    },
-    {
-      nome: "Cliente atendida em aposentadoria",
-      texto:
-        "Gostei muito da forma como explicaram cada etapa. Tudo foi tratado com profissionalismo e atenção.",
-    },
-  ];
-
-  const faq = [
-    {
-      pergunta: "INSS negou meu benefício. O que posso fazer?",
-      resposta:
-        "Dependendo do caso, é possível recorrer administrativamente ou buscar a via judicial. O primeiro passo é analisar a documentação e entender o motivo da negativa.",
-    },
-    {
-      pergunta: "O atendimento precisa ser presencial?",
-      resposta:
-        "Não. O atendimento pode ser realizado online, com envio de documentos e acompanhamento à distância em todo o Brasil.",
-    },
-    {
-      pergunta: "Quanto tempo demora para resolver?",
-      resposta:
-        "O prazo varia conforme o tipo de benefício, a documentação e o caminho adotado. Na análise inicial, você recebe uma estimativa mais realista para o seu caso.",
-    },
-    {
-      pergunta: "Como funciona a análise inicial?",
-      resposta:
-        "Você envia informações básicas sobre o seu histórico e a documentação disponível. A partir disso, o escritório avalia a viabilidade e os próximos passos.",
-    },
-  ];
-
   return (
-    <div className="min-h-screen bg-stone-50 text-slate-900 selection:bg-amber-200">
-      <header className="border-b border-stone-200 bg-white/90 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-8">
-          <div>
-            <div className="text-xs font-semibold uppercase tracking-[0.28em] text-amber-700">
-              Advocacia Previdenciária
-            </div>
-            <div className="mt-1 text-lg font-semibold text-slate-900">
-              SILVA FIRMA DE ADVOCACIA
-            </div>
-          </div>
-
-          <nav className="hidden gap-7 text-sm text-slate-600 md:flex">
-            <a href="#areas" className="hover:text-slate-900">
-              Áreas
-            </a>
-            <a href="#sobre" className="hover:text-slate-900">
-              Sobre
-            </a>
-            <a href="#faq" className="hover:text-slate-900">
-              Dúvidas
-            </a>
-          </nav>
-        </div>
-      </header>
-
-      <main>
-        <section className="relative overflow-hidden bg-slate-950 text-white">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(201,165,92,0.20),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(255,255,255,0.08),transparent_25%)]" />
-
-          <div className="relative mx-auto grid max-w-7xl gap-10 px-6 py-20 lg:grid-cols-[1.05fr_0.95fr] lg:px-8 lg:py-24">
-            <div className="max-w-2xl">
-              <div className="mb-5 inline-flex rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-medium text-stone-200">
-                Atendimento online em todo o Brasil
-              </div>
-
-              <h1 className="text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
-                Teve seu benefício negado pelo INSS?
+    <>
+      <Header />
+      <main className="bg-[#faf8f3] text-[#10283b]">
+        <section className="overflow-hidden bg-[#091e30] text-white">
+          <Container className="grid items-center gap-6 py-10 sm:py-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12 lg:py-16">
+            <div>
+              <h1 className="max-w-2xl font-serif text-[clamp(2.65rem,5vw,4.5rem)] leading-[1.05] tracking-tight">
+                Advocacia previdenciária em São João da Boa Vista
               </h1>
-
-              <p className="mt-6 max-w-xl text-lg leading-8 text-slate-300">
-                Análise técnica, atendimento direto com advogado e estratégia
-                jurídica clara para buscar o que é seu por direito.
+              <p className="mt-6 max-w-lg text-lg leading-relaxed text-stone-200">
+                Orientação sobre aposentadorias, benefícios por incapacidade e BPC/LOAS. Atendimento presencial e online em todo o Brasil.
               </p>
-
-              <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-                <a
-                  href="https://wa.me/5519982498548?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20quero%20ajuda%20com%20meu%20benef%C3%ADcio%20do%20INSS."
-                  target="_blank"
-                  rel="noreferrer"
-                  className="rounded-full bg-amber-500 px-6 py-4 text-center text-sm font-semibold text-slate-950 transition hover:bg-amber-400"
-                >
-                  Falar com advogado no WhatsApp
-                </a>
-
-                <a
-                  href="/calculadora"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-full border border-white/20 px-6 py-4 text-center text-sm font-semibold text-white transition hover:bg-white/10"
-                >
-                  Fazer simulação gratuita
-                </a>
-              </div>
-
-              <div className="mt-10 grid gap-4 sm:grid-cols-3">
-                {[
-                  "Especialista em Direito Previdenciário",
-                  "Atendimento rápido e organizado",
-                  "Análise individual de cada caso",
-                ].map((item) => (
-                  <div
-                    key={item}
-                    className="rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-slate-200"
-                  >
-                    {item}
-                  </div>
-                ))}
+              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+                <a className="rounded-md bg-[#e5bd6b] px-5 py-3 font-semibold text-[#10283b] hover:bg-[#f1ce85]" href={whatsapp}>Falar com o escritório no WhatsApp</a>
+                <Link href="/calculadora" className="py-2 underline decoration-[#c89f58] underline-offset-4">Simular tempo de contribuição</Link>
               </div>
             </div>
-          </div>
+            <Image src="/silva-firma.jpg" alt="Silva Firma de Advocacia" width={640} height={641} priority sizes="(min-width: 1024px) 440px, 90vw" className="mx-auto aspect-[2.5] w-full max-w-[440px] rounded-sm border border-[#a98c52]/40 object-cover lg:aspect-square" />
+          </Container>
         </section>
-
-        <section id="sobre" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
-          <div className="grid gap-8 rounded-[2rem] border border-stone-200 bg-white p-8 shadow-sm lg:grid-cols-[0.9fr_1.1fr] lg:p-12">
-            <div>
-              <div className="text-xs font-semibold uppercase tracking-[0.28em] text-amber-700">
-                Sobre o escritório
-              </div>
-              <h2 className="mt-4 text-3xl font-semibold text-slate-950">
-                Atendimento previdenciário com técnica, clareza e estratégia.
-              </h2>
-            </div>
-
-            <div className="space-y-4 text-base leading-8 text-slate-600">
-              <p>
-                Atuação focada em Direito Previdenciário, com análise cuidadosa
-                de aposentadorias, benefícios por incapacidade, BPC/LOAS e
-                revisões.
-              </p>
-              <p>
-                O objetivo é simples: oferecer orientação segura, explicar cada
-                etapa do processo em linguagem clara e buscar a solução mais
-                vantajosa para o seu caso.
-              </p>
-              <p className="font-medium text-slate-900">
-                Atendimento online em todo o Brasil, com contato direto pelo
-                WhatsApp.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <section id="areas" className="bg-stone-100 py-20">
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="max-w-2xl">
-              <div className="text-xs font-semibold uppercase tracking-[0.28em] text-amber-700">
-                Áreas de atuação
-              </div>
-              <h2 className="mt-4 text-3xl font-semibold text-slate-950">
-                Soluções previdenciárias para quem precisa resolver com
-                segurança.
-              </h2>
-            </div>
-
-            <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-              {areas.map((area) => (
-                <div
-                  key={area}
-                  className="rounded-[1.5rem] border border-stone-200 bg-white p-6 shadow-sm"
-                >
-                  <div className="text-lg font-semibold text-slate-950">
-                    {area}
-                  </div>
-                  <p className="mt-3 text-sm leading-6 text-slate-600">
-                    Avaliação do caso, orientação jurídica personalizada e
-                    definição do melhor caminho para buscar seu direito.
-                  </p>
-                </div>
+        <section id="areas">
+          <Container className="py-14 lg:py-20">
+            <h2 className="font-serif text-4xl">Áreas de atuação</h2>
+            <div className="mt-8 grid gap-x-10 gap-y-7 md:grid-cols-2 lg:grid-cols-3">
+              {services.map(([title, description]) => (
+                <article key={title} className="border-t border-[#bc9e65] pt-5">
+                  <h3 className="font-serif text-2xl">{title}</h3>
+                  <p className="mt-3 leading-7 text-slate-700">{description}</p>
+                </article>
               ))}
             </div>
-          </div>
+          </Container>
         </section>
-
-        <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
-            <div>
-              <div className="text-xs font-semibold uppercase tracking-[0.28em] text-amber-700">
-                Como funciona
-              </div>
-              <h2 className="mt-4 text-3xl font-semibold text-slate-950">
-                Um processo claro, organizado e sem labirintos desnecessários.
-              </h2>
-              <p className="mt-4 text-base leading-8 text-slate-600">
-                Cada caso é analisado individualmente para identificar o caminho
-                mais seguro e eficiente.
-              </p>
+        <section id="sobre" className="border-y border-stone-300 bg-[#f0ece3]">
+          <Container className="grid gap-5 py-12 md:grid-cols-[1fr_2fr]">
+            <h2 className="font-serif text-4xl">O escritório</h2>
+            <div className="max-w-2xl space-y-3 leading-7">
+              <p>A Silva Firma de Advocacia atende em São João da Boa Vista, no interior de São Paulo. Na primeira conversa, você fala com um advogado sobre sua rotina de trabalho, suas contribuições ou a decisão que recebeu do INSS.</p>
+              <p>A partir dessa conversa, indicamos quais documentos reunir e explicamos as alternativas para o seu caso.</p>
+              <Link href="/contato" className="inline-block font-semibold underline underline-offset-4">Agendar atendimento</Link>
             </div>
-
-            <div className="grid gap-4 md:grid-cols-2">
-              {passos.map((passo) => (
-                <div
-                  key={passo.numero}
-                  className="rounded-[1.5rem] border border-stone-200 bg-white p-6 shadow-sm"
-                >
-                  <div className="text-xs font-semibold uppercase tracking-[0.24em] text-amber-700">
-                    {passo.numero}
-                  </div>
-                  <h3 className="mt-3 text-lg font-semibold text-slate-950">
-                    {passo.titulo}
-                  </h3>
-                  <p className="mt-3 text-sm leading-6 text-slate-600">
-                    {passo.descricao}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
+          </Container>
         </section>
-
-        <section className="bg-white py-20">
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr]">
-              <div>
-                <div className="text-xs font-semibold uppercase tracking-[0.28em] text-amber-700">
-                  Diferenciais
-                </div>
-                <h2 className="mt-4 text-3xl font-semibold text-slate-950">
-                  Atuação pautada por precisão técnica e atendimento humano.
-                </h2>
-                <p className="mt-4 text-base leading-8 text-slate-600">
-                  Mais do que informação solta, você recebe direcionamento claro
-                  e análise voltada à sua realidade previdenciária.
-                </p>
-              </div>
-
-              <div className="grid gap-4 sm:grid-cols-2">
-                {diferenciais.map((item) => (
-                  <div
-                    key={item}
-                    className="rounded-2xl border border-stone-200 bg-stone-50 px-5 py-4 text-sm font-medium text-slate-800 shadow-sm"
-                  >
-                    {item}
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="bg-stone-100 py-20">
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="max-w-2xl">
-              <div className="text-xs font-semibold uppercase tracking-[0.28em] text-amber-700">
-                Depoimentos
-              </div>
-              <h2 className="mt-4 text-3xl font-semibold text-slate-950">
-                Confiança construída com atendimento claro e responsável.
-              </h2>
-            </div>
-
-            <div className="mt-10 grid gap-5 lg:grid-cols-3">
-              {depoimentos.map((item) => (
-                <div
-                  key={item.nome}
-                  className="rounded-[1.5rem] bg-white p-6 shadow-sm"
-                >
-                  <div className="text-amber-600">★★★★★</div>
-                  <p className="mt-4 text-sm leading-7 text-slate-600">
-                    “{item.texto}”
-                  </p>
-                  <div className="mt-5 text-sm font-semibold text-slate-900">
-                    {item.nome}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section id="faq" className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
-          <div className="text-center">
-            <div className="text-xs font-semibold uppercase tracking-[0.28em] text-amber-700">
-              Dúvidas frequentes
-            </div>
-            <h2 className="mt-4 text-3xl font-semibold text-slate-950">
-              Perguntas comuns em matéria previdenciária.
-            </h2>
-          </div>
-
-          <div className="mt-10 space-y-4">
-            {faq.map((item) => (
-              <details
-                key={item.pergunta}
-                className="group rounded-2xl border border-stone-200 bg-white p-6 shadow-sm"
-              >
-                <summary className="cursor-pointer list-none text-left text-base font-semibold text-slate-900">
-                  {item.pergunta}
-                </summary>
-                <p className="mt-4 text-sm leading-7 text-slate-600">
-                  {item.resposta}
-                </p>
+        <section id="faq">
+          <Container className="grid gap-6 py-14 lg:grid-cols-[1fr_2fr] lg:py-20">
+            <h2 className="font-serif text-4xl">Dúvidas frequentes</h2>
+            <div>{questions.map(([question, answer]) => (
+              <details key={question} className="border-b border-stone-300 py-4 first:border-t">
+                <summary className="cursor-pointer font-semibold">{question}</summary>
+                <p className="mt-3 max-w-2xl leading-7 text-slate-700">{answer}</p>
               </details>
-            ))}
-          </div>
-        </section>
-
-        <section className="bg-slate-950 py-20 text-white">
-          <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
-            <div className="text-xs font-semibold uppercase tracking-[0.28em] text-amber-500">
-              Contato
-            </div>
-            <h2 className="mt-4 text-4xl font-semibold">
-              Precisa de orientação previdenciária?
-            </h2>
-            <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-slate-300">
-              Fale agora com um advogado e receba uma análise inicial do seu caso
-              com atendimento organizado, técnico e individual.
-            </p>
-
-            <div className="mt-8 flex justify-center">
-              <a
-                href="https://wa.me/5519982498548?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20quero%20ajuda%20com%20meu%20benef%C3%ADcio%20do%20INSS."
-                target="_blank"
-                rel="noreferrer"
-                className="rounded-full bg-white px-7 py-4 text-sm font-semibold text-slate-950 transition hover:bg-stone-100"
-              >
-                Falar no WhatsApp agora
-              </a>
-            </div>
-          </div>
+            ))}</div>
+          </Container>
         </section>
       </main>
-    </div>
+      <Footer />
+    </>
   );
 }
