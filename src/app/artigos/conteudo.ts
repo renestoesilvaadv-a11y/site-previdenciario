@@ -1,5 +1,48 @@
 export const artigos = [
   {
+    publicado: "2026-12-01",
+    slug: "como-pedir-auxilio-acidente-no-inss",
+    tema: "Auxílio-acidente",
+    titulo: "Como pedir auxílio-acidente pelo 135 e o que levar à perícia",
+    resumo: "Veja como iniciar o pedido, guardar o protocolo e separar documentos que mostrem a relação entre a sequela e as tarefas do trabalho.",
+    secoes: [
+      ["Antes de ligar", "O serviço de auxílio-acidente do INSS orienta iniciar o pedido pelo telefone 135. Tenha o CPF e um documento de identificação à mão. Separe também os documentos que ajudam a demonstrar como a sequela reduziu sua capacidade para o trabalho que exercia. Para facilitar a conversa, anote em uma folha a data do acidente, sua ocupação na época e o que mudou depois do tratamento."],
+      ["Durante o atendimento", "Informe que deseja solicitar auxílio-acidente. Ao terminar a ligação, anote o protocolo, a data e as orientações recebidas. Se já houve outro benefício relacionado ao acidente, guarde os dois números separadamente. Isso ajuda a localizar o pedido certo quando for acompanhar o andamento no Meu INSS."],
+      ["Se houver convocação para perícia", "Confira dia, horário e local. Leve a identificação e os documentos médicos e exames originais. Um exame pode registrar a lesão, enquanto um relatório posterior pode descrever a limitação que permaneceu. Organize-os pela data. Pense, por exemplo, em um pintor que passou a precisar de pausas para trabalhar com o braço elevado: explicar em qual movimento a dificuldade aparece ajuda a descrever sua atividade habitual."],
+    ],
+    fonte: "INSS — solicitação de auxílio-acidente e documentação",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-auxilio-acidente",
+  },
+  {
+    publicado: "2026-12-01",
+    slug: "bpc-pessoa-com-deficiencia-cadastro-unico",
+    tema: "BPC/LOAS",
+    titulo: "BPC da pessoa com deficiência: o que conferir no Cadastro Único",
+    resumo: "Uma mudança de endereço, de renda ou de moradores pode deixar o cadastro desatualizado. Veja o que revisar antes de fazer o pedido.",
+    secoes: [
+      ["Confira a última atualização", "O BPC é um benefício assistencial. Para analisar o pedido, o INSS consulta o Cadastro Único e seus próprios sistemas. A orientação oficial exige cadastro atualizado há menos de dois anos e CPF de todas as pessoas da família. Comece verificando a data da última entrevista e se os dados ainda retratam a situação de hoje."],
+      ["Compare o cadastro com a rotina da casa", "Faça uma lista de quem mora com você, do parentesco e das fontes de renda. Imagine que um filho tenha saído de casa após a última entrevista: confira se essa mudança foi registrada. Se houver diferença, procure o posto do Cadastro Único do município ou o CRAS de referência para saber onde atualizar os dados. A definição de grupo familiar usada no cálculo do BPC segue regras próprias, por isso informe os moradores e os vínculos familiares com precisão."],
+      ["Organize o pedido ao INSS", "Guarde o comprovante da atualização e separe os documentos da pessoa que solicita o benefício. Tenha à mão os relatórios que descrevem a deficiência e como ela afeta a participação nas atividades do dia a dia. Atualizar o cadastro é uma etapa; o pedido do BPC deve ser feito ao INSS, que também avaliará a deficiência e os critérios econômicos. Guarde o número de protocolo para acompanhar a análise."],
+    ],
+    fonte: "INSS — benefício assistencial à pessoa com deficiência",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-beneficio-assistencial-a-pessoa-com-deficiencia",
+  },
+  {
+    publicado: "2026-12-01",
+    slug: "como-baixar-copia-do-processo-no-meu-inss",
+    tema: "Meu INSS",
+    titulo: "Como baixar a cópia do processo no Meu INSS",
+    resumo: "O processo permite conferir o que foi apresentado em um pedido e quais comunicações constam nele. Veja onde encontrar o arquivo e por onde começar a leitura.",
+    secoes: [
+      ["Localize o pedido correto", "Entre no Meu INSS com sua conta gov.br e abra “Consultar Pedidos”. Se houver mais de um requerimento, compare o serviço, a data e o protocolo. Isso faz diferença, por exemplo, quando a pessoa pediu o mesmo benefício em dois momentos e precisa entender a resposta do pedido mais recente."],
+      ["Baixe o arquivo e confira a identificação", "Abra os detalhes do requerimento e selecione “Baixar Processo”. Salve o PDF com um nome que identifique o serviço e a data. Confira se o protocolo corresponde ao que você procurava. Se a cópia ainda não estiver disponível, consulte o serviço oficial de solicitação de cópia de processo, indicado ao final deste artigo."],
+      ["Leia a decisão junto com os documentos", "Quando houver decisão, localize a justificativa e anote a data em que você recebeu a comunicação. Depois, procure no arquivo os documentos relacionados a esse motivo. Se a resposta mencionar um vínculo de trabalho, por exemplo, confira se a carteira ou o comprovante daquele período aparece no processo e se está legível. Guarde o PDF original e faça suas anotações em outro arquivo. Assim você consegue explicar o que foi pedido, o que foi apresentado e qual ponto ainda precisa de esclarecimento."],
+    ],
+    fonte: "INSS — como obter cópia do processo administrativo",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-copia-de-processo-no-inss",
+  },
+  {
+    publicado: "2026-11-30",
     slug: "auxilio-acidente-e-retorno-ao-trabalho",
     tema: "Auxílio-acidente",
     titulo: "Voltei a trabalhar depois do acidente. O que vale observar?",
@@ -13,6 +56,7 @@ export const artigos = [
     url: "https://www.gov.br/pt-br/servicos/solicitar-auxilio-acidente",
   },
   {
+    publicado: "2026-11-30",
     slug: "como-conferir-o-cnis",
     tema: "Planejamento previdenciário",
     titulo: "Como conferir um emprego no seu extrato do INSS",
@@ -26,6 +70,7 @@ export const artigos = [
     url: "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis",
   },
   {
+    publicado: "2026-11-30",
     slug: "como-organizar-documentos-do-trabalho-rural",
     tema: "Aposentadoria rural",
     titulo: "Trabalho rural em família: como organizar os documentos por período",
@@ -40,7 +85,6 @@ export const artigos = [
   },
 ].map(artigo => ({
   ...artigo,
-  publicado: "2026-11-30",
   minutos: Math.ceil([artigo.resumo, ...artigo.secoes.flat()].join(" ").split(/\s+/).length / 180),
 }));
 
