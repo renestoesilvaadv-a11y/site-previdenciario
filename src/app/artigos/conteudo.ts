@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-02",
+    slug: "simulacao-de-aposentadoria-no-meu-inss",
+    tema: "Planejamento previdenciário",
+    titulo: "O Meu INSS diz que já posso me aposentar. E agora?",
+    resumo: "A simulação ajuda a planejar o pedido. Veja como conferir os dados usados na estimativa e guardar duas versões para entender o efeito de um vínculo que ficou de fora.",
+    secoes: [
+      ["Veja o que entrou na conta","Entre no Meu INSS e procure por “Simular Aposentadoria”. Confira a data de nascimento e os vínculos considerados. Antes de alterar qualquer informação, baixe o PDF do resultado. Esse primeiro arquivo mostra o cenário calculado a partir dos dados que o sistema encontrou naquele dia."],
+      ["Teste o efeito de um emprego ausente","Imagine que você trabalhou de 2004 a 2006 em uma fábrica e esse vínculo ficou de fora. Confira as datas na carteira de trabalho. Use a opção de edição da simulação para incluir o intervalo, recalcule e salve o segundo resultado. Compare o tempo indicado nas duas versões. A diferença mostra quanto aquele período pesa na projeção. Para pedir seu reconhecimento, guarde os documentos do vínculo."],
+      ["Separe estimativa e decisão","Uma alteração feita para simular um cenário vale para aquela projeção. A concessão depende de um requerimento e da análise do INSS. Se o resultado mudar de “falta tempo” para “tem direito” após você acrescentar um emprego, anote exatamente qual período provocou a mudança. Essa é a primeira informação a conferir antes de decidir a data do pedido."],
+    ],
+    fonte: "Simular aposentadoria no Meu INSS",
+    url: "https://www.gov.br/pt-br/servicos/simular-aposentadoria",
+  },
+  {
+    publicado: "2026-12-02",
+    slug: "como-ler-carta-de-concessao-do-inss",
+    tema: "Benefício concedido",
+    titulo: "Benefício aprovado: o que conferir na carta de concessão do INSS",
+    resumo: "A carta identifica o benefício concedido e registra como o INSS chegou ao valor inicial. Saiba quais informações guardar para consultar depois.",
+    secoes: [
+      ["Localize a carta do benefício correto","Na busca do Meu INSS, digite “Carta de concessão” e baixe o documento. Comece pelo nome do titular, pelo número e pela espécie do benefício. Essa conferência é especialmente importante para quem já recebeu auxílio por incapacidade e agora passou a receber aposentadoria: cada concessão tem seus próprios dados."],
+      ["Leia o valor junto com a memória de cálculo","Localize a renda mensal inicial e a explicação do cálculo. Anote o valor e a data a que ele se refere. Se a dúvida envolver um salário específico, identifique o mês e o ano antes de procurar os comprovantes. Uma anotação como “salário de março de 2014” ajuda a comparar a memória de cálculo, o CNIS e o holerite correspondente."],
+      ["Guarde a carta para a pergunta certa","A carta serve de referência para entender a concessão. Para descobrir quanto entrou na conta em um mês específico, consulte também o extrato de pagamento daquela competência. Uma diferença entre o valor inicial da carta e um depósito posterior, isoladamente, não permite concluir que houve erro no cálculo. Guarde os dois arquivos com o número do benefício e a data."],
+    ],
+    fonte: "Emitir carta de concessão de benefício",
+    url: "https://www.gov.br/pt-br/servicos/emitir-carta-de-concessao-de-beneficio",
+  },
+  {
+    publicado: "2026-12-02",
+    slug: "beneficio-veio-menor-como-conferir-o-extrato",
+    tema: "Pagamento do INSS",
+    titulo: "Meu benefício veio menor: como conferir o extrato de pagamento",
+    resumo: "Compare o comprovante do INSS com o lançamento bancário para localizar em qual etapa surgiu a diferença.",
+    secoes: [
+      ["Comece pelo mês que gerou a dúvida","No Meu INSS, pesquise “Extrato de pagamento”. Selecione o benefício e confira a competência, o valor, a data e o banco informados. Competência é o mês a que o pagamento se refere; a data do crédito indica quando o dinheiro entrou. Use essas duas referências para encontrar o lançamento correspondente na conta."],
+      ["Compare o depósito antes de olhar o saldo","Imagine que o INSS informe um pagamento líquido de R$ 1.800. No banco, aparece um crédito de R$ 1.800 e, logo depois, um débito de R$ 120. Nesse exemplo, o pagamento entrou pelo valor indicado e a diferença no saldo surgiu em uma movimentação bancária. A descrição do débito é o próximo dado a conferir. Se o valor líquido já aparece menor no comprovante do INSS, compare os lançamentos desse documento com os do mês anterior."],
+      ["Organize os comprovantes para esclarecer a diferença","Salve os extratos dos dois meses e marque a primeira linha em que os valores mudaram. Anote a descrição completa, o dia e a quantia. Se houver um débito na conta, peça à instituição bancária a identificação da operação. Se a dúvida estiver no comprovante do benefício, tenha o número do benefício e a competência em mãos ao consultar o INSS."],
+    ],
+    fonte: "Emitir extrato de pagamento de benefício do INSS",
+    url: "https://www.gov.br/pt-br/servicos/emitir-extrato-de-pagamento-de-beneficio",
+  },
+  {
     publicado: "2026-12-01",
     slug: "como-pedir-auxilio-acidente-no-inss",
     tema: "Auxílio-acidente",
