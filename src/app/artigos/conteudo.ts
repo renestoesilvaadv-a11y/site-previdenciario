@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-04",
+    slug: "empresa-nao-emitiu-cat",
+    tema: "Acidente de trabalho",
+    titulo: "A empresa não emitiu a CAT. Quem pode registrar o acidente?",
+    resumo: "Veja quem pode comunicar o acidente de trabalho à Previdência e quais informações reunir quando a empresa deixa de fazer o registro.",
+    secoes: [
+      ["De quem é a responsabilidade?","Imagine que um funcionário tenha machucado a mão ao operar uma máquina. Ele recebeu atendimento e avisou o encarregado. Para saber se o acidente foi comunicado à Previdência, pode pedir à empresa uma cópia da Comunicação de Acidente de Trabalho, conhecida como CAT. A empresa deve comunicar o ocorrido até o primeiro dia útil seguinte ao acidente. Em caso de morte, a comunicação deve ser imediata."],
+      ["Quem pode fazer a comunicação se a empresa não fizer?","O próprio trabalhador acidentado, seus dependentes, o sindicato da categoria, o médico que o atendeu ou uma autoridade pública podem registrar a CAT quando a empresa se omite. Na página oficial indicada abaixo, consulte o canal de registro para quem está fazendo a comunicação. Se a empresa disser que já registrou o acidente, peça o número e confira os dados antes de iniciar outro registro."],
+      ["O que separar para preencher o registro","Anote o dia, o horário, o local, a tarefa realizada e como ocorreu o acidente. Separe a identificação do trabalhador e do empregador e os dados do atendimento médico. No exemplo da máquina, dizer qual equipamento estava em uso e o que aconteceu com a mão descreve melhor o fato do que escrever apenas “acidente na fábrica”. Ao terminar, guarde o comprovante junto aos documentos médicos. A CAT registra a ocorrência; eventual benefício depende de pedido e análise próprios."],
+    ],
+    fonte: "Cadastrar Comunicação de Acidente de Trabalho (CAT)",
+    url: "https://www.gov.br/pt-br/servicos/registrar-comunicacao-de-acidente-de-trabalho-cat",
+  },
+  {
+    publicado: "2026-12-04",
+    slug: "ppp-eletronico-periodos-antes-de-2023",
+    tema: "Aposentadoria especial",
+    titulo: "Meu PPP eletrônico começa em 2023. E os anos anteriores?",
+    resumo: "Quem ficou vários anos na mesma empresa pode precisar de dois documentos para conferir todo o período trabalhado. Entenda onde procurar cada parte.",
+    secoes: [
+      ["Um contrato, dois períodos de documentação","Pense em quem trabalhou na manutenção de uma indústria de 2018 a 2025. Ao acessar o Meu INSS, essa pessoa pode encontrar um Perfil Profissiográfico Previdenciário (PPP) eletrônico que começa em janeiro de 2023. Essa data corresponde à mudança na forma de emissão do documento. Os anos de 2018 a 2022 precisam ser conferidos separadamente, mesmo quando o contrato e o empregador continuaram os mesmos."],
+      ["Onde buscar cada parte","Para o período a partir de 1º de janeiro de 2023, procure por “PPP Eletrônico” no Meu INSS e selecione o vínculo. O documento usa informações prestadas pelo empregador ao eSocial. Para o período anterior, solicite à empresa o PPP referente àquelas datas. No exemplo, vale especificar no pedido a data de admissão em 2018 e o término do intervalo em 31 de dezembro de 2022."],
+      ["O que comparar ao receber os documentos","Coloque os dois períodos em ordem e confira as datas, os setores, as atividades descritas e os registros de exposição. Se houve transferência da oficina para uma sala administrativa, localize em qual data o documento aponta essa mudança. Se identificar uma divergência, indique à empresa o campo, o intervalo e a informação que precisa de conferência. Isso torna a solicitação mais precisa e ajuda na futura análise do tempo especial."],
+    ],
+    fonte: "Orientação do INSS sobre PPP eletrônico e períodos anteriores",
+    url: "https://www.gov.br/inss/pt-br/noticias/perfil-profissiografico-previdenciario-ppp-ja-esta-disponivel-no-meu-inss",
+  },
+  {
+    publicado: "2026-12-04",
+    slug: "pensao-por-morte-urbana-documentos-da-familia",
+    tema: "Pensão por morte",
+    titulo: "Pensão por morte urbana: quais documentos a família deve separar?",
+    resumo: "Organize os documentos em três grupos para preparar o pedido: os que identificam o falecimento, os que mostram o vínculo familiar e os que esclarecem a situação previdenciária da pessoa falecida.",
+    secoes: [
+      ["Identifique quem vai pedir o benefício","Comece pela certidão de óbito e pelos documentos de identificação da pessoa falecida e de quem fará o pedido. Confira a grafia dos nomes, as datas e o CPF. Em seguida, identifique a relação familiar de cada possível dependente. A certidão de nascimento de um filho e a certidão de casamento do cônjuge respondem a perguntas diferentes, ainda que façam parte do mesmo conjunto de documentos."],
+      ["Se havia união estável, organize as provas por data","Para quem vivia em união estável, vale reunir documentos que ajudem a demonstrar a convivência no período relevante. Por exemplo, separe o cadastro de dependente em plano de saúde e os comprovantes de residência do casal. Anote o que cada registro mostra e a data a que se refere. A suficiência das provas depende do caso; uma pasta com documentos de épocas diferentes permite identificar tanto os períodos demonstrados quanto os que precisam de esclarecimento."],
+      ["Confira a situação previdenciária e guarde o protocolo","Se a pessoa falecida era aposentada, separe o número do benefício. Se trabalhava ou contribuía, reúna os registros disponíveis, como carteira de trabalho e comprovantes de contribuição. Se já havia saído do emprego, guarde a data de desligamento: ela ajuda a avaliar a situação na data do óbito. Para fazer o pedido, procure por “Pensão por morte urbana” no Meu INSS. Guarde o protocolo e acompanhe eventuais pedidos de documentação complementar."],
+    ],
+    fonte: "Solicitar pensão por morte urbana no INSS",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-pensao-por-morte-urbana",
+  },
+  {
     publicado: "2026-12-02",
     slug: "simulacao-de-aposentadoria-no-meu-inss",
     tema: "Planejamento previdenciário",
