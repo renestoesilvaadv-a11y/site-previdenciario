@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-09",
+    slug: "dois-empregos-aposentadoria-inss",
+    tema: "Planejamento previdenciário",
+    titulo: "Trabalhei em dois empregos ao mesmo tempo. Como isso entra na aposentadoria?",
+    resumo: "Veja como conferir os meses e os salários quando duas empresas recolheram INSS em seu nome.",
+    secoes: [
+      ["Quanto tempo entra na conta?","Imagine uma professora que trabalhou em uma escola particular de janeiro a dezembro e deu aulas em outra de julho a dezembro do mesmo ano. Se todos os meses forem válidos, ela terá doze meses de contribuição nesse período. Os seis meses em que deu aulas nas duas escolas já estão incluídos nesses doze. Essa conta vale para dois empregos vinculados ao INSS."],
+      ["O que acontece com os dois salários?","Nos meses em que os empregos coincidem, os salários de contribuição das duas atividades entram na soma, respeitado o teto previdenciário do mês. No exemplo da professora, se em agosto as bases de contribuição foram de R$ 2.000 em uma escola e R$ 1.500 na outra, o valor daquele mês para o cálculo é R$ 3.500. O valor final da aposentadoria depende também do restante do histórico e da regra aplicável."],
+      ["Como conferir no Meu INSS","Baixe o Extrato de Contribuição (CNIS) na versão com remunerações. Escolha um mês em que os empregos coincidiram e localize o valor informado por cada escola. Compare com a base de INSS de cada holerite. Repita a conferência nos meses em que mudou de emprego ou teve reajuste e separe os comprovantes de eventuais diferenças."],
+    ],
+    fonte: "Instituto de Previdência de Itapecerica da Serra — guia sobre tempo de contribuição",
+    url: "https://itaprev.itapecerica.sp.gov.br/wp-content/uploads/2026/03/Como-Adquirir-a-Minha-CTC.pdf",
+  },
+  {
+    publicado: "2026-12-09",
+    slug: "mei-quando-complementar-inss",
+    tema: "Planejamento previdenciário",
+    titulo: "Pago o DAS do MEI. Quando preciso complementar o INSS?",
+    resumo: "A resposta depende de como você pretende usar o período pago como microempreendedor individual.",
+    secoes: [
+      ["O que o DAS já cobre","Para o MEI que recolhe pela alíquota de 5%, a parte previdenciária do DAS é calculada sobre o salário mínimo. Esses recolhimentos podem contar para a aposentadoria por idade, observados os requisitos. Por isso, antes de pagar qualquer diferença, confira se os meses aparecem no extrato de contribuições e identifique qual regra de aposentadoria você pretende usar."],
+      ["Quando a complementação faz diferença","Pense em quem trabalhou com carteira assinada por muitos anos e depois abriu um MEI. Se a pessoa pretende usar os meses do MEI em uma regra de aposentadoria por tempo de contribuição aplicável ao seu caso, precisará complementar esses recolhimentos. Outro exemplo é o servidor vinculado a regime próprio que quer levar o período do MEI por meio de uma Certidão de Tempo de Contribuição."],
+      ["O que conferir antes de pagar","Para quem recolheu 5%, a complementação corresponde a mais 15% do salário mínimo que serviu de base em cada mês, com os juros cabíveis. A base continua sendo o salário mínimo daquele período. Liste os meses necessários e confirme o cálculo com o INSS. Pagar a diferença, por si só, não garante uma aposentadoria maior."],
+    ],
+    fonte: "INSS — contribuição e benefícios do microempreendedor individual",
+    url: "https://www.gov.br/inss/pt-br/saiba-mais/seus-direitos-e-deveres/categorias-de-segurados/microempreendedor-individual",
+  },
+  {
+    publicado: "2026-12-09",
+    slug: "cnis-mes-abaixo-do-salario-minimo",
+    tema: "Planejamento previdenciário",
+    titulo: "Meu CNIS mostra um mês abaixo do salário mínimo. Preciso pagar a diferença?",
+    resumo: "Entenda as três formas de ajuste e o que conferir antes de escolher uma delas no Meu INSS.",
+    secoes: [
+      ["Comece pelo mês indicado","Quem entrou em uma empresa no fim do mês pode encontrar no CNIS uma remuneração abaixo do salário mínimo. Para períodos a partir de novembro de 2019, confira o valor mínimo vigente naquele mês e some as remunerações registradas em todos os seus vínculos. Se faltou o salário de outro emprego, reúna o holerite para esclarecer a divergência antes de calcular uma diferença."],
+      ["Quais são as alternativas?","Se a soma realmente ficou abaixo do mínimo, o INSS prevê três possibilidades de ajuste. Você pode pagar o complemento, aproveitar a parcela que excedeu o mínimo em outro mês do mesmo ano ou agrupar remunerações abaixo do mínimo daquele ano. Por exemplo, se dois meses têm bases equivalentes à metade do mínimo cada, agrupá-los permite aproveitar um mês completo. Quem precisa dos dois meses para se aposentar deve comparar esse resultado com o da complementação individual."],
+      ["Como solicitar o ajuste","No Meu INSS, procure por “Ajustes para Alcance do Salário Mínimo”. Confira o ano, os meses escolhidos e quantos deles serão aproveitados. Segundo o INSS, os ajustes se tornam irreversíveis após o processamento. Para 2019, esse procedimento alcança apenas novembro e dezembro."],
+    ],
+    fonte: "INSS — ajustes para alcance do salário mínimo",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/ajustes-para-alcance-do-salario-minimo-emenda-constitucional-no-103-de-2019",
+  },
+  {
     publicado: "2026-12-08",
     slug: "extrato-de-emprestimo-consignado-inss",
     tema: "Empréstimo consignado",
