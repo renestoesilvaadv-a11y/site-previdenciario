@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-10",
+    slug: "salario-maternidade-adocao-guarda",
+    tema: "Salário-maternidade",
+    titulo: "Recebi a guarda para adoção. Já posso pedir salário-maternidade?",
+    resumo: "Veja em que momento fazer o pedido, qual documento apresentar e quem pode receber quando há dois adotantes.",
+    secoes: [
+      ["Preciso esperar a nova certidão de nascimento?","Se a Justiça já concedeu a guarda para fins de adoção, a pessoa segurada que se afasta da atividade pode pedir o benefício a partir da guarda. Leia o termo judicial e procure a indicação de que a guarda se destina à adoção. É esse documento que permite fazer o pedido nessa etapa. Se a adoção já foi concluída, o documento indicado pelo INSS é a nova certidão de nascimento emitida após a decisão."],
+      ["Quem pede quando o casal adota?","Imagine que um casal tenha recebido a guarda de dois irmãos no mesmo processo. O salário-maternidade pode ser concedido a um dos adotantes que cumpra os requisitos, inclusive ao pai adotante. Nesse exemplo, a adoção dos dois irmãos no mesmo processo dá origem a um benefício."],
+      ["Onde apresentar o termo","O pedido por adoção ou guarda para adoção é feito diretamente ao INSS, inclusive por quem trabalha com carteira assinada. No Meu INSS, procure o serviço de salário-maternidade correspondente à sua atividade. Ao anexar o termo, confira se estão legíveis os nomes, a finalidade da guarda e a data da decisão. Guarde o número do pedido para acompanhar a análise."],
+    ],
+    fonte: "INSS — salário-maternidade por adoção ou guarda",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/salario-maternidade/salario-maternidade",
+  },
+  {
+    publicado: "2026-12-10",
+    slug: "como-responder-exigencia-meu-inss",
+    tema: "Pedidos ao INSS",
+    titulo: "Meu pedido entrou em exigência. Como enviar os documentos ao INSS?",
+    resumo: "Aprenda a identificar o que falta, preparar uma cópia legível e confirmar o envio no pedido certo.",
+    secoes: [
+      ["O que o INSS está pedindo?","Uma exigência indica que o INSS precisa de uma informação ou de um documento para continuar a análise. Abra o pedido no Meu INSS e leia a mensagem inteira. Anote o prazo informado, o documento solicitado e, se houver, o período a comprovar. Se você tem dois pedidos em andamento, confira o número do protocolo antes de anexar qualquer arquivo."],
+      ["Como preparar o arquivo","Imagine que a exigência peça a página da carteira de trabalho com a data de saída de uma empresa. Abra a foto e tente ler a data, o nome do empregador e as anotações. Se o dedo cobriu um campo ou o reflexo apagou parte da escrita, refaça a imagem. O INSS orienta a digitalizar em cores, com a página inteira dentro do enquadramento."],
+      ["Como confirmar a resposta","Na opção de cumprir exigência, selecione o pedido, anexe o arquivo e confira se todas as páginas solicitadas aparecem. Escreva uma resposta curta identificando o documento e conclua o envio. Volte aos detalhes do pedido para acompanhar o andamento. Se tiver dificuldade para enviar pela internet, a Central 135 orienta sobre o agendamento para apresentar a documentação."],
+    ],
+    fonte: "INSS — como cumprir uma exigência",
+    url: "https://www.gov.br/inss/pt-br/noticias/precisa-cumprir-exigencia-saiba-como-realizar-o-procedimento",
+  },
+  {
+    publicado: "2026-12-10",
+    slug: "beneficio-inss-pagamento-nao-recebido",
+    tema: "Pagamento de benefícios",
+    titulo: "A data passou e meu benefício do INSS não caiu. O que conferir?",
+    resumo: "Confira o mês e o banco indicados no extrato e saiba como pedir ao INSS a emissão de um pagamento que ficou pendente.",
+    secoes: [
+      ["Qual pagamento ficou faltando?","Abra o Extrato de Pagamento no Meu INSS e encontre o mês a que o valor se refere. Anote a data prevista, o banco indicado e o número do benefício. Imagine que você receba aposentadoria e pensão: um depósito na conta pode corresponder apenas à pensão. Conferir os dois extratos ajuda a identificar exatamente qual pagamento procurar."],
+      ["O extrato indica pagamento, mas o dinheiro não apareceu","Compare o banco e a data do extrato do INSS com os registros da instituição indicada. Se o extrato aponta um crédito que você não localizou, apresente esses dados ao banco e guarde a resposta. Para explicar a situação depois, é mais útil indicar o benefício e o mês que faltou do que dizer apenas que o último depósito não entrou."],
+      ["Como pedir a emissão ao INSS","No Meu INSS, pesquise por “Solicitar Emissão de Pagamento não Recebido”. Selecione o serviço e siga as orientações para informar qual valor ficou pendente. O INSS também usa esse serviço para analisar a reativação de benefício suspenso ou cessado quando cabível. Guarde o protocolo e acompanhe a resposta nos detalhes do pedido."],
+    ],
+    fonte: "Gov.br — solicitar emissão de pagamento não recebido",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-emissao-de-pagamento-nao-recebido",
+  },
+  {
     publicado: "2026-12-09",
     slug: "dois-empregos-aposentadoria-inss",
     tema: "Planejamento previdenciário",
