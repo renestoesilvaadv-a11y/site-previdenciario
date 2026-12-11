@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-11",
+    slug: "aposentadoria-brasil-estados-unidos-periodos",
+    tema: "Previdência internacional",
+    titulo: "Trabalhei no Brasil e nos Estados Unidos. Como os dois períodos entram na aposentadoria?",
+    resumo: "O acordo entre os dois países permite considerar períodos de cobertura para verificar o direito ao benefício. Veja por onde começar a conferência.",
+    secoes: [
+      ["O que cada país analisa","Imagine alguém que trabalhou em uma fábrica no Brasil e depois em um restaurante nos Estados Unidos. O primeiro passo é levantar quais períodos ficaram registrados em cada sistema. Cada país verifica se a pessoa já cumpre os requisitos com seu próprio histórico. Quando falta tempo ou faltam créditos, o acordo permite considerar os períodos de cobertura reconhecidos pelo outro país, conforme as regras do benefício."],
+      ["Quantos créditos americanos preciso ter?","Para que os Estados Unidos considerem os períodos brasileiros, a Social Security Administration exige pelo menos seis créditos no sistema americano. Se uma pessoa tiver oito créditos americanos, por exemplo, ela ultrapassa esse mínimo para a análise pelo acordo. A concessão ainda depende do histórico brasileiro e dos demais requisitos. Quando a aposentadoria americana depende dessa soma, o benefício americano é parcial."],
+      ["O que separar antes do pedido","Reúna o extrato de contribuições brasileiro (CNIS) e o histórico de rendimentos da Social Security. Monte uma lista com as datas de trabalho e os empregadores em cada país. Marque os anos em que houve mudança de país ou em que faltam registros. Ao apresentar o pedido, informe que trabalhou nos dois países para que o órgão responsável possa consultar os períodos do outro sistema."],
+    ],
+    fonte: "Social Security Administration — acordo previdenciário entre Brasil e Estados Unidos",
+    url: "https://www.ssa.gov/international/Agreement_Pamphlets/brazil.html",
+  },
+  {
+    publicado: "2026-12-11",
+    slug: "aposentadoria-incapacidade-ajuda-acrescimo-25",
+    tema: "Aposentadoria por incapacidade",
+    titulo: "Preciso de ajuda para tomar banho e me alimentar. Quando cabe o acréscimo de 25%?",
+    resumo: "Saiba como apresentar ao INSS a necessidade permanente de auxílio de outra pessoa nas atividades diárias.",
+    secoes: [
+      ["Confira a modalidade da aposentadoria","O acréscimo de 25% se aplica à aposentadoria por incapacidade permanente, também chamada de aposentadoria por invalidez. O INSS avalia se a pessoa precisa de assistência permanente de terceiros. A carta de concessão ajuda a identificar a modalidade do benefício. A necessidade de ajuda também pode ser avaliada quando o próprio pedido de aposentadoria por incapacidade permanente está em análise."],
+      ["Como explicar a ajuda necessária","Imagine uma pessoa que, depois de perder os movimentos dos braços, depende de alguém para levar a comida à boca e para se lavar. Essas informações mostram como a limitação afeta sua rotina. Ao reunir os documentos médicos, confira se descrevem quais tarefas exigem auxílio, desde quando e com que frequência. Uma descrição fiel de um dia comum ajuda a entender o que o diagnóstico, sozinho, deixa em aberto."],
+      ["Como fazer o pedido","No Meu INSS, pesquise por “Acréscimo de 25%” e selecione o serviço ligado à aposentadoria por incapacidade permanente. Siga as orientações para apresentar os documentos e guarde o protocolo. Acompanhe os detalhes do pedido, pois o INSS pode convocar a pessoa para perícia médica e avaliação social."],
+    ],
+    fonte: "Gov.br — solicitar acréscimo de 25% na aposentadoria por incapacidade permanente",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-acrescimo-de-25-por-cento-na-aposentadoria-por-incapacidade-permanente-aposentadoria-por-invalidez",
+  },
+  {
+    publicado: "2026-12-11",
+    slug: "bpc-emprego-auxilio-inclusao",
+    tema: "BPC e trabalho",
+    titulo: "Recebo BPC e consegui um emprego. Quando posso pedir o auxílio-inclusão?",
+    resumo: "Entenda como a remuneração, o cadastro da família e o histórico do BPC entram na análise do pedido.",
+    secoes: [
+      ["Como ficam o salário e o benefício?","Imagine uma pessoa com deficiência que recebe o BPC e foi contratada como caixa de supermercado por um salário mínimo e meio. Nesse emprego, o BPC fica suspenso. Se ela cumprir os requisitos do auxílio-inclusão, poderá receber meio salário mínimo por mês junto com o salário do trabalho. O valor pago pelo supermercado está dentro do limite de dois salários mínimos, mas esse é apenas um dos critérios."],
+      ["O que conferir antes do pedido","O auxílio atende pessoas com deficiência moderada ou grave. Verifique se a atividade gera filiação obrigatória à Previdência, se o CPF está regular e se o Cadastro Único está atualizado. A análise também considera os critérios de manutenção do BPC, inclusive as regras de renda familiar. Separe os dados do vínculo e da remuneração para conferir as informações declaradas."],
+      ["E se meu BPC já foi suspenso?","O INSS também prevê a análise para quem teve o BPC suspenso ou cessado nos últimos cinco anos por ter começado a exercer atividade remunerada. Consulte a data e o motivo registrados na decisão anterior. No Meu INSS, procure por “Auxílio-Inclusão” e acompanhe a resposta no pedido."],
+    ],
+    fonte: "INSS — auxílio-inclusão à pessoa com deficiência",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-assistenciais/auxilio-inclusao-a-pessoa-com-deficiencia",
+  },
+  {
     publicado: "2026-12-10",
     slug: "salario-maternidade-adocao-guarda",
     tema: "Salário-maternidade",
