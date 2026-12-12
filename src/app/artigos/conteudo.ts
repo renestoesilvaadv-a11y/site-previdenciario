@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-12",
+    slug: "inss-negou-como-escrever-recurso-ordinario",
+    tema: "Recurso administrativo",
+    titulo: "O INSS negou meu benefício. O que escrever no recurso?",
+    resumo: "Veja de quando começa o prazo e como relacionar o motivo da negativa com os documentos do seu pedido.",
+    secoes: [
+      ["Qual decisão você quer contestar?","Abra a comunicação do INSS e identifique o número do benefício, a razão da negativa e a data em que você tomou conhecimento do resultado. Essa última data importa porque o prazo para apresentar o recurso ordinário é de 30 dias a partir da ciência da decisão. Se você fez mais de um pedido, confira qual deles corresponde à carta que pretende contestar."],
+      ["Como explicar a discordância","Imagine que o INSS deixou de contar um emprego no cálculo da sua aposentadoria. Informe o nome da empresa, as datas de entrada e saída e a página da carteira de trabalho em que aparece o registro. Em seguida, diga o que pede à Junta de Recursos, por exemplo, que examine aquele vínculo e refaça a contagem. Quem lê passa a saber qual ponto conferir e onde encontrar a prova."],
+      ["Onde apresentar o recurso","Entre no Meu INSS e procure por “Recurso Ordinário (Inicial)”. Identifique a decisão, apresente suas razões e anexe cópias legíveis dos documentos que as sustentam. Guarde o protocolo. O recurso é encaminhado à Junta de Recursos, primeira instância do Conselho de Recursos da Previdência Social."],
+    ],
+    fonte: "Gov.br — apresentar recurso ordinário inicial",
+    url: "https://www.gov.br/pt-br/servicos/apresentar-recurso-ordinario-inicial",
+  },
+  {
+    publicado: "2026-12-12",
+    slug: "validar-inss-facultativo-baixa-renda",
+    tema: "Contribuições ao INSS",
+    titulo: "Cuido da minha casa e paguei 5% ao INSS. Como validar esses meses?",
+    resumo: "Entenda quais condições o INSS verifica no período das contribuições e como pedir a análise pelo Meu INSS.",
+    secoes: [
+      ["Quem pode usar a alíquota de 5%?","A contribuição de facultativo de baixa renda atende a pessoa que se dedica exclusivamente ao trabalho doméstico na própria residência, sem renda própria e sem atividade remunerada. A renda mensal da família deve ser de até dois salários mínimos. Para esse cálculo, o INSS desconsidera o Bolsa Família. A pessoa também precisa estar inscrita no Cadastro Único e manter os dados atualizados a cada dois anos."],
+      ["Por que conferir o período de cada guia?","Imagine que você cuidou da sua casa durante um ano e, em setembro, começou a trabalhar como diarista. Para analisar os carnês daquele ano, separe os meses anteriores e posteriores ao início do trabalho remunerado. Confira também desde quando a inscrição no Cadastro Único estava válida. A situação de hoje pode ser diferente daquela que existia quando cada guia foi paga."],
+      ["Como solicitar a validação","No Meu INSS, procure por “Validar Contribuições de Facultativo Baixa Renda”. Tenha à mão os comprovantes de pagamento e as datas do cadastro e de suas atualizações. Depois de receber a decisão, confira quais meses o INSS aceitou. Se algum ficou pendente, leia o motivo antes de recolher uma nova guia para o mesmo mês."],
+    ],
+    fonte: "Gov.br — validar contribuições de facultativo baixa renda",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-validacao-de-facultativo-baixa-renda",
+  },
+  {
+    publicado: "2026-12-12",
+    slug: "valor-aposentadoria-pendente-apos-falecimento",
+    tema: "Direitos da família",
+    titulo: "Meu pai faleceu antes de receber a aposentadoria do mês. Quem pode pedir o valor?",
+    resumo: "Saiba o que o INSS chama de resíduo e quais documentos a família deve conferir antes de fazer o pedido.",
+    secoes: [
+      ["O que ficou devido até o falecimento?","O INSS chama de resíduo a quantia a que o titular já tinha direito e que ficou sem pagamento até a data da morte. Imagine que seu pai tenha falecido poucos dias antes do depósito habitual. A data prevista no calendário, sozinha, não indica quanto cabe à família. Identifique o benefício e o último pagamento para que o INSS apure o valor devido até o falecimento."],
+      ["Quem apresenta o pedido?","Se houver dependente habilitado à pensão por morte, é a ele que o INSS destina o resíduo. Por exemplo, se a mãe já recebe pensão pelo falecimento do pai, esse dado importa para definir quem fará o pedido. Na ausência de dependentes habilitados, os herdeiros podem solicitar o pagamento mediante alvará judicial ou escritura pública de partilha."],
+      ["Como localizar o serviço","A pessoa que vai requerer o valor deve entrar no Meu INSS com sua própria conta e procurar por “Valor não recebido até a data do óbito”. Separe os dados do titular e os documentos correspondentes à sua condição de dependente ou herdeiro. Guarde o protocolo para acompanhar a resposta específica sobre o pagamento pendente."],
+    ],
+    fonte: "Gov.br — solicitar pagamento de valor não recebido até a data do óbito",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-valor-nao-recebido-ate-a-data-do-obito-do-beneficiario",
+  },
+  {
     publicado: "2026-12-11",
     slug: "aposentadoria-brasil-estados-unidos-periodos",
     tema: "Previdência internacional",
