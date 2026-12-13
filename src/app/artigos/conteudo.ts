@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-13",
+    slug: "salario-familia-dois-filhos-valor-2026",
+    tema: "Salário-família",
+    titulo: "Tenho dois filhos. Quanto posso receber de salário-família em 2026?",
+    resumo: "Veja como usar a tabela do INSS para conferir o limite de remuneração do mês e o valor por filho no holerite.",
+    secoes: [
+      ["Por qual valor começar?","Na tabela vigente desde 1º de janeiro de 2026, a cota é de R$ 67,54 por dependente que atende aos requisitos. Para ter direito, a remuneração mensal do trabalhador deve ser de até R$ 1.980,38. Quem tem dois empregos precisa considerar as remunerações dos dois vínculos no mês. Para conferir um holerite antigo, consulte a linha da tabela que correspondia àquele período."],
+      ["Como fica a conta com dois filhos?","Considere uma empregada que trabalhou o mês inteiro, teve remuneração de R$ 1.900 e já cadastrou na empresa seus filhos de cinco e nove anos. Se os dois atendem às condições do benefício, o valor mensal é de R$ 135,08: duas cotas de R$ 67,54. Se apenas um dependente preencher os requisitos, o valor nesse exemplo será de uma cota."],
+      ["Onde pedir e o que conferir","Quem trabalha como empregado, inclusive doméstico, faz o pedido ao empregador. Tenha em mãos a certidão de nascimento de cada filho e confira a documentação exigida para a sua categoria. Se o valor no holerite diferir do esperado, pergunte ao setor responsável quais dependentes estavam cadastrados e qual remuneração foi considerada naquele mês."],
+    ],
+    fonte: "INSS — tabela de remuneração e cotas do salário-família",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/salario-familia/valor-limite-para-direito-ao-salario-familia",
+  },
+  {
+    publicado: "2026-12-13",
+    slug: "aposentadoria-idade-deficiencia-comprovar-periodo",
+    tema: "Aposentadoria da pessoa com deficiência",
+    titulo: "Trabalhei antes e depois da deficiência. Quais anos contam na aposentadoria por idade?",
+    resumo: "A data de início da deficiência faz diferença. Veja como comparar o histórico de trabalho com os documentos que mostram sua evolução.",
+    secoes: [
+      ["Quais requisitos precisam coincidir?","Nessa modalidade do INSS, a idade mínima é de 55 anos para mulheres e 60 para homens. É preciso comprovar pelo menos 15 anos de contribuição na condição de pessoa com deficiência, além da carência de 180 contribuições mensais. Os anos trabalhados antes do início da deficiência podem integrar o histórico previdenciário, mas os 15 anos específicos precisam corresponder a períodos trabalhados ou contribuídos já nessa condição."],
+      ["Um exemplo com duas datas diferentes","Uma costureira de 55 anos tem 20 anos de contribuição. Se a avaliação reconhecer a deficiência apenas nos últimos dez, ela ainda não terá os 15 anos exigidos nessa condição. Se houver registros de que as limitações já estavam presentes antes do laudo mais recente, vale reuni-los para a avaliação do período anterior."],
+      ["Como organizar os documentos","No extrato de contribuições, assinale as datas dos vínculos. Ao lado de cada período, anote quais documentos ajudam a mostrar a deficiência naquela época, como relatórios de acompanhamento e registros de adaptações no trabalho. Um relatório datado que descreva as dificuldades vividas no período ajuda a reconstruir o histórico. O INSS analisa essa documentação na avaliação médica e funcional."],
+    ],
+    fonte: "INSS — aposentadoria por idade da pessoa com deficiência",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/aposentadorias/aposentadoria-por-idade-da-pessoa-com-deficiencia",
+  },
+  {
+    publicado: "2026-12-13",
+    slug: "encaminhamento-reabilitacao-profissional-inss",
+    tema: "Reabilitação profissional",
+    titulo: "A perícia me encaminhou para reabilitação profissional. O que acontece agora?",
+    resumo: "Entenda o que a equipe do INSS avalia e como explicar as tarefas que você fazia antes do afastamento.",
+    secoes: [
+      ["Para que serve o encaminhamento?","A reabilitação profissional ajuda o segurado a identificar atividades compatíveis com sua capacidade de trabalho. O encaminhamento costuma ocorrer na perícia de um benefício por incapacidade. A equipe considera o que a pessoa consegue fazer, sua experiência e as possibilidades de adaptação ou de preparação para outra atividade."],
+      ["O que contar no atendimento","Pense em um repositor que descarregava caixas, organizava prateleiras e conferia notas de entrega. Se ele passou a ter dificuldade para erguer peso, dizer apenas “trabalhava no mercado” deixa de fora parte da história. Vale explicar o peso e a frequência das cargas, quais movimentos ficaram difíceis e quais tarefas ainda consegue desempenhar, como conferir mercadorias sentado."],
+      ["Como acompanhar as próximas etapas","Consulte a convocação e anote a data, o local e os documentos solicitados. Durante o atendimento, confirme quais atividades de orientação ou treinamento foram indicadas para o seu caso. Ao concluir o processo com êxito, a pessoa pode receber o certificado de reabilitação profissional com as atividades para as quais foi capacitada. A contratação para uma vaga depende de uma etapa própria."],
+    ],
+    fonte: "INSS — reabilitação profissional",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/reabilitacao-profissional",
+  },
+  {
     publicado: "2026-12-12",
     slug: "inss-negou-como-escrever-recurso-ordinario",
     tema: "Recurso administrativo",
