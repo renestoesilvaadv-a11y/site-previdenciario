@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-14",
+    slug: "bpc-dois-idosos-mesma-familia",
+    tema: "Benefício assistencial",
+    titulo: "Meu marido recebe BPC. Posso pedir o meu ao completar 65 anos?",
+    resumo: "Veja como o INSS considera o benefício do cônjuge e as outras rendas de quem mora na casa.",
+    secoes: [
+      ["Como fica o benefício do primeiro titular?","Duas pessoas da mesma família podem receber o Benefício de Prestação Continuada (BPC). Cada uma precisa cumprir os requisitos e ter seu próprio pedido analisado. Para o BPC da pessoa idosa, a idade mínima é de 65 anos. Ao calcular a renda por pessoa, o INSS exclui o BPC que outro integrante da família já recebe."],
+      ["Uma conta para quem mora só com o cônjuge","Imagine que você e seu marido morem sozinhos e que o único dinheiro recebido no mês seja o BPC dele. Nesse exemplo, vocês dois fazem parte do grupo familiar. O benefício dele fica fora da soma e a renda considerada para o seu pedido é zero. Se houver outros rendimentos, como salário de trabalho, eles precisam ser informados para a análise."],
+      ["O que conferir antes de pedir","Verifique se o Cadastro Único está atualizado e se os nomes, o endereço e os rendimentos refletem a situação da casa. O critério geral de renda familiar é de até um quarto do salário mínimo por pessoa, observadas as regras de cálculo. No Meu INSS, procure o benefício assistencial à pessoa idosa e faça o pedido no CPF de quem completou a idade exigida."],
+    ],
+    fonte: "Ministério do Desenvolvimento e Assistência Social — dúvidas frequentes sobre o BPC",
+    url: "https://www.gov.br/mds/pt-br/acoes-e-programas/beneficio-de-prestacao-continuada-bpc/duvidas-frequentes",
+  },
+  {
+    publicado: "2026-12-14",
+    slug: "coordenacao-pedagogica-aposentadoria-professor",
+    tema: "Aposentadoria do professor",
+    titulo: "Saí da sala de aula para a coordenação. Esse tempo conta na aposentadoria do professor?",
+    resumo: "O local de trabalho e as funções exercidas ajudam a identificar quais períodos podem ser reconhecidos como magistério pelo INSS.",
+    secoes: [
+      ["Quando a coordenação pode contar?","O professor de carreira que passa a coordenar o trabalho pedagógico em uma escola de educação básica pode ter esse período reconhecido como magistério. A orientação do Conselho de Recursos da Previdência Social também alcança a direção de unidade escolar e o assessoramento pedagógico exercidos nessas condições. Por isso, vale identificar a escola, a etapa de ensino e as atribuições de cada período."],
+      ["O mesmo cargo pode envolver trabalhos diferentes","Pense em uma professora que lecionou no ensino fundamental e depois passou a orientar o planejamento das aulas na mesma escola. Ela pode apresentar os dois períodos para análise. Se mais tarde assumiu um posto na sede da secretaria municipal de educação, separe esse trecho do histórico. O Conselho distingue a escola de educação básica dos órgãos que administram a rede."],
+      ["Como pedir uma declaração útil à escola","Se a carteira de trabalho registra apenas “coordenadora”, peça que a declaração informe as datas, a unidade em que você atuou, o vínculo como professora e as atividades desempenhadas. Uma descrição como “orientava os docentes do ensino fundamental no planejamento das aulas” permite entender a função. Confira as datas com os registros funcionais antes de apresentar a documentação."],
+    ],
+    fonte: "Conselho de Recursos da Previdência Social — Enunciado 9",
+    url: "https://www.gov.br/previdencia/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/conselho-de-recursos-da-previdencia-social/enunciados-e-editais/enunciados/enunciados-1/enunciado-9.pdf",
+  },
+  {
+    publicado: "2026-12-14",
+    slug: "perdi-emprego-periodo-de-graca-inss",
+    tema: "Qualidade de segurado",
+    titulo: "Perdi o emprego. Por quanto tempo continuo protegido pelo INSS?",
+    resumo: "Entenda o período de graça e quais datas e registros ajudam a verificar se você ainda tinha cobertura quando precisou de um benefício.",
+    secoes: [
+      ["O que acontece depois do último emprego?","Quem deixa um emprego coberto pelo INSS mantém, em regra, a qualidade de segurado por até 12 meses após cessarem as contribuições. Esse intervalo é chamado de período de graça. Imagine que um trabalhador seja dispensado em março e fique incapacitado para trabalhar em julho do mesmo ano. O fim do contrato, por si só, não impede o pedido de benefício por incapacidade. O INSS também examina a incapacidade e a carência, quando exigida."],
+      ["Quando o prazo pode aumentar?","A lei prevê a extensão para até 24 meses se houver mais de 120 contribuições mensais sem uma interrupção que tenha causado perda da qualidade de segurado. O desemprego comprovado pode acrescentar outros 12 meses ao prazo aplicável. Para conferir essas possibilidades, reúna o extrato de contribuições, o documento de desligamento e registros do desemprego, como o comprovante do seguro-desemprego."],
+      ["E se eu pagava o INSS por conta própria?","Confira a categoria em que contribuía. Para o segurado facultativo, como um estudante sem atividade remunerada que optou por contribuir, a regra própria prevê até seis meses após cessarem as contribuições. Para identificar o dia exato da perda da qualidade, a lei considera também o vencimento da contribuição referente ao mês seguinte ao fim do prazo. Essa data merece atenção quando a incapacidade começou perto do limite."],
+    ],
+    fonte: "Lei nº 8.213/1991 — artigo 15, manutenção da qualidade de segurado",
+    url: "https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm",
+  },
+  {
     publicado: "2026-12-13",
     slug: "salario-familia-dois-filhos-valor-2026",
     tema: "Salário-família",
