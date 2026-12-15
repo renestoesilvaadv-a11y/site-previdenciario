@@ -12,6 +12,10 @@ const situations = [
     "icon": "M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M8 15l3 3 5-5",
     "links": [
       {
+        "href": "/planejamento-previdenciario",
+        "label": "Conhecer o planejamento previdenciário"
+      },
+      {
         "href": "/calculadora",
         "label": "Simular tempo de contribuição"
       },
