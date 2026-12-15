@@ -82,6 +82,10 @@ const situations = [
     "icon": "M3 11l9-8 9 8M5 10v11h14V10M9 21v-7h6v7",
     "links": [
       {
+        "href": "/calculadora-bpc",
+        "label": "Calcular a renda por pessoa para o BPC"
+      },
+      {
         "href": "/artigos/bpc-pessoa-com-deficiencia-cadastro-unico",
         "label": "Conferir o Cadastro Único da pessoa com deficiência"
       },
