@@ -1,4 +1,4 @@
-export const origens = ["inicio", "campanha", "calculadora", "contato", "escritorio", "outras"] as const;
+export const origens = ["acidente", "inicio", "campanha", "calculadora", "contato", "escritorio", "outras"] as const;
 export const posicoes = ["principal", "flutuante", "rodape", "resultado"] as const;
 type Origem = typeof origens[number];
 export type Posicao = typeof posicoes[number];
@@ -7,6 +7,7 @@ export function origemDaPagina(path: string): Origem {
   switch (path.replace(/\/$/, "")) {
     case "": return "inicio";
     case "/auxilio-doenca-negado": return "campanha";
+    case "/auxilio-acidente": return "acidente";
     case "/calculadora":
     case "/calculadora-previdenciaria": return "calculadora";
     case "/contato": return "contato";
