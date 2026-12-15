@@ -48,6 +48,10 @@ const situations = [
     "icon": "M6 3h9l4 4v14H6zM14 3v5h5M10 12l5 5m0-5-5 5",
     "links": [
       {
+        "href": "/calculadora-periodo-de-graca",
+        "label": "Conferir até quando mantive a qualidade de segurado"
+      },
+      {
         "href": "/auxilio-doenca-negado",
         "label": "Entender a negativa do auxílio-doença"
       },
