@@ -28,6 +28,7 @@ export default function AuxilioAcidente() {
           <p className="mt-5 max-w-2xl text-lg leading-8">Mesmo trabalhando, você pode ter dúvidas sobre o esforço extra para cumprir as mesmas tarefas. Entenda o que o INSS avalia e monte sua lista de documentos em quatro perguntas.</p>
           <div className="mt-7 flex flex-wrap items-center gap-6">
             <a href="#guia" className="rounded bg-[#e7c27d] px-5 py-3 font-semibold text-[#10283b] hover:bg-[#f1ce85]">Montar minha lista de documentos</a>
+            <Link href="/simulador-auxilio-acidente" className="underline underline-offset-4">Simular valor e atrasados</Link>
             <ContatoWhatsApp className="underline underline-offset-4">Contato pelo WhatsApp</ContatoWhatsApp>
           </div>
         </Container>

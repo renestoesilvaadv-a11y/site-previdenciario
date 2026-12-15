@@ -12,6 +12,7 @@ export default function CalculadoraPage() {
           >
             ← Voltar para o site
           </Link>
+          <Link href="/simulador-auxilio-acidente" className="py-2 text-amber-200 underline underline-offset-4">Simular auxílio-acidente →</Link>
           <Link href="/calculadora-bpc" className="py-2 text-amber-200 underline underline-offset-4">Calculadora de renda do BPC/LOAS →</Link>
         </div>
 

@@ -34,6 +34,10 @@ const situations = [
         "label": "Montar minha lista de documentos"
       },
       {
+        "href": "/simulador-auxilio-acidente",
+        "label": "Estimar o valor mensal e os atrasados"
+      },
+      {
         "href": "/artigos/auxilio-acidente-e-retorno-ao-trabalho",
         "label": "Entender o retorno ao trabalho"
       }
