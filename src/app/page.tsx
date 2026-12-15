@@ -6,13 +6,115 @@ import { Footer } from "@/components/layout/footer";
 import { Container } from "@/components/layout/container";
 
 
-const services = [
-  ["Aposentadorias", "Conferimos os períodos de trabalho e as contribuições registrados no CNIS para orientar o pedido de aposentadoria, inclusive de quem trabalhou no campo."],
-  ["Benefícios por incapacidade", "Orientamos sobre os documentos médicos e profissionais para pedidos de auxílio-doença e aposentadoria por incapacidade permanente."],
-  ["BPC/LOAS", "Analisamos a composição familiar, o Cadastro Único e a documentação da pessoa idosa ou com deficiência."],
-  ["Auxílio-acidente", "Avaliamos o histórico do acidente, as sequelas e as repercussões na atividade profissional."],
-  ["Pensão por morte", "Orientamos os dependentes sobre a documentação do vínculo familiar e o histórico previdenciário da pessoa falecida."],
-  ["Revisão e planejamento", "Conferimos a carta de concessão de quem já recebe benefício e estudamos cenários para quem está planejando a aposentadoria."],
+const situations = [
+  {
+    "title": "Quero planejar minha aposentadoria",
+    "icon": "M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M8 15l3 3 5-5",
+    "links": [
+      {
+        "href": "/calculadora",
+        "label": "Simular tempo de contribuição"
+      },
+      {
+        "href": "/artigos/como-conferir-o-cnis",
+        "label": "Conferir meu extrato do INSS (CNIS)"
+      }
+    ]
+  },
+  {
+    "title": "Fiquei com sequelas de um acidente",
+    "icon": "M9 3h6v6h6v6h-6v6H9v-6H3V9h6z",
+    "links": [
+      {
+        "href": "/auxilio-acidente",
+        "label": "Montar minha lista de documentos"
+      },
+      {
+        "href": "/artigos/auxilio-acidente-e-retorno-ao-trabalho",
+        "label": "Entender o retorno ao trabalho"
+      }
+    ]
+  },
+  {
+    "title": "O INSS negou meu pedido",
+    "icon": "M6 3h9l4 4v14H6zM14 3v5h5M10 12l5 5m0-5-5 5",
+    "links": [
+      {
+        "href": "/auxilio-doenca-negado",
+        "label": "Entender a negativa do auxílio-doença"
+      },
+      {
+        "href": "/artigos/inss-negou-como-escrever-recurso-ordinario",
+        "label": "Ler sobre o recurso ao INSS"
+      }
+    ]
+  },
+  {
+    "title": "Recebi uma exigência do INSS",
+    "icon": "M8 5H4v16h16V5h-4M8 3h8v5H8zM8 14l3 3 5-5",
+    "links": [
+      {
+        "href": "/artigos/como-responder-exigencia-meu-inss",
+        "label": "Como responder pelo Meu INSS"
+      },
+      {
+        "href": "/artigos/como-baixar-copia-do-processo-no-meu-inss",
+        "label": "Baixar uma cópia do processo"
+      }
+    ]
+  },
+  {
+    "title": "Trabalhei no campo",
+    "icon": "M12 22V10M12 16C5 16 3 12 3 7c6 0 9 4 9 9ZM12 12c0-7 4-9 9-9 0 6-3 9-9 9Z",
+    "links": [
+      {
+        "href": "/artigos/como-organizar-documentos-do-trabalho-rural",
+        "label": "Organizar as provas do trabalho rural"
+      }
+    ]
+  },
+  {
+    "title": "Tenho dúvidas sobre o BPC/LOAS",
+    "icon": "M3 11l9-8 9 8M5 10v11h14V10M9 21v-7h6v7",
+    "links": [
+      {
+        "href": "/artigos/bpc-pessoa-com-deficiencia-cadastro-unico",
+        "label": "Conferir o Cadastro Único da pessoa com deficiência"
+      },
+      {
+        "href": "/artigos/bpc-dois-idosos-mesma-familia",
+        "label": "BPC para dois idosos da mesma família"
+      }
+    ]
+  },
+  {
+    "title": "Perdi um familiar",
+    "icon": "M12 21C9 18 2 13 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 5-7 10-10 13Z",
+    "links": [
+      {
+        "href": "/artigos/pensao-por-morte-urbana-documentos-da-familia",
+        "label": "Documentos para pensão por morte urbana"
+      },
+      {
+        "href": "/artigos/valor-aposentadoria-pendente-apos-falecimento",
+        "label": "Consultar valores pendentes após o falecimento"
+      }
+    ]
+  },
+  {
+    "title": "Quero conferir o valor do benefício",
+    "icon": "M16 16l5 5M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0ZM7 8h6m-6 4h4",
+    "links": [
+      {
+        "href": "/artigos/como-ler-carta-de-concessao-do-inss",
+        "label": "Ler a carta de concessão"
+      },
+      {
+        "href": "/artigos/beneficio-veio-menor-como-conferir-o-extrato",
+        "label": "Verificar descontos no pagamento"
+      }
+    ]
+  }
 ];
 
 const questions = [
@@ -38,23 +140,38 @@ export default function Home() {
               <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
                 <ContatoWhatsApp className="rounded-md bg-[#e5bd6b] px-5 py-3 font-semibold text-[#10283b] hover:bg-[#f1ce85]">Falar com o escritório no WhatsApp</ContatoWhatsApp>
                 <Link href="/calculadora" className="py-2 underline decoration-[#c89f58] underline-offset-4">Simular tempo de contribuição</Link>
+                <a href="#areas" className="py-2 underline decoration-[#c89f58] underline-offset-4">Encontrar orientação por assunto</a>
               </div>
             </div>
             <Image src="/silva-firma.jpg" alt="Silva Firma de Advocacia" width={640} height={641} priority sizes="(min-width: 1024px) 440px, 90vw" className="mx-auto aspect-[2.5] w-full max-w-[440px] rounded-sm border border-[#a98c52]/40 object-cover lg:aspect-square" />
           </Container>
         </section>
-        <section id="areas">
-          <Container className="py-14 lg:py-20">
-            <h2 className="font-serif text-4xl">Áreas de atuação</h2>
-            <div className="mt-8 grid gap-x-10 gap-y-7 md:grid-cols-2 lg:grid-cols-3">
-              {services.map(([title, description]) => (
-                <article key={title} className="border-t border-[#bc9e65] pt-5">
-                  <h3 className="font-serif text-2xl">{title}</h3>
-                  <p className="mt-3 leading-7 text-slate-700">{description}</p>
-                  {title === "Auxílio-acidente" && <Link className="mt-3 inline-block underline underline-offset-4" href="/auxilio-acidente">Ver guia e documentos para auxílio-acidente</Link>}
-                  {title === "Benefícios por incapacidade" && <Link className="mt-3 inline-block underline underline-offset-4" href="/auxilio-doenca-negado">Orientações para quem teve o pedido negado</Link>}
+        <section id="areas" aria-labelledby="orientacao">
+          <Container className="py-12 lg:py-16">
+            <p className="text-sm font-semibold uppercase tracking-widest text-[#795b27]">Áreas de atuação</p>
+            <h2 id="orientacao" className="mt-3 font-serif text-4xl sm:text-5xl">Como podemos ajudar você hoje?</h2>
+            <p className="mt-4 text-lg text-slate-700">Escolha a situação mais próxima da sua para consultar um guia ou uma ferramenta.</p>
+            <div className="mt-8 grid gap-x-12 md:grid-cols-2">
+              {situations.map(({ title, icon, links }) => (
+                <article key={title} className="flex gap-4 border-t border-[#bc9e65] py-6">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round" className="mt-1 size-6 shrink-0 text-[#876326]">
+                    <path d={icon} />
+                  </svg>
+                  <div className="min-w-0 flex-1">
+                    <h3 className="mb-2 font-serif text-2xl leading-tight">{title}</h3>
+                    {links.map(({ href, label }) => (
+                      <Link key={href} href={href} className="group flex min-h-11 items-center justify-between gap-3 py-2 leading-6 underline decoration-[#bc9e65] underline-offset-4 hover:text-[#795b27] focus-visible:outline-2 focus-visible:outline-offset-2">
+                        {label}<span aria-hidden="true" className="text-xl text-[#876326] motion-safe:transition-transform motion-safe:group-hover:translate-x-1">→</span>
+                      </Link>
+                    ))}
+                  </div>
                 </article>
               ))}
+            </div>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-[#bc9e65] pt-6">
+              <p className="font-serif text-2xl">Sua dúvida é outra?</p>
+              <Link href="/artigos" className="py-2 underline underline-offset-4">Ver todos os artigos</Link>
+              <Link href="/contato" className="py-2 underline underline-offset-4">Falar com a equipe</Link>
             </div>
           </Container>
         </section>
