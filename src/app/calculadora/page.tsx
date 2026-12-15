@@ -5,13 +5,14 @@ export default function CalculadoraPage() {
   return (
     <div className="min-h-screen bg-[radial-gradient(circle_at_top,rgba(245,158,11,0.08),transparent_20%),linear-gradient(180deg,#020617_0%,#020617_45%,#0f172a_100%)] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
       <div className="mx-auto max-w-7xl">
-        <div className="mb-8 flex justify-center">
+        <div className="mb-8 flex flex-wrap items-center justify-center gap-5">
           <Link
             href="/"
             className="inline-flex items-center rounded-full border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
           >
             ← Voltar para o site
           </Link>
+          <Link href="/calculadora-bpc" className="py-2 text-amber-200 underline underline-offset-4">Calculadora de renda do BPC/LOAS →</Link>
         </div>
 
         <div className="mx-auto mb-10 max-w-4xl text-center text-white">
