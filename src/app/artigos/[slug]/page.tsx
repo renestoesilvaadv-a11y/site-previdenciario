@@ -39,6 +39,7 @@ export default async function ArtigoPage(props: Props) {
             <p className="mt-3 text-lg leading-8 text-slate-700">{texto}</p>
           </section>
         ))}
+        {artigo.slug === "perdi-emprego-periodo-de-graca-inss" && <Link href="/calculadora-periodo-de-graca" className="mb-8 inline-block rounded bg-[#10283b] px-5 py-3 font-semibold text-white">Simular meu período de graça</Link>}
         <aside className="border-t border-stone-300 pt-6">
           <h2 className="font-semibold">Fonte oficial</h2>
           <a href={artigo.url} className="mt-1 inline-block underline underline-offset-4">{artigo.fonte}</a>
