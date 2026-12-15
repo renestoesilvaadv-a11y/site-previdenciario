@@ -20,6 +20,10 @@ const situations = [
         "label": "Simular tempo de contribuição"
       },
       {
+        "href": "/calculadora-carencia",
+        "label": "Contar meses de carência do INSS"
+      },
+      {
         "href": "/artigos/como-conferir-o-cnis",
         "label": "Conferir meu extrato do INSS (CNIS)"
       }
