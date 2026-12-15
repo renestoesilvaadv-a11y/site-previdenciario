@@ -30,6 +30,10 @@ export default function CalculadoraPage() {
         </div>
 
         <CalculadoraHome />
+        <div className="mt-8 text-center text-slate-200">
+          <p>Quer entender o que pode mudar sua estimativa?</p>
+          <Link href="/planejamento-previdenciario#exemplo" className="mt-3 inline-block text-amber-200 underline underline-offset-4">Ver exemplo de planejamento previdenciário</Link>
+        </div>
       </div>
     </div>
   );

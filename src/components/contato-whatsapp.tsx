@@ -5,6 +5,7 @@ import type { ComponentProps } from "react";
 import { origemDaPagina, registrarClique, type Posicao } from "@/lib/whatsapp";
 
 const mensagens = {
+  planejamento: "Olá, li a página de planejamento previdenciário e gostaria de saber como funciona o atendimento.",
   acidente: "Olá, li o guia de auxílio-acidente e gostaria de informações sobre o atendimento.",
   inicio: "Olá, vim pela página inicial do escritório e gostaria de agendar um atendimento.",
   campanha: "Olá, li a página sobre auxílio-doença negado e gostaria de conversar com o escritório.",
