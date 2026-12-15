@@ -37,6 +37,7 @@ export default function Pagina() {
           <section>
             <h2 className="font-serif text-3xl">Para conferir o seu caso</h2>
             <div className="mt-5 grid gap-4 underline underline-offset-4">
+              <Link href="/calculadora-carencia">Calcular a carência após o reingresso</Link>
               <Link href="/artigos/perdi-emprego-periodo-de-graca-inss">Perdi o emprego. Por quanto tempo continuo protegido?</Link>
               <Link href="/artigos/como-conferir-o-cnis">Como conferir um vínculo no CNIS</Link>
               <Link href="/contato">Falar com o escritório</Link>
