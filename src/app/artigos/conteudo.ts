@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-15",
+    slug: "acidente-em-casa-carencia-auxilio-incapacidade",
+    tema: "Benefícios por incapacidade",
+    titulo: "Sofri um acidente em casa antes de completar 12 contribuições. Posso pedir benefício?",
+    resumo: "Entenda quando a carência é dispensada e como mostrar que a lesão impede você de realizar seu trabalho.",
+    secoes: [
+      ["O acidente precisa ter ocorrido no trabalho?","Um acidente de qualquer natureza pode dispensar a carência de 12 contribuições para o auxílio por incapacidade temporária. Isso inclui uma queda em casa. Ainda é preciso ter a qualidade de segurado, ou seja, estar coberto pelo INSS, e comprovar que o acidente causou incapacidade para o trabalho habitual por mais de 15 dias consecutivos."],
+      ["Como a profissão muda a análise?","Imagine uma cabeleireira empregada há três meses que fraturou o punho ao cair em casa. Para explicar o afastamento, faz diferença dizer que ela precisa segurar a tesoura, o secador e a escova durante os atendimentos. O registro da fratura identifica a lesão. A descrição dos movimentos comprometidos e do tempo de recuperação ajuda a esclarecer por que ela teve de parar de trabalhar."],
+      ["O que reunir para o pedido","Separe o registro do atendimento, o atestado e os exames relacionados ao acidente. Confira se as datas e o período de afastamento estão legíveis. No Meu INSS, procure o benefício por incapacidade temporária. Informe a atividade que exercia quando se acidentou e acompanhe o pedido para saber se o INSS solicitou documentos ou marcou perícia."],
+    ],
+    fonte: "INSS — auxílio por incapacidade temporária",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-por-incapacidade-temporaria",
+  },
+  {
+    publicado: "2026-12-15",
+    slug: "pensao-por-morte-filho-universitario-21-anos",
+    tema: "Pensão por morte",
+    titulo: "Faço faculdade. Minha pensão por morte do INSS continua depois dos 21 anos?",
+    resumo: "Veja qual data encerra, em regra, a cota do filho e em quais situações a lei prevê uma exceção.",
+    secoes: [
+      ["Qual data a família deve considerar?","Para o filho que recebe pensão por morte do INSS, a regra geral é que a cota individual termine quando ele completa 21 anos. A matrícula na faculdade, mesmo em curso de período integral, não prorroga o pagamento até a formatura ou até os 24 anos."],
+      ["E se o aniversário cair no meio do semestre?","Imagine que uma estudante complete 21 anos em abril e que seu curso termine em dezembro. Para planejar as despesas com mensalidade e transporte, a referência é o aniversário de abril. O calendário da faculdade não altera a duração da cota. Vale conferir na carta de concessão quem consta como dependente e consultar o extrato do benefício para identificar a que mês corresponde cada depósito."],
+      ["Quando a regra pode ser diferente?","A legislação prevê tratamento específico para o filho inválido ou com deficiência intelectual, mental ou grave. Se essa for a situação, reúna os registros que mostram desde quando a condição existe, além das avaliações já feitas pelo INSS. Esses documentos permitem examinar se a exceção se aplica àquele dependente."],
+    ],
+    fonte: "INSS — Portaria nº 991, artigo 511, sobre a cessação da cota individual",
+    url: "https://portalin.inss.gov.br/portaria991",
+  },
+  {
+    publicado: "2026-12-15",
+    slug: "desistir-aposentadoria-antes-primeiro-pagamento",
+    tema: "Aposentadoria",
+    titulo: "Minha aposentadoria foi concedida. Ainda posso desistir antes do primeiro pagamento?",
+    resumo: "Antes de decidir, confira o recebimento do benefício e os saques vinculados à aposentadoria.",
+    secoes: [
+      ["Quais são os dois pontos a conferir?","O INSS aceita o pedido de desistência da aposentadoria concedida quando o titular ainda não recebeu o primeiro pagamento nem sacou FGTS ou PIS/Pasep em razão da aposentadoria. Confira os dois fatos. Deixar o dinheiro da aposentadoria parado na conta, por si só, não esclarece se o primeiro pagamento já foi recebido."],
+      ["Se a dúvida começou com o valor da carta","Imagine que a carta indique um valor menor do que você esperava. Confira a data de início, os períodos de trabalho e os salários considerados. Identifique o que pretende resolver: corrigir dados usados no cálculo ou abrir mão da concessão. São pedidos com efeitos diferentes. Antes de optar pela desistência, confira o extrato do benefício e os registros bancários dos pagamentos e saques."],
+      ["Onde formalizar a decisão","No Meu INSS, pesquise por “Solicitar desistência”, escolha o benefício pelo número indicado na carta e siga as instruções para apresentar os documentos solicitados. Guarde o protocolo e acompanhe a decisão. Se o banco já registrou um crédito ou saque e você tem dúvida sobre a natureza da operação, esclareça a data e o motivo com a instituição antes de declarar essas informações ao INSS."],
+    ],
+    fonte: "Gov.br — solicitar desistência, encerramento ou renúncia de benefício",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-desistencia-encerramento-renuncia-de-beneficio",
+  },
+  {
     publicado: "2026-12-14",
     slug: "bpc-dois-idosos-mesma-familia",
     tema: "Benefício assistencial",
