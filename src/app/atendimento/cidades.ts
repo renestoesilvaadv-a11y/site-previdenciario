@@ -69,6 +69,52 @@ export const cidades = [
     "presencial": false
   },
   {
+    "slug": "ribeirao-preto-sp",
+    "nome": "Ribeirão Preto",
+    "uf": "SP",
+    "tema": "BPC da pessoa idosa e atualização do Cadastro Único",
+    "pergunta": "Como preparar a atualização do cadastro de uma pessoa idosa?",
+    "intro": "Se você ajuda um familiar em Ribeirão Preto, comece pela última comunicação recebida. Uma convocação para atualizar o Cadastro Único e uma exigência do INSS podem pedir providências diferentes. Anote o órgão que enviou o aviso, o prazo indicado e o número do protocolo.",
+    "passos": [
+      "Compare os dados do cadastro com a situação atual da casa. Anote quem mudou de endereço, passou a morar com a pessoa idosa ou deixou de fazer parte da residência.",
+      "Organize os documentos de identificação, o comprovante de residência e os registros de renda. Antes de ir à Central de Benefícios, confirme quais documentos levar e quem precisa comparecer.",
+      "Guarde o comprovante da atualização. Se também houver uma exigência no Meu INSS, abra o pedido e confira quais documentos ainda precisam ser apresentados."
+    ],
+    "duvida": "Um filho voltou a morar com a pessoa idosa. Como organizar as informações?",
+    "resposta": "Anote a data da mudança e separe os comprovantes de renda do filho. Informe a situação atual no atendimento cadastral e confira separadamente quem entra no cálculo da renda do BPC antes de usar a calculadora.",
+    "local": "Onde agendar o Cadastro Único em Ribeirão Preto?",
+    "orientacao": "A Prefeitura orienta agendar o atendimento da Central Administrativa de Benefícios Sociais (CABS) pelo telefone (16) 3605-2800 ou pessoalmente na Rua Prudente de Morais, 457, Centro. Confira os canais municipais antes de sair.",
+    "fonte": "Agendamento da CABS na Prefeitura",
+    "url": "https://www.ribeiraopreto.sp.gov.br/portal/assistencia-social/cabs",
+    "href": "/calculadora-bpc",
+    "acao": "Estimar a renda familiar por pessoa",
+    "lista": "bpc-idoso",
+    "presencial": false
+  },
+  {
+    "slug": "cravinhos-sp",
+    "nome": "Cravinhos",
+    "uf": "SP",
+    "tema": "Aposentadoria com tempo no serviço público e na iniciativa privada",
+    "pergunta": "Trabalhei na Prefeitura e em empresas. Como conferir meu tempo de contribuição?",
+    "intro": "Se você teve vínculos com o município de Cravinhos e com empresas privadas, faça uma linha do tempo antes de somar os períodos. Um contrato temporário e um cargo efetivo podem ter registros previdenciários diferentes.",
+    "passos": [
+      "Para cada vínculo, anote o empregador, a função, a data de ingresso e a de saída. Separe os contratos, atos de nomeação e desligamento e contracheques que tiver.",
+      "Compare cada intervalo com o extrato de contribuições (CNIS). Se houver uma lacuna, pergunte ao setor de pessoal qual era o regime previdenciário daquele vínculo e peça o histórico funcional.",
+      "Marque os meses em que trabalhou em dois lugares ao mesmo tempo. Se já solicitou uma Certidão de Tempo de Contribuição (CTC), confira os períodos registrados e o órgão de destino antes de fazer outra solicitação."
+    ],
+    "duvida": "Todo período municipal precisa de uma CTC?",
+    "resposta": "O primeiro passo é identificar o regime de origem e aquele em que se pretende usar o tempo. Para levar contribuições do INSS a um regime próprio, confira a emissão da CTC pelo INSS. Se o vínculo já era do INSS e será usado no próprio INSS, comece conferindo o CNIS.",
+    "local": "Como localizar o setor de pessoal de Cravinhos?",
+    "orientacao": "No portal Agiliza da Prefeitura, consulte a área Funcionários ou a opção Telefones Úteis. Confirme com o setor responsável se o documento que você procura pode ser solicitado pelo Protocolo Digital. Guarde o número do pedido.",
+    "fonte": "Portal Agiliza de Cravinhos",
+    "url": "https://cravinhos.sp.gov.br/",
+    "href": "/artigos/como-conferir-o-cnis",
+    "acao": "Conferir vínculos no CNIS",
+    "lista": "aposentadoria-urbana",
+    "presencial": false
+  },
+  {
     "slug": "guaranesia-mg",
     "nome": "Guaranésia",
     "uf": "MG",
