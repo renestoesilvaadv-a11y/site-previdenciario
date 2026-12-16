@@ -175,6 +175,7 @@ export default function Home() {
             <p className="text-sm font-semibold uppercase tracking-widest text-[#795b27]">Áreas de atuação</p>
             <h2 id="orientacao" className="mt-3 font-serif text-4xl sm:text-5xl">Como podemos ajudar você hoje?</h2>
             <p className="mt-4 text-lg text-slate-700">Escolha a situação mais próxima da sua para consultar um guia ou uma ferramenta.</p>
+            <Link href="/triagem" className="mt-5 inline-block rounded-xl bg-[#10283b] px-5 py-4 font-semibold text-white hover:bg-slate-700">Qual benefício do INSS posso solicitar? →</Link>
             <div className="mt-8 grid gap-x-12 md:grid-cols-2">
               {situations.map(({ title, icon, links }) => (
                 <article key={title} className="flex gap-4 border-t border-[#bc9e65] py-6">
