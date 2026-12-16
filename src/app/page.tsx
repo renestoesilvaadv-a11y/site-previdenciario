@@ -20,6 +20,10 @@ const situations = [
         "label": "Simular tempo de contribuição"
       },
       {
+        "href": "/simulador-transicao",
+        "label": "Comparar regras de aposentadoria"
+      },
+      {
         "href": "/calculadora-carencia",
         "label": "Contar meses de carência do INSS"
       },
