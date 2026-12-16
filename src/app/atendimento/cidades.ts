@@ -19,8 +19,7 @@ export const cidades = [
     "url": "https://www.saojoao.sp.gov.br/telefones-uteis",
     "href": "/simulador-transicao",
     "acao": "Comparar regras de transição",
-    "lista": "aposentadoria-urbana",
-    "presencial": true
+    "lista": "aposentadoria-urbana"
   },
   {
     "slug": "espirito-santo-do-pinhal-sp",
@@ -28,7 +27,7 @@ export const cidades = [
     "uf": "SP",
     "tema": "Incapacidade e retorno ao trabalho",
     "pergunta": "O que levar para avaliar um afastamento ou uma sequela?",
-    "intro": "Se a doença ou o acidente mudou sua rotina de trabalho, organize a história em três momentos. Para a primeira conversa online, basta ter as datas em mãos.",
+    "intro": "Se a doença ou o acidente mudou sua rotina de trabalho, organize a história em três momentos. Para a primeira conversa, basta ter as datas em mãos.",
     "passos": [
       "Antes do afastamento, descreva a função e duas tarefas frequentes. Por exemplo, carregar caixas ou permanecer em pé durante o turno.",
       "Durante o tratamento, ordene os atestados e exames por data. Destaque os períodos de repouso indicados e as decisões do INSS.",
@@ -42,8 +41,7 @@ export const cidades = [
     "url": "https://pinhal.sp.gov.br/carta-servico/22/centro-de-referencia-da-assistencia-social-otavio-benedito-dos-santos/",
     "href": "/auxilio-acidente",
     "acao": "Entender o auxílio-acidente",
-    "lista": "incapacidade-temporaria",
-    "presencial": false
+    "lista": "incapacidade-temporaria"
   },
   {
     "slug": "sao-jose-do-rio-pardo-sp",
@@ -65,8 +63,7 @@ export const cidades = [
     "url": "https://saojosedoriopardo.sp.gov.br/unidades-socioassistencial/",
     "href": "/artigos/pensao-por-morte-urbana-documentos-da-familia",
     "acao": "Consultar o guia da família",
-    "lista": "pensao-por-morte",
-    "presencial": false
+    "lista": "pensao-por-morte"
   },
   {
     "slug": "ribeirao-preto-sp",
@@ -88,8 +85,7 @@ export const cidades = [
     "url": "https://www.ribeiraopreto.sp.gov.br/portal/assistencia-social/cabs",
     "href": "/calculadora-bpc",
     "acao": "Estimar a renda familiar por pessoa",
-    "lista": "bpc-idoso",
-    "presencial": false
+    "lista": "bpc-idoso"
   },
   {
     "slug": "cravinhos-sp",
@@ -111,8 +107,7 @@ export const cidades = [
     "url": "https://cravinhos.sp.gov.br/",
     "href": "/artigos/como-conferir-o-cnis",
     "acao": "Conferir vínculos no CNIS",
-    "lista": "aposentadoria-urbana",
-    "presencial": false
+    "lista": "aposentadoria-urbana"
   },
   {
     "slug": "guaranesia-mg",
@@ -134,8 +129,7 @@ export const cidades = [
     "url": "https://cidassp.mg.gov.br/wp-content/uploads/2026/03/PMSB-Guaranesia.pdf#page=89",
     "href": "/artigos/como-organizar-documentos-do-trabalho-rural",
     "acao": "Organizar as provas rurais",
-    "lista": "aposentadoria-rural",
-    "presencial": false
+    "lista": "aposentadoria-rural"
   },
   {
     "slug": "guaxupe-mg",
@@ -157,8 +151,7 @@ export const cidades = [
     "url": "https://www.guaxupe.mg.gov.br/secretaria/5/secretaria-de-desenvolvimento-social",
     "href": "/calculadora-bpc",
     "acao": "Calcular a renda por pessoa",
-    "lista": "bpc-deficiencia",
-    "presencial": false
+    "lista": "bpc-deficiencia"
   }
 ];
 export const raiz = "https://www.silvafirmadeadvocacia.com.br/atendimento";

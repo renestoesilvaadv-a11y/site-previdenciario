@@ -18,7 +18,7 @@ async function cidade({params}:Props) {
 export async function generateMetadata(props:Props) {
   const c = await cidade(props);
   const title = "Advocacia previdenciária para " + c.nome + " (" + c.uf + ") | Silva Firma";
-  const description = c.tema + " em " + c.nome + ". " + c.pergunta + " Veja documentos, referências locais e como agendar atendimento " + (c.presencial ? "presencial ou online." : "online.");
+  const description = "Atendimento online e presencial para moradores de " + c.nome + ". Consultas presenciais em São João da Boa Vista (SP). " + c.tema + ".";
   const url = raiz + "/" + c.slug;
   return {title,description,alternates:{canonical:url},openGraph:{title,description,url,locale:"pt_BR",type:"article"}};
 }
@@ -32,7 +32,7 @@ export default async function Pagina(props:Props) {
         <Container className="py-10 md:py-14">
           <Link href="/atendimento" className="text-sm text-[#edca89] underline underline-offset-4">← Guias por cidade</Link>
           <h1 className="mt-6 max-w-4xl font-serif text-4xl leading-tight sm:text-5xl">Atendimento previdenciário para quem mora em {c.nome} · {c.uf}</h1>
-          <p className="mt-5 max-w-3xl text-lg leading-8 text-stone-200">{c.presencial ? "Atendimento presencial com agendamento em São João da Boa Vista ou online." : "A Silva Firma de Advocacia atende você online. O escritório fica em São João da Boa Vista (SP), onde também é possível agendar uma conversa presencial."}</p>
+          <p className="mt-5 max-w-3xl text-lg leading-8 text-stone-200">Atendimento online e presencial. Você pode conversar com a equipe pela internet ou agendar uma consulta no escritório em São João da Boa Vista (SP).</p>
         </Container>
       </section>
       <Container className="grid items-start gap-10 py-12 lg:grid-cols-[1.7fr_1fr]">
@@ -60,7 +60,7 @@ export default async function Pagina(props:Props) {
           </section>
           <section className="rounded-xl bg-[#10283b] p-6 text-white">
             <h2 className="font-serif text-2xl">Atendimento com o escritório</h2>
-            <p className="my-4 leading-7">Para agendar, informe o assunto e se já recebeu uma decisão do INSS. Não envie sua senha gov.br.</p>
+            <p className="my-4 leading-7">Ao agendar, diga se prefere atendimento online ou presencial e informe o assunto da consulta. Não envie sua senha gov.br.</p>
             <ContatoWhatsApp target="_blank" rel="noreferrer" className="inline-block rounded-lg bg-[#edca89] px-5 py-3 font-semibold text-[#10283b]">Conversar pelo WhatsApp ↗</ContatoWhatsApp>
           </section>
           <Link href="/triagem" className="block font-semibold underline underline-offset-4">Tenho dúvida sobre outro benefício →</Link>
