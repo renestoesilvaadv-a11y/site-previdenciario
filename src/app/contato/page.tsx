@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ContatoWhatsApp } from "@/components/contato-whatsapp";
 import { Header } from '@/components/layout/header'
 import { Container } from '@/components/layout/container'
@@ -35,7 +36,8 @@ export default function ContatoPage() {
                 <p className="text-sm font-semibold uppercase tracking-wide text-zinc-900">
                   Atendimento
                 </p>
-                <p className="mt-1">Presencial e on-line</p>
+                <p className="mt-1">Presencial em São João da Boa Vista (SP) e online em todo o Brasil.</p>
+                <Link href="/atendimento" className="mt-3 inline-block underline underline-offset-4">Consultar guias por cidade →</Link>
               </div>
             </div>
           </div>
