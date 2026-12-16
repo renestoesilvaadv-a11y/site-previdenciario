@@ -207,6 +207,7 @@ export default function Home() {
               <p>A Silva Firma de Advocacia atende em São João da Boa Vista, no interior de São Paulo. Na primeira conversa, você fala com um advogado sobre sua rotina de trabalho, suas contribuições ou a decisão que recebeu do INSS.</p>
               <p>A partir dessa conversa, indicamos quais documentos reunir e explicamos as alternativas para o seu caso.</p>
               <Link href="/contato" className="inline-block font-semibold underline underline-offset-4">Agendar atendimento</Link>
+              <Link href="/atendimento" className="block font-semibold underline underline-offset-4">Consultar guias por cidade →</Link>
             </div>
           </Container>
         </section>
