@@ -14,6 +14,7 @@ export function Header() {
           <Link href="/#areas">Áreas de atuação</Link>
           <Link href="/#sobre">O escritório</Link>
           <Link href="/#equipe">Equipe</Link>
+          <Link href="/ferramentas">Ferramentas</Link>
           <Link href="/calculadora">Calculadora</Link>
           <Link href="/documentos">Documentos</Link>
           <Link href="/artigos">Artigos</Link>

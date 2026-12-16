@@ -164,7 +164,7 @@ export default function Home() {
               <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
                 <ContatoWhatsApp className="rounded-md bg-[#e5bd6b] px-5 py-3 font-semibold text-[#10283b] hover:bg-[#f1ce85]">Falar com o escritório no WhatsApp</ContatoWhatsApp>
                 <Link href="/calculadora" className="py-2 underline decoration-[#c89f58] underline-offset-4">Simular tempo de contribuição</Link>
-                <a href="#areas" className="py-2 underline decoration-[#c89f58] underline-offset-4">Encontrar orientação por assunto</a>
+                <Link href="/ferramentas" className="py-2 underline decoration-[#c89f58] underline-offset-4">Ver todas as ferramentas</Link>
               </div>
             </div>
             <Image src="/silva-firma.jpg" alt="Silva Firma de Advocacia" width={640} height={641} priority sizes="(min-width: 1024px) 440px, 90vw" className="mx-auto aspect-[2.5] w-full max-w-[440px] rounded-sm border border-[#a98c52]/40 object-cover lg:aspect-square" />
