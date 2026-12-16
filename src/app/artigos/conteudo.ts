@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-16",
+    slug: "pericia-inss-internacao-hospitalar",
+    tema: "Perícia médica",
+    titulo: "Fui internado e tenho perícia marcada no INSS. Como pedir que o perito vá ao hospital?",
+    resumo: "Veja quem pode comparecer à agência e o que a família precisa apresentar no horário agendado.",
+    secoes: [
+      ["Quem vai à agência no dia marcado?","Se você está internado e tem perícia presencial agendada para um benefício por incapacidade, um representante pode comparecer à agência no seu lugar, na data e no horário da marcação. Ele apresenta os documentos e solicita a avaliação no hospital. O perito analisa o pedido e decide se cabe realizar o atendimento fora da agência."],
+      ["O que levar do hospital","Imagine que a perícia esteja marcada para quinta-feira e que a internação tenha começado na segunda. Peça ao hospital um documento que identifique o paciente e comprove que continua internado. Entregue ao representante os documentos de identificação necessários e os dados do agendamento. Anotar o nome do hospital, o endereço e a unidade em que o paciente está ajuda a indicar onde ele pode ser localizado."],
+      ["E se a pessoa estiver acamada em casa?","O INSS também prevê a possibilidade de perícia domiciliar. Nesse caso, o documento médico precisa explicar por que a pessoa está impossibilitada de se deslocar de casa até a agência. No atendimento, o representante pode confirmar como acompanhar a decisão sobre o local da perícia e receber as instruções para a avaliação."],
+    ],
+    fonte: "INSS — perícia de segurado acamado ou internado",
+    url: "https://www.gov.br/inss/pt-br/noticias/segurado-acamado-nao-precisa-ir-a-agencia-do-inss-para-fazer-pericia",
+  },
+  {
+    publicado: "2026-12-16",
+    slug: "pais-pensao-por-morte-dependencia-economica",
+    tema: "Pensão por morte",
+    titulo: "Meu filho pagava meu aluguel. Quando os pais podem receber pensão por morte?",
+    resumo: "O INSS considera a existência de dependentes com prioridade e a participação do filho no sustento dos pais.",
+    secoes: [
+      ["Quem tem prioridade?","Os pais integram a segunda classe de dependentes. Antes de analisar o sustento da mãe ou do pai, é preciso verificar se o filho falecido deixou alguém com direito na primeira classe, como cônjuge, companheiro ou filho que preencha os requisitos legais. A existência de dependente com direito nessa classe exclui os pais. Também é preciso verificar a situação previdenciária do falecido na data do óbito."],
+      ["Como mostrar quem pagava as despesas","Imagine que o contrato de aluguel esteja em nome da mãe, mas o filho fazia a transferência ao proprietário todos os meses. O contrato identifica a despesa da mãe. Os comprovantes identificam quem a pagava e com que frequência. Lidos em conjunto, esses registros ajudam a mostrar quanto a moradia dependia daquela ajuda. Os pais precisam demonstrar a dependência econômica, além do parentesco."],
+      ["O que organizar antes do pedido","Separe a certidão de óbito, a certidão que comprova a filiação e os documentos de sustento anteriores ao falecimento. Coloque os comprovantes em ordem de data e identifique a despesa de cada um. Se um extrato mostra apenas uma transferência entre contas da família, procure o recibo correspondente. Isso permite ao INSS entender a finalidade do pagamento ao analisar o conjunto das provas."],
+    ],
+    fonte: "INSS — pensão por morte e classes de dependentes",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/pensoes/pensao-por-morte",
+  },
+  {
+    publicado: "2026-12-16",
+    slug: "aposentado-trabalhando-desconto-inss",
+    tema: "Trabalho após a aposentadoria",
+    titulo: "Já me aposentei por idade e continuo empregado. Por que ainda descontam INSS?",
+    resumo: "Entenda a contribuição sobre o salário e o que acontece com os recolhimentos posteriores à aposentadoria.",
+    secoes: [
+      ["Por que o desconto continua no holerite?","Quem se aposenta por idade pelo INSS e continua trabalhando com carteira assinada em uma empresa privada permanece segurado obrigatório em relação ao emprego. Por isso, a empresa continua descontando a contribuição previdenciária sobre o salário. A obrigação decorre da atividade remunerada e está prevista no artigo 11, parágrafo 3º, da Lei nº 8.213/1991."],
+      ["Trabalhar mais alguns anos aumenta a aposentadoria?","Pense em um vendedor que se aposentou por idade em 2023 e continuou na mesma loja até 2026. Os descontos desses três anos são devidos pelo emprego. Eles não dão, por si sós, direito a substituir a aposentadoria por outra maior. O Supremo Tribunal Federal examinou justamente o uso de contribuições posteriores à concessão e firmou esse entendimento no Tema 503."],
+      ["Como identificar a origem de uma diferença","Se a dúvida for sobre o desconto mensal, consulte no holerite a remuneração usada como base da contribuição. Se for sobre o valor inicial da aposentadoria, separe a carta de concessão e os registros de trabalho anteriores ao início do benefício. Um salário antigo que ficou fora do cálculo original levanta uma questão diferente daquela dos recolhimentos feitos depois de se aposentar."],
+    ],
+    fonte: "Supremo Tribunal Federal — Tema 503, contribuições posteriores à aposentadoria",
+    url: "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=503",
+  },
+  {
     publicado: "2026-12-15",
     slug: "acidente-em-casa-carencia-auxilio-incapacidade",
     tema: "Benefícios por incapacidade",
