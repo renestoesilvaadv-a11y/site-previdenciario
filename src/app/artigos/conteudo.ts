@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-17",
+    slug: "procuracao-eletronica-consulta-meu-inss",
+    tema: "Meu INSS",
+    titulo: "Minha filha pode acompanhar meu pedido no Meu INSS sem usar minha senha?",
+    resumo: "Entenda como escolher o que sua filha pode consultar e por quanto tempo ela terá acesso.",
+    secoes: [
+      ["Como autorizar a consulta?","Você pode usar a procuração eletrônica para permitir que outra pessoa consulte seu pedido pelo site ou aplicativo Meu INSS. Cada pessoa usa a própria conta gov.br, de nível prata ou ouro. Quem vai consultar em seu nome também precisa ativar a verificação em duas etapas. Se sua filha iniciar o cadastro da procuração, a autorização só terá validade depois que você confirmar."],
+      ["Quais informações liberar?","Imagine que você pediu a aposentadoria e quer ajuda para acompanhar a resposta. Ao cadastrar a procuração, escolha a opção de consulta a pedidos e benefícios e defina a data de término. Há também uma opção para consultar documentos e serviços digitais. Confira as opções marcadas antes de confirmar."],
+      ["E quando o pedido terminar?","Se a decisão sair antes da data escolhida, você pode revogar a autorização pela sua conta gov.br. Essa procuração serve para consultas no Meu INSS. Para fazer um novo requerimento em seu nome, sua filha precisará verificar qual forma de representação o serviço aceita."],
+    ],
+    fonte: "INSS — como usar a procuração eletrônica no Meu INSS",
+    url: "https://www.gov.br/inss/pt-br/assuntos/saiba-o-passo-a-passo-para-acesso-ao-meu-inss-por-meio-de-procuracao-eletronica",
+  },
+  {
+    publicado: "2026-12-17",
+    slug: "auxilio-reclusao-renovar-declaracao-de-carcere",
+    tema: "Auxílio-reclusão",
+    titulo: "Meu filho recebe auxílio-reclusão. Quando preciso renovar a declaração de cárcere?",
+    resumo: "Saiba qual documento apresentar a cada três meses e o que fazer se a pessoa presa ganhar liberdade antes da próxima entrega.",
+    secoes: [
+      ["Qual é o prazo?","Para manter o auxílio-reclusão, o INSS orienta a apresentar, a cada três meses, a declaração que comprova a permanência da pessoa segurada na prisão. A falta desse documento pode suspender o pagamento. Peça a declaração atualizada à unidade prisional com antecedência e confira se ela identifica a pessoa presa e informa sua situação atual."],
+      ["Como entregar a declaração?","No Meu INSS, procure por “Renovar declaração de cárcere”. Selecione o serviço, siga as instruções para anexar a documentação e guarde o protocolo. Se você representa um filho menor, tenha em mãos os documentos de identificação e de representação que o serviço solicitar. Acompanhe a resposta em “Consultar Pedidos”. Se o sistema estiver indisponível, ligue 135."],
+      ["E se houver soltura entre duas entregas?","Imagine que você tenha enviado a declaração em dezembro e que o pai da criança ganhe liberdade em janeiro. Nesse caso, comunique a soltura imediatamente ao INSS. O mesmo cuidado vale na passagem para o regime aberto. Esperar a próxima renovação pode resultar em pagamento indevido."],
+    ],
+    fonte: "Portal Gov.br — renovar declaração de cárcere ou reclusão",
+    url: "https://www.gov.br/pt-br/servicos/renovar-declaracao-de-carcere-reclusao",
+  },
+  {
+    publicado: "2026-12-17",
+    slug: "converter-tempo-especial-antes-depois-reforma",
+    tema: "Aposentadoria",
+    titulo: "Trabalhei exposto a ruído antes e depois da reforma. Qual período pode virar tempo comum com acréscimo?",
+    resumo: "Veja como separar os períodos de um mesmo emprego para analisar a contagem de tempo na aposentadoria pelo INSS.",
+    secoes: [
+      ["Qual data divide a contagem?","A reforma da Previdência preservou a conversão em tempo comum do trabalho especial exercido até 13 de novembro de 2019, inclusive. Converter significa aplicar um fator ao período reconhecido como especial para calcular o tempo comum. O que define esse limite é a data em que você trabalhou. Por isso, um pedido feito hoje ainda pode incluir um período especial anterior à reforma."],
+      ["Como fica um emprego que atravessou a reforma?","Imagine uma operadora de máquinas que trabalhou no mesmo setor de 2016 a 2022. Se a exposição a ruído atender aos critérios legais e for comprovada, o trecho até 13 de novembro de 2019 pode ser convertido. O trecho a partir de 14 de novembro de 2019 pode contar como tempo comum sem esse acréscimo ou ser avaliado para aposentadoria especial."],
+      ["O que conferir nos documentos da empresa?","No Perfil Profissiográfico Previdenciário (PPP), confira as datas, a descrição do trabalho e os registros de exposição a ruído em cada período. Se houve mudança de setor ou de máquina, veja se o documento distingue essas fases. Isso ajuda a identificar quais anos precisam de esclarecimento antes de calcular o tempo para a aposentadoria."],
+    ],
+    fonte: "Emenda Constitucional 103/2019 — artigo 25, parágrafo 2º",
+    url: "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+  },
+  {
     publicado: "2026-12-16",
     slug: "pericia-inss-internacao-hospitalar",
     tema: "Perícia médica",
