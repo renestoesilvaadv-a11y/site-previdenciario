@@ -15,7 +15,7 @@ const mensagens = {
   outras: "Olá, vim pelo site e gostaria de agendar um atendimento.",
 };
 
-export function ContatoWhatsApp({ posicao = "principal", ...props }: Omit<ComponentProps<"a">, "href" | "onClick"> & { posicao?: Posicao }) {
+export function ContatoWhatsApp({ posicao = "principal", mensagem, ...props }: Omit<ComponentProps<"a">, "href" | "onClick"> & { posicao?: Posicao; mensagem?: string }) {
   const origem = origemDaPagina(usePathname());
-  return <a {...props} href={`https://wa.me/5519982498548?text=${encodeURIComponent(mensagens[origem])}`} onClick={() => registrarClique(origem, posicao)} />;
+  return <a {...props} href={`https://wa.me/5519982498548?text=${encodeURIComponent(mensagem ?? mensagens[origem])}`} onClick={() => registrarClique(origem, posicao)} />;
 }
