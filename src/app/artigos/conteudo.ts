@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-18",
+    slug: "estagio-bolsa-conta-aposentadoria",
+    tema: "Contribuições ao INSS",
+    titulo: "Recebo bolsa de estágio. Esses meses contam para a aposentadoria?",
+    resumo: "Entenda quando o estudante pode começar a contribuir e o que muda se também tiver carteira assinada.",
+    secoes: [
+      ["A bolsa gera contribuição automática?","Em um estágio regular, receber a bolsa e assinar o termo de compromisso não gera, por si só, contribuição ao INSS. Imagine que uma estudante de 19 anos estagie de fevereiro a novembro e tenha apenas a bolsa como renda. Ao fim desses dez meses, o termo comprova que ela fez estágio, mas não acrescenta automaticamente dez meses ao seu tempo de contribuição."],
+      ["Como começar a contribuir durante o estágio?","Se o estágio é sua única atividade e você já tem 16 anos, pode contribuir por escolha própria, como segurado facultativo. No plano normal, a alíquota é de 20% sobre uma base escolhida entre o salário mínimo e o teto previdenciário. No simplificado, são 11% sobre o salário mínimo. Antes de emitir a guia, confira qual plano atende ao seu objetivo."],
+      ["E se eu conseguir um emprego durante o curso?","Se você passar a trabalhar com carteira assinada, a filiação ao INSS passa a ser obrigatória pelo emprego. Confira o desconto no contracheque e acompanhe o vínculo no extrato de contribuições do Meu INSS. Continuar estudando ou estagiando não exige um segundo recolhimento como facultativo."],
+    ],
+    fonte: "INSS — contribuição previdenciária durante o estágio",
+    url: "https://www.gov.br/inss/pt-br/assuntos/noticias/dia-do-estagiario-contribuir-para-o-inss-desde-cedo-pode-fazer-diferenca-no-seu-futuro",
+  },
+  {
+    publicado: "2026-12-18",
+    slug: "bpc-idoso-instituicao-longa-permanencia",
+    tema: "BPC/LOAS",
+    titulo: "Minha mãe foi morar em uma instituição de longa permanência. Ela perde o BPC?",
+    resumo: "Saiba como o acolhimento afeta o benefício e quais informações conferir depois da mudança.",
+    secoes: [
+      ["O que acontece com o benefício?","O acolhimento em uma instituição de longa permanência, por si só, não tira o direito ao BPC. O artigo 6º do regulamento do benefício protege tanto a pessoa idosa quanto a pessoa com deficiência nessa situação. Os demais critérios do BPC continuam valendo, inclusive os de renda e de cadastro."],
+      ["Como registrar a mudança de endereço?","Imagine que sua mãe tenha 72 anos, receba o BPC e tenha saído da casa da família para morar em uma instituição. Procure o posto do Cadastro Único do município para informar onde ela vive agora. Leve os dados da instituição e pergunte quais documentos são necessários para atualizar o endereço e registrar corretamente a situação familiar."],
+      ["E se chegar uma convocação do INSS?","Leia o motivo e o prazo indicados. Se a dúvida for sobre a residência, peça à instituição uma declaração com o endereço e a data de ingresso. Se o INSS estiver questionando a renda, reúna também os documentos relativos à renda apontada. Guarde o comprovante da atualização cadastral e o protocolo de qualquer resposta enviada."],
+    ],
+    fonte: "Decreto 6.214/2007 — Regulamento do BPC, especialmente o artigo 6º",
+    url: "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6214compilado.htm",
+  },
+  {
+    publicado: "2026-12-18",
+    slug: "mudei-de-cidade-local-pagamento-inss",
+    tema: "Pagamento de benefícios",
+    titulo: "Mudei de cidade. Como altero a agência do INSS ou o local de pagamento?",
+    resumo: "O caminho depende de como você deseja receber a aposentadoria: por cartão de benefício ou em uma conta bancária sua.",
+    secoes: [
+      ["Qual mudança você precisa fazer?","A agência do INSS que cuida da sua aposentadoria e a agência bancária onde você saca o dinheiro têm funções diferentes. Por exemplo, se você saiu de São João da Boa Vista para morar em Ribeirão Preto e quer transferir a agência do INSS responsável pelo benefício, pode pedir essa mudança pelo Meu INSS, mesmo que pretenda manter a mesma conta bancária."],
+      ["Como pedir pelo Meu INSS?","Entre com seu CPF, digite “Alterar local” na busca e abra o serviço “Alterar Local ou Forma de Pagamento”. Confira os dados e siga as instruções de reconhecimento facial para confirmar sua identidade. Esse serviço também permite passar a receber pelo cartão de benefício. Nessa modalidade, o beneficiário não escolhe o banco pagador."],
+      ["E para receber na minha conta?","Se você quer que a aposentadoria caia em uma conta-corrente ou poupança de sua titularidade, faça o pedido diretamente ao banco onde mantém essa conta. Guarde o protocolo e confira no extrato de pagamento do Meu INSS qual banco aparece para o próximo crédito antes de se deslocar para o saque."],
+    ],
+    fonte: "Portal Gov.br — alterar local ou forma de pagamento",
+    url: "https://www.gov.br/pt-br/servicos/alterar-local-ou-forma-de-pagamento",
+  },
+  {
     publicado: "2026-12-17",
     slug: "procuracao-eletronica-consulta-meu-inss",
     tema: "Meu INSS",
