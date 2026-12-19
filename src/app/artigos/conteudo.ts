@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-19",
+    slug: "novo-casamento-pensao-por-morte-inss",
+    tema: "Pensão por morte",
+    titulo: "Se eu casar de novo, perco a pensão por morte do INSS?",
+    resumo: "Veja o que acontece com a pensão que você já recebe e o que considerar se o segundo cônjuge também falecer.",
+    secoes: [
+      ["O novo casamento altera a pensão?","Quem recebe pensão por morte do INSS pelo falecimento do cônjuge pode se casar novamente ou constituir união estável. O novo relacionamento, por si só, não encerra o benefício. Continua valendo a duração da pensão concedida, que pode ter prazo determinado."],
+      ["E se a carta indicar uma data final?","Imagine que a carta de concessão informe que a pensão termina em setembro de 2028. Se você se casar em 2027, o casamento não antecipa o encerramento nem transforma a pensão em vitalícia. Para conferir a data prevista no seu caso, consulte os dados do benefício no Meu INSS."],
+      ["Posso receber duas pensões se ficar viúva outra vez?","Essa é outra situação. Se o novo cônjuge também era segurado do INSS e você preencher os requisitos para uma segunda pensão, em regra será preciso optar por uma delas. Antes de escolher, compare o valor mensal e a duração de cada benefício. Uma pensão com parcela maior pode ter menos pagamentos pela frente."],
+    ],
+    fonte: "Lei 8.213/1991 — artigos 77 e 124, inciso VI",
+    url: "https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm",
+  },
+  {
+    publicado: "2026-12-19",
+    slug: "certidao-saque-fgts-aposentadoria-meu-inss",
+    tema: "Aposentadoria",
+    titulo: "Me aposentei e pediram uma certidão para sacar o FGTS. Onde encontro?",
+    resumo: "O Meu INSS emite uma certidão específica. Veja como baixar o documento e o que fazer se ele ainda não aparecer.",
+    secoes: [
+      ["Qual documento procurar?","Se pediram um comprovante da aposentadoria para o saque do FGTS, procure a “Certidão para Saque de PIS/PASEP/FGTS”. Embora vários fundos apareçam no nome, trata-se de um único serviço. A certidão comprova a concessão do benefício para fins de saque. O saldo disponível deve ser conferido separadamente."],
+      ["Como baixar pelo celular ou computador?","Acesse o Meu INSS com seu CPF e senha. No campo de busca, escreva “Certidão para saque”, abra o serviço e baixe o arquivo. Confira o nome e os dados do benefício antes de apresentá-lo. Imagine que você tenha dois documentos salvos no celular, o extrato mensal da aposentadoria e a certidão. Se o atendimento pediu a certidão, selecione o arquivo que identifica expressamente a finalidade de saque."],
+      ["A aposentadoria saiu, mas o arquivo ainda não apareceu. E agora?","Segundo o portal Gov.br, a certidão é gerada automaticamente. Se ainda não estiver disponível, volte ao serviço em até sete dias. Se o sistema estiver indisponível, ligue 135. Guarde o arquivo baixado para poder apresentá-lo novamente."],
+    ],
+    fonte: "Portal Gov.br — solicitar certidão para saque de PIS/PASEP/FGTS",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-certidao-para-saque-de-pis-pasep-fgts",
+  },
+  {
+    publicado: "2026-12-19",
+    slug: "salario-maternidade-perda-gestacional-aborto-espontaneo",
+    tema: "Salário-maternidade",
+    titulo: "Tive um aborto espontâneo. Posso pedir salário-maternidade?",
+    resumo: "Entenda o período de afastamento, qual documento apresentar e quando fazer o pedido à empresa ou ao INSS.",
+    secoes: [
+      ["Quanto tempo o benefício cobre?","A segurada que precisa se afastar da atividade em razão de um aborto espontâneo pode receber salário-maternidade por duas semanas, contadas da data da perda. Se a documentação registrar parto com natimorto, a regra é diferente: o período previsto é de 120 dias. Essa distinção importa para que o pedido seja analisado pelo motivo correto."],
+      ["Que documento apresentar?","Para o aborto espontâneo, o documento indicado é o atestado médico que comprove a ocorrência. Confira se ele identifica você e registra a data da perda. Por exemplo, se você foi atendida na segunda e recebeu o atestado na quarta, confira se o documento permite identificar em qual dia o aborto ocorreu. Se houver dúvida no registro, peça esclarecimento ao serviço que prestou o atendimento."],
+      ["Faço o pedido na empresa ou no INSS?","Em regra, quem trabalha como empregada de empresa apresenta o atestado ao empregador. A empregada doméstica, a contribuinte individual e a empregada contratada por microempreendedor individual pedem o benefício diretamente ao INSS. No Meu INSS, procure por “Salário-Maternidade” e guarde o número do pedido para acompanhar a resposta."],
+    ],
+    fonte: "INSS — salário-maternidade, documentação, duração e local do pedido",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/salario-maternidade/salario-maternidade",
+  },
+  {
     publicado: "2026-12-18",
     slug: "estagio-bolsa-conta-aposentadoria",
     tema: "Contribuições ao INSS",
