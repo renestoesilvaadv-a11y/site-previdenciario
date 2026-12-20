@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-20",
+    slug: "auxilio-acidente-decimo-terceiro-2026",
+    tema: "Auxílio-acidente",
+    titulo: "Recebo auxílio-acidente. Onde confiro se o INSS pagou meu décimo terceiro de 2026?",
+    resumo: "Veja quais meses conferir no extrato e por que o abono de quem começou a receber durante o ano pode ser menor que uma parcela mensal.",
+    secoes: [
+      ["O auxílio-acidente dá direito ao abono?","Sim. O auxílio-acidente está entre os benefícios que dão direito ao décimo terceiro do INSS. O valor leva em conta o período em que o benefício foi devido no ano. Quem passou a recebê-lo em julho, por exemplo, pode encontrar um valor proporcional. Para conferir, tenha em mãos a data de início que consta na carta de concessão."],
+      ["Em qual extrato procurar?","Em 2026, quem já recebia o benefício até abril teve o abono antecipado em duas parcelas. Comece pelos extratos das competências de abril e maio. Para quem passou a receber após a antecipação, o INSS programou o pagamento em parcela única na folha de novembro. Parte dessa folha foi depositada no início de dezembro. Por isso, confira o mês de referência, mesmo que a data do crédito no banco seja outra."],
+      ["Como identificar o pagamento do meu benefício?","Abra o Extrato de Pagamento no Meu INSS, selecione o número do auxílio-acidente e procure o lançamento do décimo terceiro. Se houver mais de um benefício na família, consulte cada número separadamente. O BPC, por exemplo, não gera esse abono. Se a parcela esperada não aparecer, tenha o número do benefício e as competências consultadas à mão ao ligar para o 135."],
+    ],
+    fonte: "INSS — pagamento do décimo terceiro e calendário da folha de novembro de 2026",
+    url: "https://www.gov.br/inss/pt-br/assuntos/noticias/comeca-nesta-terca-24-o-pagamento-do-13o-salario-e-de-beneficios-e-auxilios-referentes-ao-mes-de-novembro/",
+  },
+  {
+    publicado: "2026-12-20",
+    slug: "resultado-pericia-incapacidade-nao-apareceu",
+    tema: "Benefício por incapacidade",
+    titulo: "Fiz a perícia do INSS hoje. Onde vejo a decisão se o resultado ainda não apareceu?",
+    resumo: "Saiba a partir de que horas consultar, o que ler no comunicado e quando procurar a Central 135.",
+    secoes: [
+      ["A que horas vale consultar?","O Ministério da Previdência orienta consultar o resultado a partir das 21h do dia da perícia. Imagine que você tenha sido atendido às 9h e, ao meio-dia, o aplicativo ainda mostre o pedido em análise. Nesse momento, a tela ainda não informa se o INSS concedeu ou negou o benefício. Faça nova consulta à noite."],
+      ["Qual opção mostra a decisão?","Entre no Meu INSS com a sua conta gov.br e procure por “Resultado de Benefício por Incapacidade”. Se houver mais de um pedido, confira qual deles corresponde à perícia que você acabou de fazer. Abra o comunicado e leia a decisão e o motivo. “Deferido” indica que o pedido foi aceito. Se houver uma data prevista para o fim do benefício, anote-a. “Indeferido” indica que o pedido foi negado."],
+      ["Já passou das 21h e a decisão continua indisponível. E agora?","Anote a data da perícia e o número do pedido. No horário de atendimento da Central 135, informe que você já compareceu e peça que verifiquem o motivo da pendência. Guarde o protocolo e a orientação recebida antes de iniciar outro pedido para o mesmo afastamento."],
+    ],
+    fonte: "Ministério da Previdência Social — consulta do resultado da perícia médica",
+    url: "https://www.gov.br/previdencia/pt-br/noticias/2024/agosto/como-saber-o-resultado-da-minha-pericia-medica/",
+  },
+  {
+    publicado: "2026-12-20",
+    slug: "servico-militar-reservista-tempo-aposentadoria",
+    tema: "Tempo de contribuição",
+    titulo: "Servi no Exército antes do primeiro emprego. O certificado de reservista vale para a aposentadoria?",
+    resumo: "A data e a duração do serviço militar indicam qual documento apresentar para que o INSS analise o período.",
+    secoes: [
+      ["Quando o certificado pode ser usado?","Para serviço nas Forças Armadas prestado até 13 de novembro de 2019, o certificado de reservista pode comprovar um período de até 18 meses. Confira se ele informa quanto tempo você efetivamente serviu. Quem apenas se alistou e foi dispensado não tem, só pelo alistamento, um período de serviço para acrescentar à aposentadoria."],
+      ["Como isso funciona para quem serviu um ano?","Imagine que você tenha servido por doze meses na década de 1990 e começado a trabalhar em uma fábrica no ano seguinte. Localize no certificado as anotações sobre a incorporação e o desligamento. Ao pedir a aposentadoria, identifique esse intervalo e apresente uma cópia legível, incluindo o verso se houver registros. Assim, o INSS pode avaliar o período anterior ao primeiro emprego."],
+      ["E se o serviço durou mais ou foi prestado depois da reforma?","Para período superior a 18 meses prestado até 13 de novembro de 2019, peça à Força em que serviu a Certidão de Tempo de Serviço Militar. Para serviço prestado a partir de 14 de novembro de 2019, a regra exige certidão expedida pelas Forças Armadas para a contagem desse tempo. Informe as datas exatas ao solicitar o documento, especialmente se o serviço atravessou essa mudança."],
+    ],
+    fonte: "Portaria DIRBEN/INSS 998 — artigo 8º, com a redação da Portaria 1.250/2024",
+    url: "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=30%2F12%2F2024&jornal=515&pagina=885#page=1",
+  },
+  {
     publicado: "2026-12-19",
     slug: "novo-casamento-pensao-por-morte-inss",
     tema: "Pensão por morte",
