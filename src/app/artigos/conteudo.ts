@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-21",
+    slug: "auxilio-acidente-seguro-desemprego-dispensa",
+    tema: "Auxílio-acidente",
+    titulo: "Recebo auxílio-acidente e fui demitido. Posso pedir seguro-desemprego?",
+    resumo: "Veja quais requisitos conferir depois da dispensa sem justa causa e qual documento usar no pedido.",
+    secoes: [
+      ["Preciso abrir mão do auxílio-acidente?","Você pode pedir o seguro-desemprego mantendo o auxílio-acidente. A regra do seguro-desemprego admite o recebimento dos dois. Isso importa para quem voltou a trabalhar após um acidente, ficou com uma sequela que reduziu sua capacidade de trabalho e, mais tarde, perdeu o emprego."],
+      ["O que ainda precisa ser verificado?","Imagine um operador de máquinas que recebia auxílio-acidente enquanto trabalhava com carteira assinada e foi dispensado sem justa causa. Para o primeiro pedido de seguro-desemprego como trabalhador formal, ele precisa ter recebido salários em pelo menos 12 dos 18 meses anteriores à dispensa. Também entram na análise os demais requisitos, como estar desempregado e não ter renda própria suficiente para seu sustento e o da família. O tempo exigido muda nos pedidos seguintes."],
+      ["Por onde começar o pedido?","Separe o requerimento de seguro-desemprego fornecido pela empresa e confira seu CPF. Você pode usar o número desse requerimento para solicitar o seguro na Carteira de Trabalho Digital. Se aparecer uma restrição por benefício previdenciário, confira qual benefício foi identificado na decisão e compare com a carta de concessão do INSS antes de apresentar recurso."],
+    ],
+    fonte: "Portal Gov.br — requisitos e solicitação do seguro-desemprego",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego",
+  },
+  {
+    publicado: "2026-12-21",
+    slug: "excluir-procurador-cadastrado-beneficio-inss",
+    tema: "Representação no INSS",
+    titulo: "Voltei a cuidar da minha aposentadoria. Como retiro o procurador cadastrado no INSS?",
+    resumo: "O procedimento depende de como você nomeou a pessoa que representava você perante o INSS.",
+    secoes: [
+      ["Qual serviço devo procurar?","Se você cadastrou um procurador no benefício e quer encerrar essa representação, entre no Meu INSS e procure “Atualizar Procurador e Representante Legal”. Indique o benefício e escolha a exclusão do procurador. Esse caminho atende, por exemplo, quem autorizou alguém a representá-lo durante uma viagem e já voltou a cuidar da própria aposentadoria."],
+      ["Preciso ir ao cartório?","Confira o documento usado para nomear o procurador. Se você fez uma procuração particular, o INSS orienta pedir a exclusão pelo próprio serviço. Se a procuração foi pública, lavrada em cartório, providencie a revogação no cartório e anexe o documento ao pedido no Meu INSS. Nesse caso, guarde tanto o comprovante do cartório quanto o protocolo enviado ao Instituto."],
+      ["Como conferir se a exclusão foi feita?","Acompanhe a resposta em “Consultar Pedidos”. Se houver exigência, confira qual documento o INSS solicitou. Se o antigo procurador também conhecia a senha da sua conta gov.br, altere-a. A mudança da senha protege o acesso à conta, e a conclusão do requerimento confirma a atualização do cadastro do benefício."],
+    ],
+    fonte: "INSS — como excluir um procurador e quais documentos apresentar",
+    url: "https://www.gov.br/inss/pt-br/noticias/procuracao-cadastrar-ou-excluir-um-procurador-pode-ser-feito-no-meu-inss/",
+  },
+  {
+    publicado: "2026-12-21",
+    slug: "gemeos-salario-maternidade-dois-empregos",
+    tema: "Salário-maternidade",
+    titulo: "Tive gêmeos. Recebo dois salários-maternidade?",
+    resumo: "Entenda como o INSS trata o nascimento de duas crianças no mesmo parto e o que muda para quem trabalha em dois empregos.",
+    secoes: [
+      ["Como funciona quando os bebês nascem no mesmo parto?","O nascimento de gêmeos em um único parto dá origem a um salário-maternidade por atividade coberta. Para quem tem um único emprego, a chegada do segundo bebê não dobra o pagamento nem transforma os 120 dias previstos como regra em 240. A quantidade de crianças e a quantidade de empregos são questões diferentes."],
+      ["E se eu trabalhar em duas empresas?","Imagine uma recepcionista que trabalha de manhã em uma clínica e à tarde em outra, com carteira assinada nas duas. Se os dois vínculos estão ativos e ela se afasta de ambos pelo parto, tem direito ao salário-maternidade relativo a cada emprego. O mesmo raciocínio vale se nasceu apenas uma criança."],
+      ["O que conferir antes de pedir?","Reúna as certidões de nascimento e confira se os empregos simultâneos aparecem na sua Carteira de Trabalho Digital e no extrato de contribuições do Meu INSS. Comunique o afastamento a cada empregador. Se receber orientação referente a apenas um vínculo, identifique o outro ao pedir esclarecimentos e tenha à mão os dados da empresa e a data de início do afastamento."],
+    ],
+    fonte: "INSS — salário-maternidade em parto múltiplo e atividades simultâneas",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/salario-maternidade/salario-maternidade",
+  },
+  {
     publicado: "2026-12-20",
     slug: "auxilio-acidente-decimo-terceiro-2026",
     tema: "Auxílio-acidente",
