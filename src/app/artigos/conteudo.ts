@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-22",
+    slug: "gps-paga-mes-errado-corrigir-competencia",
+    tema: "Contribuições ao INSS",
+    titulo: "Paguei o carnê do INSS com o mês errado. Como corrijo a guia?",
+    resumo: "Veja como identificar um erro na competência de uma GPS já paga e pedir a correção à Receita Federal.",
+    secoes: [
+      ["O mês do pagamento precisa coincidir com o mês da guia?","A competência é o mês ao qual a contribuição se refere. Suponha que você tenha pago em novembro uma contribuição de outubro. Se a guia indica 10/2026, a diferença entre as duas datas, sozinha, não indica erro. Se você pretendia recolher outubro e preencheu 11/2026, confira a guia e o comprovante bancário antes de fazer outro pagamento."],
+      ["Onde a pessoa física pede a correção?","Para corrigir uma Guia da Previdência Social (GPS) já paga, acesse “Meus Processos” na Receita Federal. Solicite um serviço por processo digital, entre na área “Regularização de impostos” e escolha “Retificar pagamento em GPS”. Anexe o comprovante do pagamento, identifique a competência preenchida e indique o mês e o ano corretos."],
+      ["Como acompanhar o resultado?","Guarde o número do processo e consulte a decisão na caixa postal da Receita. Depois do deferimento, confira se o mês aparece corretamente no extrato de contribuições do Meu INSS. A retificação preserva o total pago. Se também houver diferença de valor, ela precisa ser analisada separadamente."],
+    ],
+    fonte: "Receita Federal — retificação de pagamento em GPS",
+    url: "https://www.gov.br/pt-br/servicos/retificar-pagamento-em-gps-retgps",
+  },
+  {
+    publicado: "2026-12-22",
+    slug: "bpc-pessoa-com-deficiencia-contrato-aprendiz",
+    tema: "BPC/LOAS",
+    titulo: "Recebo BPC e consegui uma vaga de aprendiz. Posso ficar com o salário e o benefício?",
+    resumo: "Entenda por quanto tempo a pessoa com deficiência pode receber os dois e o que conferir se a empresa oferecer a efetivação.",
+    secoes: [
+      ["O que conferir antes de começar?","Leia o contrato e veja se ele identifica a contratação como aprendizagem profissional. A pessoa com deficiência que recebe o BPC pode acumular o benefício com a remuneração de aprendiz por até dois anos. Uma vaga anunciada como “primeiro emprego” pode ser uma contratação comum, com regras diferentes. Guarde a via assinada e informe a admissão ao INSS."],
+      ["Se eu trocar de empresa, o prazo recomeça?","O limite considera os períodos de recebimento conjunto, mesmo que haja uma pausa entre contratos. Por exemplo, quem recebeu salário de aprendiz e BPC juntos por oito meses e depois iniciou outra aprendizagem tem até dezesseis meses restantes de acumulação. Anotar o início e o fim de cada contrato ajuda a conferir essa conta."],
+      ["E se a empresa quiser me efetivar?","Confira a data de encerramento da aprendizagem e a data de início do emprego comum. Comunique a mudança ao INSS. A partir da efetivação, passa a valer a regra de suspensão do BPC pelo exercício de atividade remunerada. Se preencher os requisitos, você também pode pedir a análise do direito ao auxílio-inclusão."],
+    ],
+    fonte: "Ministério do Desenvolvimento e Assistência Social — BPC Trabalho",
+    url: "https://www.gov.br/mds/pt-br/acoes-e-programas/suas/servicos-e-programas/bpc-trabalho",
+  },
+  {
+    publicado: "2026-12-22",
+    slug: "pensao-por-morte-prazo-pedido-filho-viuva",
+    tema: "Pensão por morte",
+    titulo: "Passaram 90 dias do falecimento. Ainda posso pedir a pensão por morte?",
+    resumo: "Para um óbito ocorrido em 2026, o prazo que preserva o pagamento desde o falecimento depende de quem pede a pensão.",
+    secoes: [
+      ["O que muda depois de 90 dias?","Se você ficou viúvo ou viúva, ainda pode fazer o pedido. Pela regra geral, quando o requerimento é apresentado até 90 dias depois do óbito, a pensão, se concedida, é devida desde o falecimento. Se o pedido for posterior, o pagamento em regra começa na data do requerimento. Por isso, guarde o protocolo com a data em que o pedido foi feito."],
+      ["O prazo do filho é o mesmo?","Para filhos menores de 16 anos, a lei prevê até 180 dias para requerer a pensão desde o óbito. Imagine que uma mãe e seu filho de dez anos façam seus primeiros pedidos 100 dias após o falecimento do pai segurado. Nesse exemplo, a mãe já ultrapassou os 90 dias. Para o menino, o pedido ainda está dentro dos 180 dias. Confira se o protocolo identifica cada dependente que está pedindo a pensão."],
+      ["Como conferir a decisão?","Compare a data do óbito na certidão, a data do protocolo e a data de início do benefício indicada na concessão. O dia em que o dinheiro entrou no banco pode ser posterior a todas elas. Se o falecimento ocorreu há vários anos, confira a regra em vigor na data do óbito antes de aplicar os prazos atuais."],
+    ],
+    fonte: "INSS — prazos para requerer a pensão por morte",
+    url: "https://www.gov.br/inss/pt-br/noticias/pensao-por-morte-confira-os-prazos-para-pedir-e-a-duracao-do-beneficio/",
+  },
+  {
     publicado: "2026-12-21",
     slug: "auxilio-acidente-seguro-desemprego-dispensa",
     tema: "Auxílio-acidente",
