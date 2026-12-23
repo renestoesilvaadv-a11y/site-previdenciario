@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-23",
+    slug: "prorrogacao-auxilio-doenca-antes-de-terminar",
+    tema: "Benefício por incapacidade",
+    titulo: "Meu auxílio-doença termina em dez dias e ainda não consigo trabalhar. Quando peço a prorrogação?",
+    resumo: "Veja qual data usar para contar os últimos 15 dias do benefício e como encaminhar o pedido pelo Meu INSS.",
+    secoes: [
+      ["Qual data devo conferir?","Abra a comunicação de decisão e procure a data prevista para o fim do benefício por incapacidade temporária, também chamado de auxílio-doença. É essa data que orienta o prazo para pedir a prorrogação. O dia em que o banco deposita a parcela pode ser diferente. Se faltam dez dias para o encerramento e você continua sem condições de exercer sua atividade habitual, já está dentro dos últimos 15 dias para fazer o pedido."],
+      ["Como pedir a prorrogação?","Entre no Meu INSS, abra a área “Benefício por Incapacidade” e escolha a opção de prorrogação. Confira o número do benefício, conclua o pedido e guarde o protocolo. Se o sistema estiver indisponível, ligue para o 135 ainda dentro do prazo."],
+      ["O que preparar para a avaliação?","Pense em quais tarefas você continua sem conseguir realizar. Por exemplo, uma cozinheira que ainda não consegue permanecer em pé durante o turno pode explicar essa dificuldade e apresentar um relatório médico recente sobre sua recuperação. Separe os exames e acompanhe no Meu INSS as orientações sobre a perícia. O protocolo registra o pedido. A decisão sobre a continuidade do benefício vem depois da análise."],
+    ],
+    fonte: "Portal Gov.br — perícia de prorrogação do benefício por incapacidade",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-pericia-de-prorrogacao-e-transformacao-de-especie",
+  },
+  {
+    publicado: "2026-12-23",
+    slug: "certidao-inexistencia-dependentes-pensao-por-morte",
+    tema: "Documentos do INSS",
+    titulo: "Como comprovo que ninguém recebe pensão do INSS pela morte do meu pai?",
+    resumo: "Saiba qual certidão pedir com a sua própria conta, quais dados separar e o que o documento comprova.",
+    secoes: [
+      ["Qual é o nome do documento?","Procure a Certidão de Inexistência de Dependentes Habilitados à Pensão por Morte. Ela comprova que ninguém está recebendo do INSS uma pensão pela morte daquela pessoa. Imagine que o cartório tenha pedido essa informação durante o inventário. Mesmo que seu pai tenha deixado filhos, a certidão pode ser emitida se ninguém estiver habilitado a receber a pensão. A identificação dos herdeiros é uma questão separada."],
+      ["Quais dados separar?","Tenha em mãos o número da certidão de óbito, o CPF e o documento de identificação da pessoa falecida. Separe também seus documentos e os dos dependentes, conforme o caso. Se você estiver representando outra pessoa, verifique a documentação exigida para comprovar essa representação."],
+      ["Como fazer o pedido?","Acesse o Meu INSS com seu próprio CPF e senha. Na busca, escreva “Certidão de inexistência”, selecione o serviço e confira os dados da pessoa falecida antes de enviar. Guarde o protocolo e acompanhe a resposta em “Consultar Pedidos”. Se o sistema estiver indisponível, o canal de atendimento é o 135."],
+    ],
+    fonte: "Portal Gov.br — certidão de inexistência de dependentes habilitados à pensão por morte",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-certidao-de-inexistencia-de-dependentes-habilitados-a-pensao-por-morte",
+  },
+  {
+    publicado: "2026-12-23",
+    slug: "aposentadoria-especial-retorno-trabalho-exposicao",
+    tema: "Aposentadoria especial",
+    titulo: "Recebo aposentadoria especial. Posso aceitar uma vaga em outro setor da fábrica?",
+    resumo: "Entenda por que as condições da nova função importam e o que fazer se houver retorno à atividade nociva.",
+    secoes: [
+      ["O que verificar na proposta?","Quem recebe aposentadoria especial pode trabalhar em uma atividade comum, sem a exposição prejudicial que caracteriza o trabalho especial. Antes de aceitar a vaga, peça a descrição das tarefas, do local e dos agentes a que você ficará exposto. Mudar de empresa ou de cargo, por si só, não resolve essa questão."],
+      ["Como comparar as funções na prática?","Imagine um trabalhador que se aposentou pela exposição a ruído na produção e recebeu uma proposta para cuidar das compras da mesma fábrica. Se a nova função é exercida em um escritório sem exposição nociva, ele pode trabalhar e continuar recebendo a aposentadoria especial. Se o cargo de compras também exige acompanhar a produção dentro da área de risco, vale esclarecer com a empresa a frequência dessas visitas e as condições reais do posto."],
+      ["E se eu voltar a uma atividade especial?","O pagamento da aposentadoria especial deve ser suspenso durante o trabalho com exposição nociva. No Meu INSS, busque “Suspender aposentadoria” e selecione o serviço para retorno à atividade com exposição ao risco. Quando deixar essa atividade, você pode pedir a reativação. Guarde o documento que comprove quando a exposição terminou."],
+    ],
+    fonte: "Portal Gov.br — aposentadoria especial e retorno à atividade com exposição ao risco",
+    url: "https://www.gov.br/pt-br/servicos/suspender-a-aposentadoria-especial-para-retorno-a-atividade-com-exposicao-ao-risco",
+  },
+  {
     publicado: "2026-12-22",
     slug: "gps-paga-mes-errado-corrigir-competencia",
     tema: "Contribuições ao INSS",
