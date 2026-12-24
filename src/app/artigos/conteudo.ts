@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-24",
+    slug: "auxilio-acidente-calculo-aposentadoria",
+    tema: "Auxílio-acidente",
+    titulo: "Meu auxílio-acidente termina quando me aposento? Ele entra no cálculo?",
+    resumo: "Confira até que dia o auxílio é devido e onde procurar os valores considerados na aposentadoria do INSS.",
+    secoes: [
+      ["Qual data marca o fim do auxílio?","Pela regra atual, o auxílio-acidente é devido até a véspera do início da aposentadoria do INSS. Suponha que a carta de concessão indique 10 de dezembro como data de início, mas que o primeiro depósito só chegue em janeiro. Nesse exemplo, o último dia de direito ao auxílio é 9 de dezembro. A data do crédito no banco não altera essa conta."],
+      ["Como o auxílio entra no cálculo?","O artigo 31 da Lei 8.213 determina que o valor mensal do auxílio-acidente integre o salário de contribuição usado no cálculo da aposentadoria. Pense em um mês em que você trabalhou com carteira assinada e também recebeu o auxílio. Para conferir a base daquele mês, considere os dois valores, observados os limites legais. Isso não significa que a parcela inteira do auxílio será somada ao valor final da aposentadoria."],
+      ["O que comparar na prática?","Escolha um mês que entrou no cálculo e para o qual você tenha o contracheque e o extrato do auxílio. Compare esses documentos com a memória de cálculo da aposentadoria, levando em conta a atualização dos valores. Se houver diferença, anote o mês e o valor que parece faltar. Essa informação permite apontar exatamente o que precisa ser esclarecido."],
+    ],
+    fonte: "Lei 8.213/1991 — artigos 31 e 86",
+    url: "https://planalto.gov.br/ccivil_03/leis/l8213compilado.htm",
+  },
+  {
+    publicado: "2026-12-24",
+    slug: "carteira-beneficiario-inss-celular",
+    tema: "Meu INSS",
+    titulo: "Como comprovo pelo celular que recebo um benefício ativo do INSS?",
+    resumo: "Veja como emitir a carteira do beneficiário e o que o QR Code permite conferir quando você a apresenta.",
+    secoes: [
+      ["Quando a carteira serve?","Se um estabelecimento pedir um comprovante de que você é beneficiário do INSS, pergunte se aceita a carteira digital. Ela permite confirmar a situação do benefício sem levar um extrato bancário. Por exemplo, uma pensionista que queira usar uma vantagem oferecida por um parceiro pode apresentar a carteira e conferir com ele as condições da oferta."],
+      ["Como emitir e guardar uma cópia?","Entre no aplicativo ou site Meu INSS com sua conta gov.br e procure por “Carteira do Beneficiário”. Selecione sua foto, leia o aviso sobre o compartilhamento dos dados do benefício pelo QR Code e confirme a emissão. Você pode acessar a carteira novamente pelo mesmo serviço ou escolher a opção de baixar o PDF para guardá-lo no celular."],
+      ["E se pedirem o valor que recebo?","Confirme qual informação a instituição exige. Para demonstrar quanto o INSS pagou em um mês específico, o extrato de pagamento daquela competência é o documento mais adequado. A carteira atende quem tem benefício ativo no INSS, com a exceção indicada pelo serviço para o seguro-desemprego do pescador artesanal."],
+    ],
+    fonte: "Portal Gov.br — emitir carteira do beneficiário",
+    url: "https://www.gov.br/pt-br/servicos/emitir-carteira-do-beneficiario-meu-inss",
+  },
+  {
+    publicado: "2026-12-24",
+    slug: "isencao-ir-doenca-grave-apos-diagnostico-aposentadoria",
+    tema: "Aposentadoria e Imposto de Renda",
+    titulo: "Recebi o diagnóstico de câncer depois de me aposentar. Posso pedir isenção de Imposto de Renda?",
+    resumo: "Entenda quais rendimentos a isenção pode alcançar e como apresentar os documentos médicos pelo Meu INSS.",
+    secoes: [
+      ["A doença precisava existir na data da aposentadoria?","Não. A neoplasia maligna, nome usado na lei para o câncer, está entre as doenças que permitem pedir isenção de Imposto de Renda sobre os rendimentos da aposentadoria. Quem se aposentou em 2022 e recebeu o diagnóstico em 2026, por exemplo, pode fazer o pedido. A data posterior do diagnóstico não impede a análise."],
+      ["E se eu tiver outra renda?","Imagine que, além da aposentadoria, você receba aluguel de um imóvel. A isenção por doença grave se aplica aos rendimentos de aposentadoria abrangidos pela lei. O aluguel continua sujeito às regras tributárias próprias, assim como o salário de quem permanece em atividade. Separe os informes de cada fonte para identificar a qual pagamento corresponde cada desconto."],
+      ["Como encaminhar o pedido ao INSS?","No Meu INSS, procure por “Isenção do Imposto de Renda”. Anexe atestado, laudo ou relatório médico legível que identifique o diagnóstico. Se a documentação indicar a data em que a doença foi constatada, destaque essa informação no pedido. Guarde o protocolo e acompanhe a resposta. O pedido começa pela internet, e o INSS pode convocar você para perícia."],
+    ],
+    fonte: "Portal Gov.br — solicitar isenção do Imposto de Renda",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-isencao-do-imposto-de-renda",
+  },
+  {
     publicado: "2026-12-23",
     slug: "prorrogacao-auxilio-doenca-antes-de-terminar",
     tema: "Benefício por incapacidade",
