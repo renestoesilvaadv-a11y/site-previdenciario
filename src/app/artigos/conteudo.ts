@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-25",
+    slug: "mei-salario-paternidade-janeiro-2027",
+    tema: "Salário-paternidade",
+    titulo: "Sou MEI e meu filho nasce em janeiro de 2027. Como peço o salário-paternidade?",
+    resumo: "O INSS já divulgou as regras para o novo benefício. Veja quando ele começa, quanto dura o afastamento e qual documento apresentar.",
+    secoes: [
+      ["Quem poderá pedir em janeiro?","A partir de 1º de janeiro de 2027, o salário-paternidade passa a alcançar o microempreendedor individual que tiver qualidade de segurado do INSS. Isso significa estar coberto pela Previdência na data do nascimento. A regra dispensa um número mínimo de contribuições. Para o MEI, o valor é calculado com base nas contribuições previdenciárias."],
+      ["Preciso parar de trabalhar?","Sim. Em 2027, o período previsto é de dez dias, em regra. Imagine um eletricista que trabalha por conta própria e cujo filho nasce em janeiro. Para receber o benefício, ele deve se afastar dos serviços remunerados durante esse período. Se a mãe também tiver direito ao salário-maternidade, os dois podem receber seus respectivos benefícios ao mesmo tempo."],
+      ["Qual documento envio ao INSS?","Depois do nascimento, entre no Meu INSS com sua conta gov.br, abra “Novo Pedido” e procure por “Salário-paternidade”. Tenha a certidão de nascimento em mãos para preencher os dados e anexar o documento. Guarde o protocolo e acompanhe em “Consultar Pedidos”. O INSS também indica a Central 135 como canal para registrar o pedido."],
+    ],
+    fonte: "INSS — início, requisitos e pedido do salário-paternidade em 2027",
+    url: "https://www.gov.br/inss/pt-br/noticias/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027",
+  },
+  {
+    publicado: "2026-12-25",
+    slug: "bpc-renda-neto-adulto-mesma-casa",
+    tema: "BPC/LOAS",
+    titulo: "Meu neto adulto mora comigo. O salário dele entra no cálculo do meu BPC?",
+    resumo: "Registre quem realmente vive no endereço e confira quais dessas pessoas integram o grupo familiar considerado para o benefício.",
+    secoes: [
+      ["O salário do meu neto entra na soma?","Se ele é seu neto adulto, o parentesco e o endereço em comum, por si sós, não incluem o salário dele no cálculo da renda por pessoa do seu BPC. A lei define quem entra nessa conta. Entre os familiares que moram com você, a lista inclui cônjuge ou companheiro, pais e, na ausência deles, padrasto ou madrasta, irmãos solteiros, filhos e enteados solteiros e menores tutelados."],
+      ["Quem entra no divisor?","Imagine que na casa vivam apenas você, sua filha solteira e seu neto adulto assalariado. Para analisar o seu pedido, o grupo desse exemplo tem duas pessoas: você e sua filha. Somam-se as rendas computáveis de vocês duas e divide-se o resultado por dois. O neto adulto fica fora tanto da soma dos salários quanto da quantidade de pessoas usada na divisão."],
+      ["Como informar isso no cadastro?","Descreva a situação real da casa no Cadastro Único, inclusive o parentesco entre os moradores. Se a análise do INSS considerar a renda do neto, confira como ele foi identificado e quem entrou na conta. Tenha à mão as informações do cadastro, os documentos da família e a decisão para apontar a divergência com precisão."],
+    ],
+    fonte: "Ministério do Desenvolvimento e Assistência Social — cálculo da renda familiar para o BPC",
+    url: "https://www.gov.br/mds/pt-br/acoes-e-programas/beneficio-de-prestacao-continuada-bpc/como-calcular-a-renda-per-capita-familiar",
+  },
+  {
+    publicado: "2026-12-25",
+    slug: "aposentadoria-hibrida-somar-roca-cidade",
+    tema: "Aposentadoria híbrida",
+    titulo: "Saí da roça e trabalhei na cidade. Posso somar os dois períodos para me aposentar?",
+    resumo: "Veja quando a aposentadoria híbrida permite aproveitar os anos no campo e o que muda na idade exigida.",
+    secoes: [
+      ["Quando vale olhar os dois períodos juntos?","Quem trabalhou na agricultura familiar e depois teve emprego urbano pode pedir que o INSS analise os dois períodos para a aposentadoria por idade. Essa modalidade é conhecida como aposentadoria híbrida. Ela interessa, por exemplo, a quem não completou o tempo exigido só com o trabalho rural e tem anos de contribuição na cidade."],
+      ["Qual idade entra nessa conta?","Na aposentadoria híbrida, aplica-se a idade da regra urbana correspondente ao histórico do segurado. Imagine uma trabalhadora que passou oito anos na lavoura da família e depois doze em um supermercado. Se os períodos forem reconhecidos e não se sobrepuserem, ela poderá somá-los. Essa soma, sozinha, não dá acesso à idade reduzida da aposentadoria exclusivamente rural."],
+      ["Como apresentar essa trajetória?","Separe a data em que começou e terminou o trabalho no campo e a data do primeiro emprego na cidade. Para o trecho urbano, compare a carteira de trabalho com o extrato de contribuições do Meu INSS. Para o rural, identifique a propriedade, a atividade e as pessoas com quem trabalhava. Reúna os documentos da época que sustentam essas informações, como notas de venda da produção. No pedido, indique expressamente os dois períodos que deseja ver analisados."],
+    ],
+    fonte: "INSS — aposentadoria por idade rural e soma de períodos na modalidade híbrida",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/aposentadorias/aposentadoria-por-idade-do-trabalhador-rural",
+  },
+  {
     publicado: "2026-12-24",
     slug: "auxilio-acidente-calculo-aposentadoria",
     tema: "Auxílio-acidente",
