@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-26",
+    slug: "prova-de-vida-mensagem-whatsapp-como-conferir",
+    tema: "Prova de vida",
+    titulo: "Recebi uma mensagem sobre prova de vida. Como confiro se há uma pendência no INSS?",
+    resumo: "Veja onde confirmar o aviso por conta própria e como reconhecer uma cobrança falsa.",
+    secoes: [
+      ["O governo pode avisar pelo WhatsApp?","Pode. O Governo do Brasil usa seu canal oficial para informar quem precisa fazer a prova de vida. A comunicação também pode ser conferida na caixa postal do aplicativo gov.br. O aviso oficial pelo WhatsApp não cobra taxa nem envia link para regularizar o benefício. Uma foto de perfil com o símbolo do INSS, sozinha, não confirma a origem da mensagem."],
+      ["Como verificar sem abrir o link recebido?","Abra o Meu INSS pelo aplicativo que você já usa ou ligue para o 135 e consulte a situação do benefício. O INSS cruza informações de bases públicas para fazer a comprovação automaticamente. Se houver uma pendência, siga as orientações recebidas no canal oficial. O banco que paga o benefício também pode avisar pelo aplicativo ou pelo extrato."],
+      ["E se a mensagem exigir uma selfie ou um Pix?","Imagine que chegue um aviso de bloqueio para o dia seguinte, com um link para enviar a foto do rosto e pagar uma guia. Feche a conversa. Não envie documentos, senha, foto ou dinheiro ao remetente. Mesmo quando há uma pendência verdadeira, você pode verificá-la diretamente, sem usar o contato fornecido na mensagem."],
+    ],
+    fonte: "INSS — orientações sobre prova de vida e alertas de golpe",
+    url: "https://www.gov.br/inss/pt-br/inss-orienta-sobre-prova-de-vida-e-alerta-para-golpes",
+  },
+  {
+    publicado: "2026-12-26",
+    slug: "pensao-por-morte-ex-conjuge-alimentos-temporarios",
+    tema: "Pensão por morte",
+    titulo: "Meu ex pagava pensão alimentícia com prazo para terminar. Posso pedir pensão por morte?",
+    resumo: "A decisão que fixou os alimentos ajuda a identificar quem era o beneficiário e por quanto tempo a obrigação ainda existia.",
+    secoes: [
+      ["Quem recebia os alimentos?","Leia o trecho da decisão judicial que identifica a pessoa a quem os alimentos eram devidos. Se você recebia pensão alimentícia em seu próprio nome e seu ex era segurado do INSS quando faleceu, pode haver direito à pensão por morte. Se o depósito entrava na sua conta apenas porque você representava um filho menor, o beneficiário daqueles alimentos era o filho. A dependência de cada um é analisada separadamente."],
+      ["Até quando a pensão por morte pode durar?","Para um falecimento em 2026, se a obrigação judicial de pagar alimentos ao ex-cônjuge era temporária e ainda estava em vigor, a lei considera o prazo que restava na data da morte. Por exemplo, se faltavam oito meses, esse é o limite decorrente daquela obrigação. O benefício pode terminar antes se houver outra causa legal de encerramento."],
+      ["O que reunir para o pedido?","Separe a certidão de óbito, a decisão ou o acordo homologado que fixou os alimentos e os comprovantes de pagamento próximos ao falecimento. Se o prazo ou o valor mudou depois do divórcio, inclua a decisão mais recente. Isso permite verificar qual obrigação estava valendo quando seu ex faleceu."],
+    ],
+    fonte: "Lei 8.213/1991 — artigo 76, parágrafos 2º e 3º",
+    url: "https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm",
+  },
+  {
+    publicado: "2026-12-26",
+    slug: "seguro-defeso-pescador-artesanal-onde-pedir",
+    tema: "Proteção ao pescador artesanal",
+    titulo: "Sou pescador artesanal. Onde peço o seguro-defeso se o Meu INSS só mostra pedidos antigos?",
+    resumo: "Confira qual canal recebe novos pedidos e como acompanhar um protocolo que já estava em análise.",
+    secoes: [
+      ["Onde faço um pedido novo?","O seguro-defeso é o seguro-desemprego destinado a quem vive da pesca artesanal e cumpre os requisitos do benefício durante a paralisação da pesca. Para um novo pedido, acesse a Carteira de Trabalho Digital ou o Portal Emprega Brasil com sua conta gov.br. O Ministério do Trabalho e Emprego passou a cuidar desses requerimentos. A licença de pesca amadora, usada para lazer, por si só não dá direito ao seguro."],
+      ["E o protocolo que ficou no INSS?","Confira a qual período de defeso ele se refere. O serviço do Meu INSS continua disponível para consultar pedidos referentes a períodos anteriores a novembro de 2025 que já estavam em análise pelo Instituto. Por exemplo, quem acompanha um protocolo antigo e precisa pedir o benefício por uma nova paralisação deve identificar cada período e guardar os dois protocolos separadamente."],
+      ["Como acompanho a resposta do pedido atual?","Volte à Carteira de Trabalho Digital ou ao Portal Emprega Brasil para consultar a habilitação e o pagamento. Se houver indeferimento, leia o motivo indicado. Pelo próprio canal, é possível pedir revisão e anexar os documentos relativos à pendência. Se tiver dificuldade para usar os serviços digitais, procure um posto de atendimento do Ministério do Trabalho e Emprego."],
+    ],
+    fonte: "Portal Gov.br — seguro-defeso, pedidos antigos no INSS e canais para novos requerimentos",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-seguro-defeso-pescador-artesanal",
+  },
+  {
     publicado: "2026-12-25",
     slug: "mei-salario-paternidade-janeiro-2027",
     tema: "Salário-paternidade",
