@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-27",
+    slug: "aposentadoria-2027-pontos-ou-idade-progressiva",
+    tema: "Aposentadoria",
+    titulo: "Vou me aposentar em 2027. Preciso atingir a idade mínima e os pontos ao mesmo tempo?",
+    resumo: "Compare duas regras de transição do INSS e veja como a mesma idade pode levar a resultados diferentes.",
+    secoes: [
+      ["Quem deve fazer essa comparação?","Quem já contribuía antes da reforma de novembro de 2019 pode ter mais de um caminho para a aposentadoria. Para o trabalhador urbano em geral, duas possibilidades são a regra dos pontos e a da idade mínima progressiva. Cada uma tem seus próprios requisitos. Vale conferir as duas usando os períodos efetivamente reconhecidos pelo INSS."],
+      ["Como fica a conta em janeiro?","Em 2027, a regra dos pontos exige 94 pontos da mulher e 104 do homem. Some a idade ao tempo de contribuição, contando também as frações de ano. Já na regra da idade progressiva, a mulher precisa completar 60 anos e o homem, 65. Nas duas regras, o tempo mínimo de contribuição é de 30 anos para a mulher e 35 para o homem."],
+      ["Qual regra pode chegar primeiro?","Imagine duas seguradas com a carência cumprida. Aos 58 anos, Ana terá 36 de contribuição. Ela soma 94 pontos, mesmo antes dos 60 anos. Rita, com 60 anos e 30 de contribuição, soma 90 pontos, mas já alcança a idade progressiva. Antes de escolher a data do pedido, confira no extrato de contribuições se todos os vínculos usados na conta aparecem corretamente."],
+    ],
+    fonte: "INSS — regras de transição para 2027",
+    url: "https://www.gov.br/inss/pt-br/noticias/inss-2027-conheca-as-novas-regras-para-se-aposentar",
+  },
+  {
+    publicado: "2026-12-27",
+    slug: "salario-maternidade-internacao-alta-do-bebe",
+    tema: "Salário-maternidade",
+    titulo: "Meu bebê ficou internado depois do parto. De quando conto os 120 dias de salário-maternidade?",
+    resumo: "Entenda quando a internação entra na conta e como o início do benefício antes do parto altera o período restante.",
+    secoes: [
+      ["Quando a internação muda a contagem?","Se a mãe segurada ou o recém-nascido precisar ficar no hospital por mais de duas semanas por complicações médicas relacionadas ao parto, o salário-maternidade cobre o período da internação. A Lei nº 15.222/2025 também prevê o pagamento após a alta. Para conferir se a regra se aplica, importam tanto as datas quanto o motivo registrado pela equipe médica."],
+      ["E se a mãe voltar para casa primeiro?","Imagine que a mãe tenha alta no terceiro dia e que o bebê permaneça internado por vinte dias em razão de uma complicação do parto. Se o benefício começou no dia do nascimento, a mãe tem os 120 dias após a alta do bebê. Os dias em que ela já estava em casa e o filho ainda estava no hospital continuam cobertos."],
+      ["O que conferir antes de calcular a data final?","Separe os registros de internação e de alta da mãe e da criança, o relatório que explica a relação com o parto e a data em que começou o benefício. Se a segurada já recebeu dez dias de salário-maternidade antes do nascimento, esses dez dias são descontados dos 120 posteriores à alta. Nesse exemplo, restam 110 dias após a saída do hospital."],
+    ],
+    fonte: "Presidência da República — Lei nº 15.222/2025",
+    url: "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15222.htm",
+  },
+  {
+    publicado: "2026-12-27",
+    slug: "mudei-de-prefeitura-revisao-ctc-inss",
+    tema: "Tempo de contribuição",
+    titulo: "Mudei de prefeitura. Posso usar a certidão do INSS emitida para o cargo anterior?",
+    resumo: "Veja como conferir o destino da certidão e o que pedir ao regime anterior antes de solicitar a revisão.",
+    secoes: [
+      ["Por onde começo?","Confira qual município aparece como destinatário na Certidão de Tempo de Contribuição (CTC) emitida pelo INSS. Ela serve para levar períodos de contribuição do INSS a um regime próprio de previdência. Se você passou em concurso em outra prefeitura, confirme com o RH se o novo cargo tem regime próprio e peça os dados do órgão que receberá a certidão."],
+      ["Faz diferença ter entregue a certidão antiga?","Sim. Peça ao regime anterior uma declaração que informe se o tempo foi registrado e para qual finalidade foi usado. Por exemplo, se a prefeitura utilizou aquele período para conceder uma vantagem funcional, a revisão não permite simplesmente transferir o mesmo período para o novo município. Se a certidão ficou guardada e o tempo nunca foi usado, explique essa situação no pedido."],
+      ["Como peço a mudança ao INSS?","No Meu INSS, procure por “Certidão de Tempo de Contribuição” e escolha a opção de revisão. Identifique a certidão já emitida, informe o novo destinatário e explique quais períodos pretende levar. Tenha à mão a certidão e a declaração do regime anterior. Guarde o protocolo e, ao receber a resposta, confira o destinatário e as datas antes de entregar o documento ao novo RH."],
+    ],
+    fonte: "Gov.br — solicitar revisão de Certidão de Tempo de Contribuição",
+    url: "https://www.gov.br/pt-br/servicos/solicitar-revisao-de-certidao-de-tempo-de-contribuicao",
+  },
+  {
     publicado: "2026-12-26",
     slug: "prova-de-vida-mensagem-whatsapp-como-conferir",
     tema: "Prova de vida",
