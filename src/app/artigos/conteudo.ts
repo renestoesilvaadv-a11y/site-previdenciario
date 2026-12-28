@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-28",
+    slug: "inss-facultativo-guia-trimestral-outubro-dezembro",
+    tema: "Contribuições ao INSS",
+    titulo: "Pago o INSS como facultativo. Posso juntar outubro, novembro e dezembro em uma guia?",
+    resumo: "Veja quem pode recolher por trimestre, qual mês informar na guia e quando vence o último trimestre de 2026.",
+    secoes: [
+      ["Quem pode pagar a cada três meses?","Se você contribui como facultativo sobre um salário mínimo, pode escolher o recolhimento trimestral. A escolha muda a frequência do pagamento. Cada mês continua tendo sua contribuição. Quem escolheu contribuir sobre um valor superior ao mínimo deve manter o recolhimento mensal."],
+      ["Que mês entra na guia?","O trimestre segue o calendário. Para outubro, novembro e dezembro, a competência da Guia da Previdência Social (GPS) é dezembro. Imagine que Helena já contribuía antes de outubro, optou pela modalidade trimestral e deve os três meses. Ela informa 12/2026 e soma as três contribuições mensais devidas no plano dela. Se já pagou algum desses meses, vale conferir os comprovantes antes de emitir a guia."],
+      ["Até quando posso pagar?","O vencimento do último trimestre de 2026 é 15 de janeiro de 2027. A regra geral é o dia 15 do mês seguinte ao trimestre, com prorrogação para o próximo dia útil quando faltar expediente bancário. Antes do pagamento, confira seu número de identificação, o código trimestral correspondente ao seu plano e a competência. Guarde a guia junto com o comprovante."],
+    ],
+    fonte: "Receita Federal — GPS trimestral",
+    url: "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/pagamentos-e-parcelamentos/emissao-e-pagamento-de-darf-das-gps-e-dae/gps-guia-da-previdencia-social-orientacoes-1/gps-trimestral",
+  },
+  {
+    publicado: "2026-12-28",
+    slug: "afastamento-inss-dois-empregos-atividades-diferentes",
+    tema: "Benefício por incapacidade",
+    titulo: "Tenho dois empregos e só consigo trabalhar em um deles. Posso pedir auxílio por incapacidade?",
+    resumo: "Entenda como o INSS avalia trabalhos diferentes e quais informações apresentar sobre cada vínculo.",
+    secoes: [
+      ["Quando o afastamento pode atingir só um trabalho?","Quem exerce duas atividades cobertas pelo INSS pode ficar temporariamente incapaz para apenas uma delas. Se as atividades são diferentes, é possível receber o benefício pelo trabalho afetado e continuar no outro, desde que atendidos os requisitos do auxílio. Quando os dois vínculos envolvem a mesma profissão, o regulamento exige o afastamento de ambos."],
+      ["Como isso aparece na rotina?","Imagine uma trabalhadora que faz entregas de bicicleta e também revisa textos em casa. Depois de uma lesão no joelho, o médico restringe o esforço de pedalar por trinta dias. Na avaliação, importa saber se ela consegue trabalhar sentada, por quanto tempo e com quais limitações. O nome da lesão, sozinho, diz pouco sobre essas duas jornadas."],
+      ["O que informar ao pedir o benefício?","Informe à perícia todas as atividades que exerce, inclusive aquela que pretende manter. Descreva as tarefas de cada função, a data em que parou de trabalhar e o que ainda consegue fazer. Um relatório médico com as restrições e a duração estimada do afastamento ajuda a relacionar o problema de saúde ao trabalho que ficou comprometido."],
+    ],
+    fonte: "INSS — afastamento por doença em um de dois empregos",
+    url: "https://www.gov.br/inss/pt-br/noticias/dois-empregos-e-possivel-se-afastar-por-doenca-em-apenas-um-deles/",
+  },
+  {
+    publicado: "2026-12-28",
+    slug: "pensao-por-morte-irmao-menor-dependencia-economica",
+    tema: "Pensão por morte",
+    titulo: "Tenho 17 anos e meu irmão pagava minhas despesas. Posso receber pensão por morte?",
+    resumo: "Saiba como funciona a ordem dos dependentes e quais documentos ajudam a mostrar quem sustentava o irmão mais novo.",
+    secoes: [
+      ["Quando o irmão pode ser dependente?","O irmão menor de 21 anos e não emancipado pode pedir pensão pela morte de um segurado do INSS se comprovar que dependia dele economicamente. Os irmãos estão na terceira classe de dependentes. Quem tem direito na primeira classe, como um filho menor, ou na segunda, como a mãe que comprove dependência econômica, tem prioridade e exclui a terceira classe."],
+      ["O fato de meus pais estarem vivos impede o pedido?","Por si só, não. Para os pais, a dependência econômica também precisa ser comprovada. Imagine um jovem de 17 anos que morava com o irmão mais velho, segurado do INSS, e dependia dele para moradia e alimentação. Se os pais tinham renda própria e viviam sem ajuda do falecido, a existência dos pais, isoladamente, não resolve a questão. O INSS examina quem preenchia os requisitos na data da morte."],
+      ["Quais documentos contam essa história?","As certidões de nascimento ajudam a demonstrar o parentesco. Para demonstrar o sustento, reúna documentos anteriores ao falecimento, como comprovantes de mensalidades escolares pagas pelo irmão ou transferências regulares identificadas junto com os recibos das despesas. Um comprovante de endereço comum pode complementar o conjunto. Organize os registros por data para mostrar como a ajuda fazia parte da rotina."],
+    ],
+    fonte: "INSS — pensão por morte e ordem dos dependentes",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/pensoes/pensao-por-morte",
+  },
+  {
     publicado: "2026-12-27",
     slug: "aposentadoria-2027-pontos-ou-idade-progressiva",
     tema: "Aposentadoria",
