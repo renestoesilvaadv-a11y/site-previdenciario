@@ -2,6 +2,14 @@ import { ContatoWhatsApp } from "@/components/contato-whatsapp";
 import { Header } from '@/components/layout/header'
 import { Footer } from '@/components/layout/footer'
 import { Container } from '@/components/layout/container'
+import { LocalizacaoEscritorio } from '@/components/localizacao-escritorio'
+import { escritorio } from '@/lib/escritorio'
+
+export const metadata = {
+  title: 'Escritório de advocacia em São João da Boa Vista | Silva Firma',
+  description: 'Conheça a localização e os canais de atendimento da Silva Firma de Advocacia em São João da Boa Vista (SP).',
+  alternates: { canonical: escritorio.site + '/escritorio' },
+}
 
 export default function ContatoPage() {
   return (
@@ -12,11 +20,11 @@ export default function ContatoPage() {
         <Container className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-zinc-500">
-              Contato
+              Escritório
             </p>
 
             <h1 className="mt-4 text-3xl font-semibold leading-tight text-zinc-950 lg:text-4xl">
-              Entre em contato para orientação jurídica ou análise individual do caso.
+              Escritório de advocacia previdenciária em São João da Boa Vista
             </h1>
 
             <p className="mt-6 text-lg leading-8 text-zinc-600">
@@ -38,6 +46,7 @@ export default function ContatoPage() {
                 </p>
                 <p className="mt-1">Presencial e on-line</p>
               </div>
+              <LocalizacaoEscritorio />
             </div>
           </div>
 
