@@ -18,6 +18,7 @@ export function origemDaPagina(path: string): Origem {
 }
 
 export function registrarClique(origem: Origem, posicao: Posicao) {
+  window.gtag?.("event", "whatsapp_click", { origem, posicao });
   const url = "/api/cliques-whatsapp?origem=" + origem + "&posicao=" + posicao;
   void fetch(url, { method: "POST", keepalive: true, referrerPolicy: "no-referrer" }).catch(() => {});
 }
