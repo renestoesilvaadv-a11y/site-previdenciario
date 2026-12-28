@@ -1,5 +1,6 @@
 import { ContatoWhatsApp } from "@/components/contato-whatsapp";
 import Link from 'next/link'
+import { escritorio } from '@/lib/escritorio'
 import { Container } from './container'
 
 export function Footer() {
@@ -32,8 +33,10 @@ export function Footer() {
         <div>
           <h4 className="text-sm font-semibold text-zinc-900">Contato</h4>
           <div className="mt-3 flex flex-col gap-2 text-sm text-zinc-600">
-            <ContatoWhatsApp posicao="rodape">WhatsApp (19) 98249-8548</ContatoWhatsApp>
-            <p>São João da Boa Vista – SP<br />Atendimento online em todo o Brasil</p>
+            <ContatoWhatsApp posicao="rodape">WhatsApp {escritorio.telefone}</ContatoWhatsApp>
+            <address className="not-italic leading-6">{escritorio.endereco}<br />{escritorio.cidade} – {escritorio.uf}, CEP {escritorio.cep}</address>
+            <a href={escritorio.mapa} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">Localização no Google Maps ↗</a>
+            <p>Atendimento presencial com agendamento e online em todo o Brasil</p>
           </div>
         </div>
       </Container>

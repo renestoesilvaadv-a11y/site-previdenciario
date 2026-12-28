@@ -3,10 +3,13 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { Container } from "@/components/layout/container";
 import Agendamento from "./agendamento";
+import { LocalizacaoEscritorio } from "@/components/localizacao-escritorio";
+import { escritorio } from "@/lib/escritorio";
 
 export const metadata = {
   title: "Contato e agendamento | Silva Firma de Advocacia",
-  description: "Agende atendimento previdenciário online em todo o Brasil ou presencial em São João da Boa Vista (SP). Fale com a equipe pelo WhatsApp ou telefone.",
+  description: "Endereço, telefone e agendamento da Silva Firma de Advocacia em São João da Boa Vista (SP). Atendimento previdenciário presencial e online.",
+  alternates: { canonical: escritorio.site + "/contato" },
 };
 
 export default function ContatoPage() {
@@ -31,13 +34,13 @@ export default function ContatoPage() {
       <Container className="grid gap-7 py-10 md:grid-cols-3 md:gap-10 md:py-14">
         {[
           ["Por onde começar?", "Responda a duas perguntas para conhecer os benefícios que vale a pena avaliar.", "/triagem", "Fazer a triagem"],
-          ["O que separar?", "Consulte a lista do seu benefício. Para o primeiro contato, basta informar o assunto.", "/documentos", "Ver documentos"],
-          ["Onde fica o escritório?", "O atendimento presencial é em São João da Boa Vista (SP). Confirme o endereço e o horário com a equipe antes de sair.", "/#equipe", "Conhecer a equipe"]
+          ["O que separar?", "Consulte a lista do seu benefício. Para o primeiro contato, basta informar o assunto.", "/documentos", "Ver documentos"]
         ].map(([titulo,texto,href,acao])=><section key={titulo} className="flex flex-col items-start">
           <h2 className="font-serif text-2xl">{titulo}</h2>
           <p className="my-3 grow leading-7 text-slate-700">{texto}</p>
           <Link className="font-semibold text-[#78551c] underline underline-offset-4" href={href}>{acao} →</Link>
         </section>)}
+        <LocalizacaoEscritorio />
       </Container>
     </main>
     <Footer />

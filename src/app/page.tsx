@@ -4,6 +4,15 @@ import Link from "next/link";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { Container } from "@/components/layout/container";
+import { LocalizacaoEscritorio } from "@/components/localizacao-escritorio";
+import { dadosEstruturadosEscritorio, escritorio } from "@/lib/escritorio";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Advocacia Previdenciária em São João da Boa Vista | Silva Firma",
+  description: "Silva Firma de Advocacia: atendimento previdenciário presencial em São João da Boa Vista (SP) e online em todo o Brasil. Aposentadorias, INSS e BPC/LOAS.",
+  alternates: { canonical: escritorio.site + "/" },
+};
 
 
 const situations = [
@@ -150,6 +159,7 @@ const questions = [
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(dadosEstruturadosEscritorio).replace(/</g, "\\u003c") }} />
       <Header />
       <main className="bg-[#faf8f3] text-[#10283b]">
         <section className="overflow-hidden bg-[#091e30] text-white">
@@ -208,6 +218,7 @@ export default function Home() {
               <p>A partir dessa conversa, indicamos quais documentos reunir e explicamos as alternativas para o seu caso.</p>
               <Link href="/contato" className="inline-block font-semibold underline underline-offset-4">Agendar atendimento</Link>
               <Link href="/atendimento" className="block font-semibold underline underline-offset-4">Consultar guias por cidade →</Link>
+              <div className="mt-5 border-t border-stone-300 pt-5"><LocalizacaoEscritorio /></div>
             </div>
           </Container>
         </section>
