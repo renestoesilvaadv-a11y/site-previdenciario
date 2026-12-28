@@ -1,3 +1,4 @@
+import { Metricas } from "@/components/metricas";
 import { ContatoWhatsApp } from "@/components/contato-whatsapp";
 import "./globals.css";
 import type { Metadata } from "next";
@@ -34,6 +35,7 @@ export default function RootLayout({
             </svg>
 
         </ContatoWhatsApp>
+        <Metricas />
       </body>
     </html>
   );
