@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-29",
+    slug: "mei-hoje-acidente-quando-empregado-auxilio-acidente",
+    tema: "Auxílio-acidente",
+    titulo: "Hoje sou MEI, mas sofri o acidente quando tinha carteira assinada. Posso pedir auxílio-acidente?",
+    resumo: "Veja por que a atividade exercida na época do acidente e as tarefas afetadas pela sequela precisam ser examinadas juntas.",
+    secoes: [
+      ["Qual vínculo o INSS considera?","Comece pela data do acidente. Se você era empregado naquela ocasião, abrir um MEI depois não apaga o vínculo que existia. Já quem trabalhava exclusivamente como MEI na época, na condição de contribuinte individual, não está entre as categorias cobertas pelo auxílio-acidente. Por isso, olhar apenas a ocupação de hoje pode levar a uma conclusão errada."],
+      ["Que diferença faz a tarefa que eu executava?","Imagine um mecânico empregado que lesionou a mão e, depois do tratamento, passou a ter dificuldade permanente para apertar peças com uma chave. Mais tarde, ele abriu um comércio como MEI. Na análise, importa saber de que maneira a sequela reduziu sua capacidade para o trabalho habitual de mecânico. Conseguir atender clientes no balcão não responde a essa pergunta."],
+      ["Como organizar os documentos?","Faça uma linha do tempo com a data do acidente, o emprego que você exercia, o tratamento e a abertura do MEI. Separe o registro do vínculo, o atendimento inicial e um relatório que descreva o que permaneceu limitado. O INSS avalia a redução definitiva da capacidade depois da consolidação da lesão. O registro do acidente, por si só, não demonstra essa redução."],
+    ],
+    fonte: "INSS — requisitos do auxílio-acidente",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-acidente",
+  },
+  {
+    publicado: "2026-12-29",
+    slug: "bpc-fraldas-medicamentos-gastos-continuos-renda",
+    tema: "BPC/LOAS",
+    titulo: "Compro fraldas e remédios todo mês. Como informar esses gastos no pedido de BPC?",
+    resumo: "Entenda o que comprova a necessidade de uso contínuo, a falta de fornecimento pelo SUS e o valor gasto pela família.",
+    secoes: [
+      ["Quais despesas podem entrar na análise?","O cálculo da renda familiar para o BPC permite descontar determinados gastos contínuos de saúde da pessoa idosa ou com deficiência que pede o benefício. Fraldas e medicamentos podem entrar quando são necessários à saúde e à vida e o SUS não os fornece gratuitamente. O desconto é considerado na análise da renda. Ele não gera um reembolso das compras."],
+      ["Que documentos mostram a situação da família?","Imagine que uma filha compre fraldas todos os meses para o pai. Peça ao profissional que o acompanha um documento médico que explique a necessidade do uso contínuo. Guarde também a resposta da rede pública que comprove a falta ou a negativa de fornecimento. A nota da farmácia mostra o que a família comprou, mas não esclarece se o item estava disponível no SUS."],
+      ["E se o gasto superar o valor médio usado pelo INSS?","No requerimento, identifique a categoria da despesa e confira o valor de desconto apresentado. Se a família quiser comprovar um gasto maior, organize os comprovantes mensais dos últimos 12 meses, separando os itens do requerente de outras compras da casa. Isso permite relacionar os valores ao tratamento indicado e facilita a conferência do pedido."],
+    ],
+    fonte: "MDS e INSS — Portaria Conjunta nº 34/2025, regras para o BPC",
+    url: "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/portarias-conjuntas/2025/ptcj34mds-inss.pdf/@@download/file#page=5",
+  },
+  {
+    publicado: "2026-12-29",
+    slug: "corrigir-nome-de-solteira-cadastro-beneficio-inss",
+    tema: "Cadastro no INSS",
+    titulo: "Meu benefício ainda está no nome de solteira. Como corrijo o sobrenome no INSS?",
+    resumo: "Veja onde pedir a correção, quais documentos separar e como conferir a resposta pelo Meu INSS.",
+    secoes: [
+      ["Onde peço a correção?","No aplicativo ou no site Meu INSS, entre com seu CPF e a senha gov.br. Na busca “Do que você precisa?”, procure por “Atualizar Cadastro e/ou Benefício”. O serviço permite corrigir o nome tanto no cadastro quanto em um benefício que já está sendo pago. Informe em qual documento ou tela o sobrenome antigo aparece."],
+      ["O que ajuda a identificar a diferença?","Imagine que a carteira de identidade de Ana já traga o sobrenome adotado no casamento, mas o extrato da pensão ainda mostre o anterior. Nesse caso, vale separar o documento de identificação atualizado, o CPF e a certidão de casamento que liga os dois nomes. Ao descrever o pedido, escreva o nome como aparece no extrato e como consta no documento atual, inclusive os sobrenomes intermediários."],
+      ["Como saber se a mudança foi feita?","Guarde o protocolo e abra “Consultar Pedidos” no Meu INSS. Selecione a solicitação e veja os detalhes da resposta ou uma eventual exigência de documentos. Depois da conclusão, emita um novo extrato do benefício para conferir a grafia. Se o sistema estiver indisponível, a orientação oficial é ligar para o 135."],
+    ],
+    fonte: "Gov.br — Atualizar Cadastro e/ou Benefício",
+    url: "https://www.gov.br/pt-br/servicos/atualizar-dados-cadastrais",
+  },
+  {
     publicado: "2026-12-28",
     slug: "inss-facultativo-guia-trimestral-outubro-dezembro",
     tema: "Contribuições ao INSS",
