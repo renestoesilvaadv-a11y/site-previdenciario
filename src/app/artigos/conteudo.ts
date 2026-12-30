@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-30",
+    slug: "empregado-inss-descontado-sem-repasse-aposentadoria",
+    tema: "Contribuições ao INSS",
+    titulo: "A empresa descontou INSS e não repassou. Preciso pagar de novo para me aposentar?",
+    resumo: "Entenda quem responde pelo recolhimento e como demonstrar o salário quando um mês aparece em branco no extrato.",
+    secoes: [
+      ["Quem tem a obrigação de recolher?","Para quem trabalha como empregado, cabe à empresa descontar a contribuição na folha e recolhê-la. Se ela deixar de fazer o repasse, o empregado não precisa pagar um carnê para substituir aquele valor. O artigo 34 da Lei nº 8.213 prevê que, no cálculo do benefício, sejam consideradas as remunerações sobre as quais a contribuição era devida, mesmo que a empresa tenha deixado de recolher."],
+      ["O mês em branco prova que a empresa ficou com o dinheiro?","Um espaço em branco no extrato de contribuições, o CNIS, indica que falta informação. Ele não revela sozinho o motivo. Imagine que Rosa encontre o emprego registrado de março a novembro, mas o salário de agosto esteja ausente. O holerite de agosto ajuda a demonstrar qual foi a remuneração daquele mês. Já a carteira de trabalho ajuda a situar as datas do vínculo."],
+      ["O que apresentar para corrigir o histórico?","Identifique o empregador e os meses sem informação. Separe a carteira de trabalho e os contracheques da época, de preferência com a empresa, a competência e a remuneração legíveis. Ao pedir o acerto ao INSS, diga se falta o vínculo inteiro ou apenas o salário de determinado mês. Se estiver pedindo aposentadoria, indique a divergência no requerimento e anexe as provas correspondentes."],
+    ],
+    fonte: "Presidência da República — Lei nº 8.213/1991, arts. 29-A e 34",
+    url: "https://planalto.gov.br/ccivil_03/leis/l8213compilado.htm",
+  },
+  {
+    publicado: "2026-12-30",
+    slug: "bpc-contribuir-inss-facultativo-sem-trabalhar",
+    tema: "BPC/LOAS",
+    titulo: "Recebo BPC e não trabalho. Posso contribuir para o INSS sem perder o benefício?",
+    resumo: "Veja o que muda quando a pessoa paga o INSS por conta própria e como separar esses meses do período de recebimento do BPC.",
+    secoes: [
+      ["O pagamento de uma guia corta o BPC?","Por si só, não. A regra do BPC permite que o beneficiário contribua como segurado facultativo. Essa é a categoria de quem escolhe contribuir sem exercer atividade remunerada que torne a filiação obrigatória. A manutenção do BPC continua sujeita aos critérios do benefício, inclusive os de renda e de atualização cadastral."],
+      ["Os anos em que recebi BPC já contam para aposentadoria?","O BPC é assistencial. Imagine que uma pessoa tenha recebido o benefício por três anos sem trabalhar nem recolher para o INSS. Se começar a contribuir agora, esses três anos anteriores não se transformam em tempo de contribuição. Para saber quanto tempo já tem, ela pode consultar o extrato de contribuições no Meu INSS e conferir se aparecem empregos ou recolhimentos de outras épocas."],
+      ["E se eu passar a trabalhar por conta própria?","A situação muda quando começa uma atividade remunerada. Quem passa a prestar serviços por conta própria precisa verificar o enquadramento previdenciário e os efeitos do trabalho sobre o BPC. Antes da primeira guia, identifique a categoria e o plano adequados. Se mudar a renda da família, atualize o Cadastro Único para que a análise considere a situação atual."],
+    ],
+    fonte: "MDS e INSS — Portaria Conjunta nº 34/2025, manutenção do BPC",
+    url: "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/portarias-conjuntas/2025/ptcj34mds-inss.pdf/@@download/file#page=10",
+  },
+  {
+    publicado: "2026-12-30",
+    slug: "calendario-inss-janeiro-2027-numero-antes-do-traco",
+    tema: "Calendário de pagamentos",
+    titulo: "Quando recebo o benefício de janeiro de 2027? Qual número uso no calendário do INSS?",
+    resumo: "Aprenda a localizar sua linha na tabela de pagamentos e a distinguir o mês do benefício da data do depósito.",
+    secoes: [
+      ["Onde encontro meu dia de pagamento?","No calendário do INSS, escolha primeiro a tabela correspondente ao valor mensal do benefício. Há uma para quem recebe até um salário mínimo e outra para quem recebe acima desse valor. Depois, localize o último algarismo do número do benefício antes do traço e siga a linha até a coluna de janeiro."],
+      ["Meu número termina em 3-9. Procuro 3 ou 9?","Procure o 3. O algarismo que vem depois do traço é o dígito verificador. Use o número do benefício que aparece no Meu INSS, pois a numeração da conta bancária não define o dia do depósito. Quem recebe uma aposentadoria e uma pensão pode fazer essa conferência separadamente para cada benefício."],
+      ["O pagamento de janeiro pode cair em fevereiro?","Sim. Janeiro é a competência, ou seja, o mês a que o valor se refere. Para quem recebe até um salário mínimo, o calendário dessa competência vai de 25 de janeiro a 5 de fevereiro de 2027. Para quem recebe acima do mínimo, vai de 1º a 5 de fevereiro. Para confirmar a data do seu crédito, consulte o “Extrato de Pagamento” no Meu INSS e confira a competência indicada."],
+    ],
+    fonte: "INSS — calendário oficial de pagamentos de 2027",
+    url: "https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel",
+  },
+  {
     publicado: "2026-12-29",
     slug: "mei-hoje-acidente-quando-empregado-auxilio-acidente",
     tema: "Auxílio-acidente",
