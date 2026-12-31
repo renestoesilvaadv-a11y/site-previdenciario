@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2026-12-31",
+    slug: "carencia-aposentadoria-como-contar-meses-inss",
+    tema: "Aposentadoria",
+    titulo: "Tenho 15 anos de contribuição. Como confiro se completei os 180 meses de carência?",
+    resumo: "Entenda como contar os meses válidos e por que uma guia paga em atraso pode fazer diferença na aposentadoria.",
+    secoes: [
+      ["O que entra na conta dos 180 meses?","Carência é o número de contribuições mensais válidas que a regra do benefício exige. Para conferir as 180 da aposentadoria por idade urbana, abra o extrato de contribuições (CNIS) e examine as competências, ou seja, os meses a que os registros se referem. Ter quinze anos entre o primeiro e o último emprego não revela quantos desses meses foram efetivamente cobertos."],
+      ["Dois registros no mesmo mês valem duas contribuições?","Imagine que Luísa tenha trabalhado em duas lojas durante todo o mês de julho. Mesmo com dois salários registrados, julho acrescenta apenas um mês de carência. Se agosto ficou sem vínculo, contribuição ou outro período reconhecido, o segundo emprego de julho não preenche essa lacuna."],
+      ["E se eu tiver pago carnês antigos?","Para quem recolhe por conta própria como contribuinte individual, a primeira contribuição paga em dia é um marco importante. Meses anteriores a ela, pagos depois do vencimento, podem ter tratamento diferente na contagem do tempo e na da carência. Separe as guias por competência e anote também a data em que foram pagas. Essa comparação ajuda a localizar a diferença antes de recolher novos valores."],
+    ],
+    fonte: "INSS — diferenças entre tempo de contribuição e carência",
+    url: "https://www.gov.br/inss/pt-br/noticias/inss-tempo-de-contribuicao-nao-garante-cumprimento-de-carencia/",
+  },
+  {
+    publicado: "2026-12-31",
+    slug: "pensao-por-morte-valor-viuva-filho-deixa-de-receber",
+    tema: "Pensão por morte",
+    titulo: "Meu filho deixou de receber a pensão por morte. Quanto passa a caber a mim?",
+    resumo: "Um exemplo mostra como muda o valor da família e quanto fica para a viúva quando termina a cota do filho.",
+    secoes: [
+      ["Qual data define a regra?","Confira primeiro a data do falecimento. Para uma morte ocorrida em 2026, a regra geral do INSS parte de metade da aposentadoria do falecido, ou daquela a que ele teria direito por incapacidade permanente. Acrescentam-se dez pontos percentuais por dependente, até 100%. Quando um dependente perde essa condição, o INSS refaz a conta. Para óbitos anteriores à reforma de 2019, a regra pode ser outra."],
+      ["Como fica a divisão na prática?","Imagine que a aposentadoria do falecido fosse de R$ 4.000 e que apenas a viúva e o filho recebessem a pensão, sem hipótese de cálculo especial. Com dois dependentes, a família recebe 70%, ou R$ 2.800, divididos em R$ 1.400 para cada um. Quando termina o direito do filho, resta uma dependente. No mesmo exemplo, sem considerar reajustes, a viúva passa a receber 60% de R$ 4.000, ou R$ 2.400."],
+      ["O que conferir se o valor for diferente?","Compare o mês em que o filho deixou de ser dependente com a competência do pagamento. Confira o valor de base, quantos dependentes continuam habilitados e se existe dependente inválido ou com deficiência intelectual, mental ou grave. Essa situação tem regra própria e pode mudar o resultado. O percentual da família e a parcela individual são informações diferentes na conferência do cálculo."],
+    ],
+    fonte: "Presidência da República — Emenda Constitucional nº 103/2019, artigo 23",
+    url: "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+  },
+  {
+    publicado: "2026-12-31",
+    slug: "interprete-libras-pericia-inss-presencial-video",
+    tema: "Perícia médica",
+    titulo: "Uso Libras. Meu intérprete pode participar da perícia do INSS por vídeo?",
+    resumo: "Veja como funciona a interpretação durante o exame e o que fazer se a imagem dificultar a comunicação.",
+    secoes: [
+      ["Posso estar na agência e o intérprete em outro lugar?","Sim. A Portaria MPS nº 1.357/2026 permite a participação de intérprete de Libras presencialmente ou a distância, inclusive quando a pessoa examinada e o perito estão juntos na agência. A comunicação precisa acontecer em tempo real e com clareza. O intérprete traduz as perguntas e respostas enquanto o perito conduz a avaliação."],
+      ["Minha irmã é intérprete. O parentesco impede que ela participe?","O parentesco, por si só, não impede a interpretação. Imagine uma segurada surda que consegue explicar em Libras quais movimentos causam dor, mas tem dificuldade para descrever isso em português escrito. Se a irmã atua como intérprete, pode traduzir o relato da segurada. As respostas sobre o trabalho, os sintomas e as limitações continuam sendo da pessoa examinada."],
+      ["E se a conexão travar no meio de uma pergunta?","Avise assim que deixar de ver os sinais ou de acompanhar a tradução. Peça que a pergunta seja repetida depois de restabelecida a imagem. A orientação oficial exige que todos possam ser identificados e que a comunicação a distância seja clara. Vale informar a necessidade de interpretação já no início do atendimento, antes de começar o relato médico."],
+    ],
+    fonte: "INSS — participação de intérpretes de Libras na perícia médica",
+    url: "https://www.gov.br/inss/pt-br/assuntos/pericia-medica-no-inss-passa-a-ter-presenca-de-interpretes-de-libras-para-pessoas-com-deficiencia",
+  },
+  {
     publicado: "2026-12-30",
     slug: "empregado-inss-descontado-sem-repasse-aposentadoria",
     tema: "Contribuições ao INSS",
