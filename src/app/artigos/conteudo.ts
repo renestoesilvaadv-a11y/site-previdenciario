@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2027-01-01",
+    slug: "salario-maternidade-desempregada-na-data-do-parto",
+    tema: "Salário-maternidade",
+    titulo: "Meu bebê nasceu depois que saí do emprego. Posso pedir salário-maternidade?",
+    resumo: "Veja como conferir a cobertura do INSS na data do nascimento e onde fazer o pedido se você estava desempregada.",
+    secoes: [
+      ["Qual data devo conferir?","Comece pela data do parto e pelo fim do último vínculo. Quem deixou um emprego pode continuar segurada por algum tempo, mesmo sem novos recolhimentos. Esse intervalo é chamado de período de graça. Para a ex-empregada, o prazo em regra é de 12 meses e pode ser maior, conforme o histórico de contribuições e a comprovação de desemprego."],
+      ["E se o último salário tiver sido pago meses antes?","Imagine que o contrato de Paula tenha terminado em setembro e que a filha tenha nascido em janeiro seguinte. Esses meses sem salário, por si só, não impedem o pedido. Para conferir a situação, Paula pode comparar a data de saída na carteira de trabalho com o vínculo que aparece no extrato de contribuições, o CNIS. Se houver divergência, o termo de rescisão ajuda a esclarecer quando o contrato terminou."],
+      ["Onde faço o pedido pelo nascimento?","A trabalhadora urbana desempregada pode pedir diretamente ao INSS a partir do parto. No Meu INSS, procure por “Salário-Maternidade Urbano”. Tenha em mãos a certidão de nascimento e os documentos que esclarecem o último vínculo, caso sejam necessários. Guarde o protocolo e acompanhe em “Consultar Pedidos” se houve decisão ou solicitação de documentos."],
+    ],
+    fonte: "INSS — salário-maternidade, onde pedir e como comprovar",
+    url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/salario-maternidade/salario-maternidade",
+  },
+  {
+    publicado: "2027-01-01",
+    slug: "aposentadoria-homem-65-anos-15-ou-20-anos-contribuicao",
+    tema: "Aposentadoria por idade",
+    titulo: "Vou completar 65 anos. Preciso de 15 ou 20 anos de contribuição para me aposentar?",
+    resumo: "Na aposentadoria urbana do homem, a data de ingresso no INSS pode mudar o tempo mínimo exigido. Veja como localizar esse marco.",
+    secoes: [
+      ["Por que aparecem dois prazos?","Para o homem que já era filiado ao INSS antes da reforma de novembro de 2019, a regra de transição por idade exige 65 anos e pelo menos 15 anos de contribuição. Para quem passou a fazer parte do regime depois da reforma, a regra permanente exige os mesmos 65 anos e pelo menos 20 anos de contribuição. Nas duas situações, é preciso conferir também a carência de 180 contribuições mensais válidas."],
+      ["O emprego antigo ainda faz diferença?","Imagine que João complete 65 anos em 2027 e tenha trabalhado com carteira assinada em 2003. Depois de uma interrupção, voltou a contribuir em 2020. O retorno em 2020 não apaga a filiação anterior. Já para um homem cujo primeiro vínculo com o INSS começou em 2020, a referência é a regra dos 20 anos."],
+      ["Como descubro qual é o meu caso?","Abra o extrato de contribuições no Meu INSS e localize o primeiro emprego ou recolhimento. Compare a data com a carteira de trabalho e os comprovantes da época. Se o primeiro emprego estiver ausente, identifique o período e separe a prova do vínculo para o pedido. O aniversário de 65 anos, sozinho, não informa se o tempo mínimo e a carência já foram cumpridos."],
+    ],
+    fonte: "INSS — regras para se aposentar em 2027",
+    url: "https://www.gov.br/inss/pt-br/noticias/inss-2027-conheca-as-novas-regras-para-se-aposentar/",
+  },
+  {
+    publicado: "2027-01-01",
+    slug: "bloquear-aposentadoria-novos-emprestimos-consignados",
+    tema: "Empréstimo consignado",
+    titulo: "Como bloqueio minha aposentadoria para novos empréstimos consignados?",
+    resumo: "Saiba onde pedir o bloqueio no Meu INSS e o que acontece com as parcelas de contratos que já estão em andamento.",
+    secoes: [
+      ["O que exatamente fica bloqueado?","O bloqueio impede que um novo empréstimo consignado seja registrado naquele benefício. A aposentadoria continua sendo paga. Se você já contratou um empréstimo, o bloqueio por si só não encerra o contrato nem interrompe as parcelas já previstas. Por isso, prevenir uma nova contratação e contestar um desconto que você desconhece são providências diferentes."],
+      ["Como faço o pedido?","Entre no aplicativo ou no site Meu INSS com a sua conta gov.br. Na busca, digite “empréstimo” e abra o serviço “Bloquear ou Desbloquear Benefício para Empréstimo”. Confira o número do benefício e selecione o bloqueio. O serviço oficial prevê reconhecimento facial para confirmar a identidade. Ao concluir, guarde o protocolo e acompanhe a resposta em “Consultar Pedidos”."],
+      ["E se uma parcela continuar aparecendo?","Imagine que Helena tenha contratado um empréstimo em junho e pedido o bloqueio em janeiro. Ao conferir o extrato, ela ainda pode encontrar a parcela do contrato de junho. Se aparecer um contrato que não reconhece, anote a instituição e o número da operação no extrato de empréstimos, peça ao banco a cópia do contrato e registre a contestação. Guarde esse protocolo separadamente do pedido de bloqueio."],
+    ],
+    fonte: "Gov.br — bloquear ou desbloquear benefício para empréstimo",
+    url: "https://www.gov.br/pt-br/servicos/bloquear-ou-desbloquear-beneficio-para-emprestimo",
+  },
+  {
     publicado: "2026-12-31",
     slug: "carencia-aposentadoria-como-contar-meses-inss",
     tema: "Aposentadoria",
