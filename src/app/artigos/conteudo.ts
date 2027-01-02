@@ -1,5 +1,47 @@
 export const artigos = [
   {
+    publicado: "2027-01-02",
+    slug: "bpc-suspenso-fim-do-emprego-reativacao",
+    tema: "BPC/LOAS",
+    titulo: "Meu BPC ficou suspenso quando comecei a trabalhar. Como pedir a volta do pagamento?",
+    resumo: "Entenda o que conferir ao sair do emprego e qual serviço procurar no Meu INSS para reativar o benefício da pessoa com deficiência.",
+    secoes: [
+      ["O que preciso conferir na saída do emprego?","Veja na comunicação do INSS se o BPC foi suspenso porque você passou a exercer atividade remunerada. Nessa situação, o fim do trabalho permite pedir a reativação do benefício anterior, desde que os requisitos continuem atendidos. Separe o termo de rescisão ou a carteira de trabalho com a data de saída. Se recebeu seguro-desemprego, confira também a data da última parcela."],
+      ["E se eu ainda estiver recebendo seguro-desemprego?","Imagine que Carla tenha deixado o emprego em março e recebido seguro-desemprego nos meses seguintes. Para pedir a retomada do BPC, ela deve considerar o fim do período do seguro. Já quem saiu do trabalho sem receber seguro-desemprego pode pedir a reativação a partir do encerramento da atividade. Guarde o protocolo, pois a data do pedido pode influenciar os valores devidos."],
+      ["Onde encontro o pedido?","No Meu INSS, busque por “Solicitar Emissão de Pagamento não Recebido”. Apesar do nome, esse é o serviço indicado pelo INSS para reativar o BPC suspenso por trabalho. Identifique o benefício e explique quando o vínculo terminou. Se a comunicação apontar outro motivo para a suspensão, como uma pendência cadastral, confira a providência específica indicada nela."],
+    ],
+    fonte: "Gov.br — suspensão por trabalho e pedido de reativação do BPC",
+    url: "https://www.gov.br/pt-br/servicos/suspender%20o-beneficio-assistencial-a-pessoa-com-deficiencia-para-inclusao-no-mercado-de-trabalho",
+  },
+  {
+    publicado: "2027-01-02",
+    slug: "mei-carteira-assinada-continuar-pagando-das",
+    tema: "Contribuições ao INSS",
+    titulo: "Sou MEI e comecei a trabalhar com carteira assinada. Continuo pagando o DAS?",
+    resumo: "Veja como distinguir o desconto no holerite da contribuição mensal de quem mantém o MEI ativo.",
+    secoes: [
+      ["Ainda preciso pagar o DAS se já descontam INSS do salário?","Sim, o DAS continua devido enquanto você mantiver o MEI ativo e enquadrado nesse regime. O desconto de INSS que aparece no holerite se refere ao vínculo de emprego. Já o DAS é a guia mensal do microempreendedor e inclui sua contribuição à Previdência. A contratação pela empresa, por si só, não encerra o MEI nem quita essa guia."],
+      ["Como isso aparece na prática?","Rafael faz consertos como MEI e começou a trabalhar registrado em uma loja. No primeiro mês, ele viu o desconto no salário e pensou que a guia do negócio estivesse paga. Para conferir, deve olhar dois registros: o holerite informa o desconto do emprego e o extrato de pagamentos do MEI mostra se o DAS daquele mês foi quitado."],
+      ["E se eu parar de atender clientes?","Um mês sem faturamento também pode gerar DAS. Se encerrou de vez o negócio, confira no Portal do Empreendedor a situação do CNPJ e o procedimento de baixa. Ao verificar as guias, compare o mês de referência de cada uma com os comprovantes que já tem. Assim você consegue identificar uma pendência sem recolher a mesma guia duas vezes."],
+    ],
+    fonte: "Receita Federal — Resolução CGSN nº 140, regras do MEI e emissão do DAS",
+    url: "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=92278",
+  },
+  {
+    publicado: "2027-01-02",
+    slug: "filho-pensao-por-morte-pai-e-mae-inss",
+    tema: "Pensão por morte",
+    titulo: "Um filho pode receber pensão do INSS pela morte do pai e da mãe?",
+    resumo: "Cada falecimento dá origem a uma análise própria. Veja o que a família pode conferir quando o filho já recebe a primeira pensão.",
+    secoes: [
+      ["Preciso escolher entre a pensão do pai e a da mãe?","Um filho que preenche os requisitos em relação a ambos pode receber as duas pensões. Cada uma decorre da proteção previdenciária de um dos pais. A primeira concessão, sozinha, não resolve o segundo pedido: é preciso verificar a condição do filho como dependente e a situação previdenciária de quem faleceu na data de cada óbito."],
+      ["Como organizar um segundo pedido?","Imagine que uma adolescente de 15 anos já receba pensão pelo pai e depois perca a mãe, que era empregada registrada. Seu representante pode reunir a certidão de óbito da mãe, a certidão de nascimento da filha e os documentos de identificação e representação. No requerimento da segunda pensão, os dados da pessoa falecida devem ser os da mãe. A carta de concessão da primeira ajuda a distinguir os dois benefícios."],
+      ["O que conferir se o INSS indeferir?","Leia a justificativa da decisão. Uma dúvida sobre o vínculo da mãe exige documentos diferentes de uma negativa baseada apenas no fato de a filha receber pensão do pai. No julgamento indicado abaixo, o Tribunal Regional Federal da 3ª Região examinou a acumulação de pensões deixadas pelos dois genitores. A leitura do motivo da negativa ajuda a identificar qual questão precisa ser esclarecida no caso concreto."],
+    ],
+    fonte: "TRF da 3ª Região — julgamento sobre pensões deixadas por ambos os genitores",
+    url: "https://web.trf3.jus.br/acordaos/Acordao/BuscarDocumentoPje/307924018",
+  },
+  {
     publicado: "2027-01-01",
     slug: "salario-maternidade-desempregada-na-data-do-parto",
     tema: "Salário-maternidade",
